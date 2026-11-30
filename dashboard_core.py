@@ -153,6 +153,7 @@ ORG_MAP = {
             ("Kanta Miyamoto Ch.",      		"talent", "UCVA3MDzV_Kok4X5rGRf9Fbg"),
             ("Rieru Shindou Ch.〖 Davidbeatt 】",       			"talent", "UCgcLbjlTf29gnyi1-vpRrGg"),
             ("Momochan Ch.",       		"talent", "UCoJWOIuyOqHA2_hlGAb97DQ"),           
+            ("Pingu Ch.",       		"talent", "UCy_cjWRtBy0XbG1LwF_5qqA"),                     
         ],
     },
 }
