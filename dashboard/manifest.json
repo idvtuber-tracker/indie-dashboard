@@ -9012,29 +9012,29 @@
     "org_slug": "indies",
     "ch_slug": "bianca-hantu",
     "ch_name": "Bianca Hantu",
-    "status": "live",
-    "generated_at": "2026-12-02 21:09 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-02 21:43 WIB"
   },
   "zPCUc7rqS2k": {
     "org_slug": "indies",
     "ch_slug": "onic-kokoro-ch",
     "ch_name": "ONIC KOKORO Ch. こころ",
     "status": "live",
-    "generated_at": "2026-12-02 21:09 WIB"
+    "generated_at": "2026-12-02 21:43 WIB"
   },
   "GgD2yI1XJCQ": {
     "org_slug": "indies",
     "ch_slug": "yukita-yokku-mabaru",
     "ch_name": "Yukita Yokku Mabaru",
     "status": "live",
-    "generated_at": "2026-12-02 21:09 WIB"
+    "generated_at": "2026-12-02 21:43 WIB"
   },
   "r_3F0uW6O9o": {
     "org_slug": "indies",
     "ch_slug": "adelaide-ch",
     "ch_name": "Adelaide Ch.",
     "status": "live",
-    "generated_at": "2026-12-02 21:09 WIB"
+    "generated_at": "2026-12-02 21:43 WIB"
   },
   "R_qfme3t0eU": {
     "org_slug": "indies",
@@ -9048,48 +9048,62 @@
     "ch_slug": "noemi-hestia",
     "ch_name": "Noemi Hestia",
     "status": "live",
-    "generated_at": "2026-12-02 21:09 WIB"
+    "generated_at": "2026-12-02 21:43 WIB"
   },
   "Ibrf-lrs3nw": {
     "org_slug": "indies",
     "ch_slug": "momochan-ch",
     "ch_name": "Momochan Ch.",
     "status": "live",
-    "generated_at": "2026-12-02 21:09 WIB"
+    "generated_at": "2026-12-02 21:43 WIB"
   },
   "ZfyPetF-jes": {
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-02 21:09 WIB"
+    "generated_at": "2026-12-02 21:43 WIB"
   },
   "anaD3rE5EbI": {
     "org_slug": "indies",
     "ch_slug": "amelia-nicoletta",
     "ch_name": "Amelia Nicoletta",
     "status": "live",
-    "generated_at": "2026-12-02 21:09 WIB"
+    "generated_at": "2026-12-02 21:43 WIB"
   },
   "Qz-17U_ohpU": {
     "org_slug": "indies",
     "ch_slug": "jiro-akito-ch",
     "ch_name": "Jiro Akito Ch。",
     "status": "live",
-    "generated_at": "2026-12-02 21:09 WIB"
+    "generated_at": "2026-12-02 21:43 WIB"
   },
   "_AzytpebzJA": {
     "org_slug": "indies",
     "ch_slug": "eiko-yukashi",
     "ch_name": "Eiko Yukashi",
     "status": "live",
-    "generated_at": "2026-12-02 21:09 WIB"
+    "generated_at": "2026-12-02 21:43 WIB"
   },
   "KEWRIQW6A2E": {
     "org_slug": "indies",
     "ch_slug": "pingu-ch",
     "ch_name": "Pingu Ch.",
     "status": "live",
-    "generated_at": "2026-12-02 21:09 WIB"
+    "generated_at": "2026-12-02 21:43 WIB"
+  },
+  "dLidiKxY2No": {
+    "org_slug": "indies",
+    "ch_slug": "reina-keina",
+    "ch_name": "Reina Keina",
+    "status": "live",
+    "generated_at": "2026-12-02 21:43 WIB"
+  },
+  "L8fd5XKt1XQ": {
+    "org_slug": "indies",
+    "ch_slug": "phinia-ch",
+    "ch_name": "Phinia ch.",
+    "status": "live",
+    "generated_at": "2026-12-02 21:43 WIB"
   }
 }
