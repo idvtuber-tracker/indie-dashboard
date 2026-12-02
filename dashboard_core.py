@@ -824,6 +824,455 @@ def _window_stats(streams: list[dict]) -> dict:
 
 
 # ══════════════════════════════════════════════════════════════════════════════
+# SUBSCRIBER GROWTH
+# ══════════════════════════════════════════════════════════════════════════════
+# Source: channel_stats_daily — live Postgres (rolling ~30 days) merged with the
+# same table in history.db (long-term). load_subscriber_stats() fills the two
+# module-level dicts below once per run (called from load_channel_maps), so
+# write_org_page / write_channel_page / write_growth_page read them without any
+# signature changes. Everything is keyed by channel_id.
+#
+# YouTube rounds public subscriber counts to 3 significant figures, so a change
+# of one rounding step is indistinguishable from noise (a true count straddling
+# a rounding boundary flips by exactly that much). Such changes render as
+# "flat". The range chips are 7D / 30D / ALL on the existing pages; growth is
+# shown for 7D and 30D only and is hidden when ALL is selected.
+
+from bisect import bisect_right
+from datetime import date as date_t
+
+_SUBS_POINTS: dict[str, list] = {}   # channel_id -> [(date, subs | None), ...] ascending
+_SUBS: dict[str, dict] = {}          # channel_id -> sub_summary()
+SUBS_STATE_PATH = OUTPUT_DIR / "subs_state.json"
+
+
+def get_subscriber_history(conn, hist) -> dict[str, list]:
+    """Merge Postgres + history.db rows into {channel_id: [(date, subs|None)]}."""
+    merged: dict[str, dict] = {}
+    try:
+        with conn.cursor() as cur:
+            cur.execute("SELECT channel_id, snapshot_date, subscriber_count "
+                        "FROM channel_stats_daily")
+            for cid, d, n in cur.fetchall():
+                merged.setdefault(cid, {})[d] = n
+    except psycopg2.errors.UndefinedTable:
+        conn.rollback()
+        log.info("channel_stats_daily not in live DB yet — skipping live rows.")
+    if hist is not None:
+        try:
+            for r in hist.execute("SELECT channel_id, snapshot_date, subscriber_count "
+                                  "FROM channel_stats_daily"):
+                d = date_t.fromisoformat(str(r["snapshot_date"])[:10])
+                merged.setdefault(r["channel_id"], {}).setdefault(d, r["subscriber_count"])
+        except sqlite3.OperationalError:
+            log.info("channel_stats_daily not in history.db yet — skipping archive rows.")
+    return {cid: sorted(days.items()) for cid, days in merged.items()}
+
+
+def _rounding_step(n: int) -> int:
+    return 10 ** (len(str(int(n))) - 3) if n >= 1000 else 1
+
+
+def sub_summary(points) -> dict:
+    """Latest value plus 7d / 30d deltas for one channel's history."""
+    known = [(d, n) for d, n in points if n is not None]
+    if not known or points[-1][1] is None:
+        return {"hidden": True, "latest": None}
+    dates = [d for d, _ in known]
+    latest_d, latest = known[-1]
+    step = _rounding_step(latest)
+    span = (latest_d - dates[0]).days
+
+    def delta(days: int) -> dict:
+        if span < days:
+            return {"state": "collecting", "days": span}
+        i = bisect_right(dates, latest_d - timedelta(days=days)) - 1
+        base = known[i][1]
+        d = latest - base
+        state = "flat" if abs(d) <= step else ("up" if d > 0 else "down")
+        return {"state": state, "delta": d,
+                "pct": (d / base * 100) if base else None}
+
+    return {"hidden": False, "latest": latest, "latest_date": latest_d,
+            "first": dates[0], "span": span, "step": step,
+            "d7": delta(7), "d30": delta(30)}
+
+
+def load_subscriber_stats(conn) -> None:
+    """Fill _SUBS_POINTS / _SUBS. Never raises — a failure just means no growth UI."""
+    global _SUBS_POINTS, _SUBS
+    hist = get_history_conn()
+    try:
+        _SUBS_POINTS = get_subscriber_history(conn, hist)
+        _SUBS = {cid: sub_summary(pts) for cid, pts in _SUBS_POINTS.items()}
+        log.info("Subscriber history loaded for %d channel(s).", len(_SUBS))
+    except Exception as e:
+        log.warning("Subscriber history unavailable (%s) — growth UI disabled this run.", e)
+        _SUBS_POINTS, _SUBS = {}, {}
+    finally:
+        if hist is not None:
+            hist.close()
+
+
+def has_growth(ch_id: str) -> bool:
+    s = _SUBS.get(ch_id)
+    return bool(s) and not s.get("hidden") and s.get("span", 0) >= 1
+
+
+def growth_sort_values(ch_id: str) -> tuple[int, int]:
+    """(7d, 30d) deltas for the Growth sort chip; collecting/hidden sort last."""
+    s = _SUBS.get(ch_id)
+    out = []
+    for key in ("d7", "d30"):
+        if s and not s.get("hidden") and s[key]["state"] != "collecting":
+            out.append(int(s[key]["delta"]))
+        else:
+            out.append(-10**12)
+    return out[0], out[1]
+
+
+def _delta_span(d: dict, r: str, show: bool) -> str:
+    if d["state"] == "collecting":
+        txt, cls = f'collecting · {d["days"]}d', "fl"
+    elif d["state"] == "flat":
+        txt, cls = f"▬ flat · {r}", "fl"
+    else:
+        up = d["state"] == "up"
+        txt, cls = f'{"▲" if up else "▼"} {fmt_subs(abs(d["delta"]))} · {r}', ("up" if up else "dn")
+    return f'<span class="sv {cls}" data-sr="{r}"{"" if show else " hidden"}>{txt}</span>'
+
+
+def render_subs_pill(ch_id: str, label: bool = True) -> str:
+    """Two-tone pill 'SUBS | ▲ 1.6K · 30d'. Both ranges are pre-rendered; the page's
+    range chips toggle them via [data-sr]. Wrap in .js-subs-wrap so ALL hides it."""
+    s = _SUBS.get(ch_id)
+    if not s:
+        return ""
+    lab = '<span class="sk">SUBS</span>' if label else ""
+    if s.get("hidden"):
+        inner = '<span class="sv fl">hidden</span>'
+    else:
+        inner = _delta_span(s["d7"], "7d", False) + _delta_span(s["d30"], "30d", True)
+    return f'<span class="sp">{lab}{inner}</span>'
+
+
+def org_combined_delta(ch_ids: list[str]) -> str:
+    """Org hero 'Combined subs' delta (7d / 30d spans). Only channels with real
+    data contribute; the note says so when some don't."""
+    parts = []
+    for key, r, show in (("d7", "7d", False), ("d30", "30d", True)):
+        vals = [_SUBS[c][key]["delta"] for c in ch_ids
+                if c in _SUBS and not _SUBS[c].get("hidden")
+                and _SUBS[c][key]["state"] != "collecting"]
+        if not vals:
+            continue
+        tot = sum(vals)
+        n_ok, n_all = len(vals), len(ch_ids)
+        note = f' <span class="sv-note">({n_ok} of {n_all})</span>' if n_ok < n_all else ""
+        if tot == 0:
+            txt, cls = f"▬ flat · {r}", "fl"
+        else:
+            up = tot > 0
+            txt, cls = f'{"▲" if up else "▼"} {fmt_subs(abs(tot))} · {r}', ("up" if up else "dn")
+        parts.append(f'<span class="ohs-d {cls}" data-sr="{r}"{"" if show else " hidden"}>{txt}{note}</span>')
+    if not parts:
+        return ""
+    return f'<div class="ohs-sub js-subs-wrap">{"".join(parts)}</div>'
+
+
+def _daily_series(points, days: int):
+    """One value per day over the last `days` days (clipped to available history),
+    carrying the previous value across missing/hidden days. Returns (start, vals)."""
+    known = [(d, n) for d, n in points if n is not None]
+    if len(known) < 2:
+        return None, []
+    end = known[-1][0]
+    n_days = min(days, (end - known[0][0]).days)
+    if n_days < 1:
+        return None, []
+    start = end - timedelta(days=n_days)
+    by = dict(known)
+    cur = None
+    for d, n in known:
+        if d <= start:
+            cur = n
+    vals = []
+    for i in range(n_days + 1):
+        cur = by.get(start + timedelta(days=i), cur)
+        vals.append(cur)
+    return start, vals
+
+
+def _stepped_path(vals, X, Y) -> str:
+    path = f"M{X(0):.1f},{Y(vals[0]):.1f}"
+    for i in range(1, len(vals)):
+        if vals[i] != vals[i - 1]:
+            path += f" H{X(i):.1f} V{Y(vals[i]):.1f}"
+    return path + f" H{X(len(vals) - 1):.1f}"
+
+
+def render_sparkline(points, days: int = 30) -> str:
+    start, vals = _daily_series(points, days)
+    if not vals or None in vals:
+        return ""
+    n = len(vals) - 1
+    lo, hi = min(vals), max(vals)
+    span = max(hi - lo, 1)
+    X = lambda i: 200 * i / n
+    Y = lambda v: 34 - 28 * (v - lo) / span
+    return (f'<svg class="subs-spark" viewBox="0 0 200 40" preserveAspectRatio="none" '
+            f'role="img" aria-label="Subscribers over the last {n} days">'
+            f'<path d="{_stepped_path(vals, X, Y)}" vector-effect="non-scaling-stroke"/></svg>')
+
+
+def _fmt_day(d) -> str:
+    return f"{d.day} {d.strftime('%b')}"
+
+
+def render_growth_chart(points, days: int) -> str:
+    """Combined chart: stepped line (subscribers, top) + bars (daily change, bottom)."""
+    start, vals = _daily_series(points, days)
+    if not vals or None in vals:
+        return ""
+    n = len(vals) - 1
+    X = lambda i: 50 + 600 * i / n
+    lo, hi = min(vals), max(vals)
+    pad = max(_rounding_step(hi), (hi - lo) * 0.15)
+    ylo, yhi = lo - pad, hi + pad
+    Y = lambda v: 170 - 150 * (v - ylo) / (yhi - ylo)
+
+    deltas = [(i, vals[i] - vals[i - 1]) for i in range(1, len(vals)) if vals[i] != vals[i - 1]]
+    mx = max((abs(d) for _, d in deltas), default=1)
+    bw = max(2.0, 600 / n * 0.6)
+    bars = "".join(
+        f'<rect class="{"sg-up" if d > 0 else "sg-dn"}" x="{X(i) - bw / 2:.1f}" '
+        f'y="{250 - 60 * abs(d) / mx:.1f}" width="{bw:.1f}" height="{60 * abs(d) / mx:.1f}">'
+        f'<title>{_fmt_day(start + timedelta(days=i))}: {"▲" if d > 0 else "▼"} {fmt(abs(d))}</title></rect>'
+        for i, d in deltas)
+
+    grid = "".join(f'<line class="sg-grid" x1="50" y1="{y}" x2="650" y2="{y}"/>'
+                   for y in (20, 57.5, 95, 132.5, 170))
+    ylab = "".join(
+        f'<text class="sg-ax" x="44" y="{y + 4}" text-anchor="end">'
+        f'{fmt_subs(round(ylo + (170 - y) / 150 * (yhi - ylo)))}</text>'
+        for y in (20, 57.5, 95, 132.5, 170))
+    xlab = "".join(
+        f'<text class="sg-ax" x="{X(i):.1f}" y="272" '
+        f'text-anchor="{"start" if k == 0 else ("end" if k == 4 else "middle")}">'
+        f'{_fmt_day(start + timedelta(days=i))}</text>'
+        for k, i in enumerate(sorted({round(n * k / 4) for k in range(5)}) if n >= 4 else range(n + 1)))
+    word = "rose" if vals[-1] > vals[0] else ("fell" if vals[-1] < vals[0] else "stayed at")
+    aria = (f"Subscribers {word} from {fmt_subs(vals[0])} to {fmt_subs(vals[-1])} over {n} days"
+            if word != "stayed at" else f"Subscribers stayed at {fmt_subs(vals[0])} over {n} days")
+    return (
+        f'<svg viewBox="0 0 710 285" width="100%" role="img" aria-label="{aria}">'
+        f'{grid}<line class="sg-grid" x1="50" y1="250" x2="650" y2="250"/>'
+        f'{ylab}<text class="sg-ax" x="658" y="254">+0</text>'
+        f'<text class="sg-ax" x="658" y="194">+{fmt_subs(mx)}</text>{xlab}'
+        f'{bars}<path class="sg-line" d="{_stepped_path(vals, X, Y)}"/></svg>')
+
+
+def _val_on(known, dates, d):
+    i = bisect_right(dates, d) - 1
+    return known[max(i, 0)][1]
+
+
+def _week_rows(points, max_weeks: int = 13):
+    known = [(d, n) for d, n in points if n is not None]
+    if len(known) < 2:
+        return []
+    dates = [d for d, _ in known]
+    first, end = dates[0], dates[-1]
+    rows, w_end = [], end
+    for _ in range(max_weeks):
+        if w_end <= first:
+            break
+        w_start = max(w_end - timedelta(days=7), first)
+        rows.append((w_start, w_end, _val_on(known, dates, w_start), _val_on(known, dates, w_end)))
+        w_end -= timedelta(days=7)
+    return rows
+
+
+def _kpi_delta(d: dict) -> tuple[str, str]:
+    if d["state"] == "collecting":
+        return "—", f'collecting · {d["days"]}d'
+    if d["state"] == "flat":
+        return "flat", "within rounding"
+    pct = f'{d["pct"]:+.1f}%' if d.get("pct") is not None else ""
+    return f'{"▲" if d["state"] == "up" else "▼"} {fmt(abs(d["delta"]))}', pct
+
+
+def render_channel_subs_panel(ch_id: str) -> tuple[str, str]:
+    """(sparkline_html, rows_html) for the channel page's Subscribers side panel."""
+    s = _SUBS.get(ch_id)
+    if not s or s.get("hidden"):
+        return "", ""
+    rows = ""
+    for key, lbl in (("d7", "7 days"), ("d30", "30 days")):
+        d = s[key]
+        if d["state"] == "collecting":
+            val = f'<span class="fl">collecting · {d["days"]}d</span>'
+        elif d["state"] == "flat":
+            val = '<span class="fl">▬ flat</span>'
+        else:
+            up = d["state"] == "up"
+            pct = f' <span class="subs-pct">{d["pct"]:+.1f}%</span>' if d.get("pct") is not None else ""
+            val = f'<span class="{"up" if up else "dn"}">{"▲" if up else "▼"} {fmt(abs(d["delta"]))}</span>{pct}'
+        rows += f'<div class="subs-drow"><span class="subs-dlbl">{lbl}</span><span>{val}</span></div>'
+    if has_growth(ch_id):
+        rows += '<a class="subs-more" href="growth.html">View growth history &#8594;</a>'
+    return render_sparkline(_SUBS_POINTS.get(ch_id, []), 30), rows
+
+
+def write_growth_page(org_slug: str, org: dict, ch_name: str, ch_id: str) -> bool:
+    """{org}/{channel}/growth.html — combined bar+line chart (30D / 90D), KPIs, weekly table."""
+    if not has_growth(ch_id):
+        return False
+    pts, s = _SUBS_POINTS[ch_id], _SUBS[ch_id]
+    ch_slug = slugify(ch_name)
+    ch_dir = OUTPUT_DIR / org_slug / ch_slug
+    ch_dir.mkdir(parents=True, exist_ok=True)
+
+    chart30, chart90 = render_growth_chart(pts, 30), render_growth_chart(pts, 90)
+    if not chart30:
+        return False
+    show90 = s["span"] > 30 and bool(chart90)
+    v30, sub30 = _kpi_delta(s["d30"])
+    v7, sub7 = _kpi_delta(s["d7"])
+    wk = _week_rows(pts)
+    best = max(((v1 - v0, a, b) for a, b, v0, v1 in wk if v1 - v0 > 0), default=None)
+    best_v = f"▲ {fmt(best[0])}" if best else "—"
+    best_s = f"{_fmt_day(best[1] + timedelta(days=1))} – {_fmt_day(best[2])}" if best else "no growth yet"
+
+    trs = ""
+    for a, b, v0, v1 in wk:
+        d = v1 - v0
+        cell = ('<span class="fl">▬ flat</span>' if abs(d) <= s["step"]
+                else f'<span class="{"up" if d > 0 else "dn"}">{"▲" if d > 0 else "▼"} {fmt(abs(d))}</span>')
+        lbl_a = a + timedelta(days=1) if a != s["first"] else a
+        trs += (f'<tr><td>{_fmt_day(lbl_a)} – {_fmt_day(b)}</td>'
+                f'<td>{fmt(v0)}</td><td>{fmt(v1)}</td><td>{cell}</td></tr>')
+
+    chips = ('<span class="range-chip active" data-gr="30d">30D</span>'
+             + ('<span class="range-chip" data-gr="90d">90D</span>' if show90 else ""))
+    chart_blocks = (f'<div class="sg-chart" data-gr="30d">{chart30}</div>'
+                    + (f'<div class="sg-chart" data-gr="90d" hidden>{chart90}</div>' if show90 else ""))
+    js = (
+        '<script>(function(){var w=document.getElementById("growthRange");if(!w)return;'
+        'w.querySelectorAll(".range-chip").forEach(function(c){c.addEventListener("click",function(){'
+        'w.querySelectorAll(".range-chip").forEach(function(x){x.classList.remove("active");});'
+        'c.classList.add("active");var r=c.getAttribute("data-gr");'
+        'document.querySelectorAll(".sg-chart").forEach(function(el){el.hidden=el.getAttribute("data-gr")!==r;});'
+        '});});})();</script>\n'
+    )
+    bc = _breadcrumb([("Home", "../../index.html")]
+                     + ([] if _SINGLE_ORG else [(org["label"], "../index.html")])
+                     + [(ch_name, "index.html"), ("Subscriber growth", "")])
+    body = (
+        bc
+        + f'  <header>\n'
+        f'    <p class="eyebrow">{esc(org["label"])} &nbsp;&#183;&nbsp; {esc(ch_name)}</p>\n'
+        f'    <h1>Subscriber <em>growth</em></h1>\n'
+        f'    <p class="page-meta">Tracking since {s["first"].strftime("%d %b %Y")} &nbsp;&#183;&nbsp; '
+        f'latest snapshot {s["latest_date"].strftime("%d %b %Y")} &nbsp;&#183;&nbsp; '
+        f'<a href="index.html">&#8592; Back to channel</a></p>\n'
+        f'  </header>\n'
+        f'  <div class="range-chips" id="growthRange" style="margin-bottom:0.75rem;">{chips}</div>\n'
+        f'  <div class="kpi-strip">\n'
+        f'    <div class="kpi-cell"><div class="kpi-label">Subscribers</div><div class="kpi-value">{fmt(s["latest"])}</div><div class="kpi-sub">Latest snapshot</div></div>\n'
+        f'    <div class="kpi-cell"><div class="kpi-label">30-day change</div><div class="kpi-value">{v30}</div><div class="kpi-sub">{sub30}</div></div>\n'
+        f'    <div class="kpi-cell"><div class="kpi-label">7-day change</div><div class="kpi-value">{v7}</div><div class="kpi-sub">{sub7}</div></div>\n'
+        f'    <div class="kpi-cell"><div class="kpi-label">Best week</div><div class="kpi-value">{best_v}</div><div class="kpi-sub">{best_s}</div></div>\n'
+        f'  </div>\n'
+        f'  <div class="chart-box">\n'
+        f'    <div class="chart-toolbar"><div class="chart-title">Subscribers and daily change</div>'
+        f'<div class="sg-legend"><span class="sg-key sg-key-line"></span> Subscribers &nbsp; '
+        f'<span class="sg-key sg-key-bar"></span> Daily gain</div></div>\n'
+        f'    {chart_blocks}\n'
+        f'    <p class="chart-hint">Public counts are rounded by YouTube to 3 significant figures, so many days show no bar. Hover a bar for its value.</p>\n'
+        f'  </div>\n'
+        f'  <div class="side-panel"><div class="panel-hdr">Week by week</div>\n'
+        f'    <table class="monthly-tbl"><thead><tr><th>Week</th><th>Start</th><th>End</th><th>Change</th></tr></thead>'
+        f'<tbody>{trs}</tbody></table></div>\n'
+        + js
+    )
+    html = (_html_head(f"{ch_name} — Subscriber growth", 2, org["color"], org["color_light"],
+                       extra_scripts=_SUBS_STYLE) + body + _html_foot(2))
+    (ch_dir / "growth.html").write_text(html, encoding="utf-8")
+    log.info("  Written: %s/%s/growth.html", org_slug, ch_slug)
+    return True
+
+
+def apply_subs_refresh(resolved_channels: dict, dirty_channels: set, dirty_orgs: set) -> bool:
+    """Call from generate_backfill after compute_dirty_set(). If a newer daily
+    snapshot exists than the one last rendered, mark every channel and org dirty
+    (in place) so quiet channels pick up the new numbers. Returns True if so."""
+    dates = [p[-1][0] for p in _SUBS_POINTS.values() if p]
+    if not dates:
+        return False
+    latest = max(dates).isoformat()
+    try:
+        state = json.loads(SUBS_STATE_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        state = {}
+    if state.get("rendered_through") == latest:
+        return False
+    dirty_channels.update(resolved_channels)
+    dirty_orgs.update(ORG_MAP)
+    log.info("New subscriber snapshot (%s) — refreshing all channel/org/growth pages.", latest)
+    return True
+
+
+def mark_subs_rendered() -> None:
+    """Call after pages are written and the manifest is saved."""
+    dates = [p[-1][0] for p in _SUBS_POINTS.values() if p]
+    if not dates:
+        return
+    try:
+        SUBS_STATE_PATH.write_text(
+            json.dumps({"rendered_through": max(dates).isoformat()}), encoding="utf-8")
+    except Exception as e:
+        log.warning("Could not save subs_state.json: %s", e)
+
+
+# Injected into <head> of org / channel / growth pages via _html_head(extra_scripts=...).
+# Uses the dashboard's existing CSS variables; --subs-up is the only new token.
+_SUBS_STYLE = """<style>
+:root { --subs-up: #47ffb2; }
+[data-theme="light"] { --subs-up: #0b7a4b; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --subs-up: #0b7a4b; } }
+.sp { display:inline-flex; border:1px solid var(--border); border-radius:99px; overflow:hidden;
+      font-family:var(--font-mono); font-size:0.58rem; line-height:1.5; white-space:nowrap; vertical-align:middle; }
+.sp .sk { padding:0 0.45rem; background:var(--surface2); color:var(--muted); letter-spacing:0.1em; }
+.sp .sv { padding:0 0.5rem; }
+.sv[hidden], .ohs-d[hidden], .sg-chart[hidden] { display:none !important; }
+.sv.up, .ohs-d.up { color:var(--subs-up); } .sv.dn, .ohs-d.dn { color:var(--red); }
+.sv.fl, .ohs-d.fl { color:var(--muted); }
+.sp .sv.up { background:color-mix(in srgb, var(--subs-up) 12%, transparent); }
+.sp .sv.dn { background:color-mix(in srgb, var(--red) 12%, transparent); }
+.ch-sub-delta { margin:0.35rem 0 0; min-height:1.15rem; }
+.ohs-sub { font-size:0.58rem; margin-top:0.1rem; } .sv-note { color:var(--muted); }
+.hero-meta-item .sp { margin-left:0.35rem; }
+.subs-spark { width:100%; height:44px; display:block; margin-top:0.6rem; }
+.subs-spark path { fill:none; stroke:var(--org-color); stroke-width:2; }
+.subs-drow { display:flex; justify-content:space-between; padding:0.5rem 1.25rem; border-top:1px solid var(--border); font-size:0.7rem; }
+.subs-dlbl { color:var(--muted); text-transform:uppercase; letter-spacing:0.12em; font-size:0.58rem; }
+.subs-drow .up { color:var(--subs-up); } .subs-drow .dn { color:var(--red); } .subs-drow .fl, .subs-pct { color:var(--muted); }
+.subs-more { display:block; padding:0.6rem 1.25rem; border-top:1px solid var(--border); font-size:0.62rem;
+             letter-spacing:0.1em; text-transform:uppercase; text-decoration:none; color:var(--accent-text); }
+.subs-more:hover { background:var(--surface2); }
+.sg-grid { stroke:var(--border); } .sg-ax { fill:var(--muted); font:10px var(--font-mono); }
+.sg-line { fill:none; stroke:var(--org-color); stroke-width:2; }
+.sg-up { fill:var(--subs-up); fill-opacity:0.75; } .sg-dn { fill:var(--red); fill-opacity:0.75; }
+.sg-legend { font-size:0.62rem; color:var(--muted); }
+.sg-key { display:inline-block; vertical-align:middle; margin-right:0.2rem; }
+.sg-key-line { width:14px; height:2px; background:var(--org-color); } .sg-key-bar { width:8px; height:10px; background:var(--subs-up); }
+.monthly-tbl .up { color:var(--subs-up); } .monthly-tbl .dn { color:var(--red); } .monthly-tbl .fl { color:var(--muted); }
+</style>"""
+
+
+
+# ══════════════════════════════════════════════════════════════════════════════
 # SHARED CSS + HTML HELPERS
 # ══════════════════════════════════════════════════════════════════════════════
 
@@ -1288,6 +1737,8 @@ _ORG_JS = """
   var rangeChips = rangeWrap ? rangeWrap.querySelectorAll('.range-chip') : [];
   var heroStreamsEl = document.querySelector('.org-hero-stats .js-streams');
   var heroPeakEl    = document.querySelector('.org-hero-stats .js-peak');
+  var growthChip = null;
+  chips.forEach(function (c) { if (c.textContent.trim() === 'Growth') growthChip = c; });
   var mode  = 'subs';   // 'subs' | 'peak' | 'likes' | 'streams' | 'az'
   var range = '30d';    // '7d' | '30d' | 'all'
 
@@ -1311,13 +1762,32 @@ _ORG_JS = """
       });
     } else {
       var map = { 'subs': 'data-subs', 'likes': 'data-likes',
-                  'peak': 'data-peak-' + range, 'streams': 'data-streams-' + range };
+                  'peak': 'data-peak-' + range, 'streams': 'data-streams-' + range,
+                  'growth': 'data-g-' + range };
       cards.sort(function (a, b) { return getVal(b, map[mode]) - getVal(a, map[mode]); });
     }
     cards.forEach(function (c) { grid.appendChild(c); });
   }
 
   function applyRange() {
+    // Subscriber growth exists for 7D and 30D only; ALL hides every delta and
+    // the Growth sort chip (falling back to Subscribers if it was active).
+    var allRange = range === 'all';
+    document.querySelectorAll('[data-sr]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-sr') !== range;
+    });
+    document.querySelectorAll('.js-subs-wrap').forEach(function (el) {
+      el.style.visibility = allRange ? 'hidden' : '';
+    });
+    if (growthChip) {
+      growthChip.style.display = allRange ? 'none' : '';
+      if (allRange && mode === 'growth') {
+        mode = 'subs';
+        chips.forEach(function (c) {
+          c.classList.toggle('active', c.textContent.trim() === 'Subscribers');
+        });
+      }
+    }
     if (grid) {
       Array.from(grid.querySelectorAll('.channel-card')).forEach(function (card) {
         var streamsEl = card.querySelector('.js-streams');
@@ -1344,6 +1814,7 @@ _ORG_JS = """
     'Peak CCV':    'peak',
     'Peak Likes':  'likes',
     'Streams':     'streams',
+    'Growth':      'growth',
     'A–Z':   'az',
   };
 
@@ -1446,6 +1917,10 @@ def write_index(total_streams: int, total_channels: int, generated_at: str,
         # straight into the homepage instead. write_org_page() is simply
         # never called for this org (see regenerate_org_pages()).
         org_slug, org = next(iter(ORG_MAP.items()))
+        idx_ch_ids     = [channel_ids_map.get(e[0], "") for e in org["channels"]]
+        org_delta_html = org_combined_delta(idx_ch_ids)
+        has_any_growth = any(c in _SUBS and not _SUBS[c].get("hidden") for c in idx_ch_ids)
+        growth_chip    = '<span class="sort-chip">Growth</span>' if has_any_growth else ''
         cards = ""
         for entry in org["channels"]:
             ch_name   = entry[0]
@@ -1481,10 +1956,14 @@ def write_index(total_streams: int, total_channels: int, generated_at: str,
                 avatar_html = f'<div class="channel-avatar-placeholder">{initials}</div>'
 
             role_lbl = "Org Channel" if ch_type == "org" else "Talent"
+            # SUBS delta pill: pre-rendered for 7d/30d; hidden by the range chips on ALL.
+            sub_pill_html = f'<div class="ch-sub-delta js-subs-wrap">{render_subs_pill(ch_id)}</div>'
+            g7, g30 = growth_sort_values(ch_id)
 
             cards += (
                 f'\n    <a class="channel-card" href="{org_slug}/{ch_slug}/index.html"'
                 f' data-name="{esc(ch_name)}" data-subs="{sub_count}" data-likes="{ch_likes}"'
+                f' data-g-7d="{g7}" data-g-30d="{g30}"'
                 f' data-streams-7d="{ch_windows["7d"]["streams"]}" data-streams-30d="{ch_windows["30d"]["streams"]}" data-streams-all="{ch_windows["all"]["streams"]}"'
                 f' data-peak-7d="{ch_windows["7d"]["peak"]}" data-peak-30d="{ch_windows["30d"]["peak"]}" data-peak-all="{ch_windows["all"]["peak"]}">\n'
                 f'      <div class="ch-card-top">\n'
@@ -1494,6 +1973,7 @@ def write_index(total_streams: int, total_channels: int, generated_at: str,
                 f'      <div class="ch-card-name-wrap">\n'
                 f'        <div class="ch-card-name">{esc(ch_name)}</div>\n'
                 f'        <div class="ch-card-role">{role_lbl}</div>\n'
+                f'        {sub_pill_html}\n'
                 f'      </div>\n'
                 f'      <div class="ch-card-stat-grid">\n'
                 f'        <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">{fmt_subs(sub_count)}</div></div>\n'
@@ -1539,7 +2019,7 @@ def write_index(total_streams: int, total_channels: int, generated_at: str,
             f'          <div class="ohs"><div class="ohs-val js-streams">{w30["streams"]}</div><div class="ohs-lbl">Streams</div></div>\n'
             f'          <div class="ohs"><div class="ohs-val" id="idxLiveCount">{sitewide_live}</div><div class="ohs-lbl">Live now</div></div>\n'
             f'          <div class="ohs"><div class="ohs-val js-peak">{fmt_compact(w30["peak"]) if w30["peak"] else "—"}</div><div class="ohs-lbl">Peak CCV</div></div>\n'
-            f'          <div class="ohs"><div class="ohs-val">{fmt_subs(total_subs)}</div><div class="ohs-lbl">Combined subs</div></div>\n'
+            f'          <div class="ohs"><div class="ohs-val">{fmt_subs(total_subs)}</div><div class="ohs-lbl">Combined subs</div>{org_delta_html}</div>\n'
             f'        </div>\n'
             f'      </div>\n'
             f'    </div>\n'
@@ -1550,12 +2030,14 @@ def write_index(total_streams: int, total_channels: int, generated_at: str,
             f'    <span class="sort-chip">Peak CCV</span>\n'
             f'    <span class="sort-chip">Peak Likes</span>\n'
             f'    <span class="sort-chip">Streams</span>\n'
+            f'    {growth_chip}\n'
             f'    <span class="sort-chip">A&#8211;Z</span>\n'
             f'  </div>\n'
             f'  <div class="channels-grid">{cards}\n  </div>\n'
         )
 
-        html = _html_head("Independent VTubers", 0, org["color"], org["color_light"], live_count=sitewide_live) + body + _html_foot(0, 'org')
+        html = _html_head("Independent VTubers", 0, org["color"], org["color_light"],
+                          extra_scripts=_SUBS_STYLE, live_count=sitewide_live) + body + _html_foot(0, 'org')
         (OUTPUT_DIR / "index.html").write_text(html, encoding="utf-8")
         log.info("Written: index.html (single-org, channel grid folded in)")
         return
@@ -2219,6 +2701,8 @@ def write_channel_page(org_slug: str, org: dict, ch_name: str,
         '      wrap.querySelectorAll(".range-chip").forEach(function(c){ c.classList.remove("active"); });\n'
         '      chip.classList.add("active");\n'
         '      var range = chip.getAttribute("data-range") || "30d";\n'
+        '      document.querySelectorAll("[data-sr]").forEach(function(el){ el.hidden = el.getAttribute("data-sr") !== range; });\n'
+        '      document.querySelectorAll(".js-subs-wrap").forEach(function(el){ el.style.visibility = range === "all" ? "hidden" : ""; });\n'
         '      if (streamsEl) streamsEl.textContent = wrap.getAttribute("data-streams-" + range) || "0";\n'
         '      if (peakEl) {\n'
         '        var p = wrap.getAttribute("data-peak-" + range) || "0";\n'
@@ -2249,6 +2733,11 @@ def write_channel_page(org_slug: str, org: dict, ch_name: str,
 
     yt_url = f"https://youtube.com/channel/{ch_id}" if ch_id else "#"
 
+    # subscriber growth bits (hero delta follows the 7D/30D chips, hidden on ALL)
+    _hero_pill = render_subs_pill(ch_id, label=False)
+    hero_subs_delta = f'<span class="js-subs-wrap">{_hero_pill}</span>' if _hero_pill else ''
+    subs_spark, subs_rows = render_channel_subs_panel(ch_id)
+
     body = (
         bc
         # ── hero ──
@@ -2263,7 +2752,7 @@ def write_channel_page(org_slug: str, org: dict, ch_name: str,
         f'        </div>\n'
         f'        <div class="hero-name">{esc(ch_name)}</div>\n'
         f'        <div class="hero-meta-row">\n'
-        f'          <div class="hero-meta-item"><span>Subscribers</span><strong>{sub_fmt}</strong></div>\n'
+        f'          <div class="hero-meta-item"><span>Subscribers</span><strong>{sub_fmt}</strong>{hero_subs_delta}</div>\n'
         f'          <div class="hero-meta-item"><span>Total views</span><strong>{fmt(sum(s.get("view_count") or 0 for s in streams))}</strong></div>\n'
         f'          <div class="hero-meta-item"><span>Tracking</span><strong>{window_str}</strong></div>\n'
         f'        </div>\n'
@@ -2316,7 +2805,9 @@ def write_channel_page(org_slug: str, org: dict, ch_name: str,
         f'        <div class="subs-body">\n'
         f'          <div class="subs-count">{sub_fmt}</div>\n'
         f'          <div class="subs-label">YouTube subscribers</div>\n'
+        f'          {subs_spark}\n'
         f'        </div>\n'
+        f'        {subs_rows}\n'
         f'      </div>\n'
         # 3. channel records
         + f'      <div class="side-panel">\n'
@@ -2340,7 +2831,8 @@ def write_channel_page(org_slug: str, org: dict, ch_name: str,
         + range_js
     )
 
-    html = _html_head(ch_name, 2, org["color"], org["color_light"]) + body + _html_foot(2)
+    html = _html_head(ch_name, 2, org["color"], org["color_light"],
+                      extra_scripts=_SUBS_STYLE) + body + _html_foot(2)
     (ch_dir / "index.html").write_text(html, encoding="utf-8")
     log.info("  Written: %s/%s/index.html", org_slug, ch_slug)
 
@@ -2677,6 +3169,7 @@ def load_channel_maps(conn) -> tuple[dict, dict, dict]:
     log.info("Fetched %d logo(s) and %d subscriber count(s).", len(logos), len(subscribers))
 
     _load_schema_cache(conn, [ch["table_name"] for ch in db_channels])
+    load_subscriber_stats(conn)
 
     return channel_ids_map, logos, subscribers, db_by_name, db_by_id
 
@@ -2931,6 +3424,11 @@ def build_dirty_work_list(resolved_channels: dict, all_streams_by_channel: dict,
     return dirty_work
 
 
+def _write_channel_and_growth(org_slug, org, ch_name, streams, logos, channel_ids_map, subscribers):
+    write_channel_page(org_slug, org, ch_name, streams, logos, channel_ids_map, subscribers)
+    write_growth_page(org_slug, org, ch_name, channel_ids_map.get(ch_name, ""))
+
+
 def regenerate_channel_pages(resolved_channels: dict, dirty_channels: set,
                               all_streams_by_channel: dict, logos: dict,
                               channel_ids_map: dict, subscribers: dict,
@@ -2951,7 +3449,7 @@ def regenerate_channel_pages(resolved_channels: dict, dirty_channels: set,
 
     if channel_write_args:
         with ThreadPoolExecutor(max_workers=min(max_workers, len(channel_write_args))) as pool:
-            futs = [pool.submit(write_channel_page, *a) for a in channel_write_args]
+            futs = [pool.submit(_write_channel_and_growth, *a) for a in channel_write_args]
             for fut in as_completed(futs):
                 try:
                     fut.result()
