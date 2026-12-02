@@ -18,6 +18,9 @@ What this script does:
   - Rebuilds EVERY channel page and EVERY org page unconditionally, ignoring
     dirty-tracking entirely.
   - Rebuilds the index page.
+  - Writes every channel's subscriber growth page (growth.html) — regenerate_channel_pages
+    does this alongside each channel page — and records the snapshot date it rendered
+    through (dashboard/subs_state.json) so the hourly backfill doesn't redo it.
 
 What this script deliberately does NOT do:
   - It does not touch stream (per-video) pages. Those are addressed by
@@ -38,7 +41,7 @@ from dashboard_core import (
     get_conn, get_history_conn,
     setup_output_dirs, load_channel_maps, resolve_channels,
     fetch_all_streams, regenerate_channel_pages, regenerate_org_pages,
-    write_index, ORG_MAP,
+    write_index, ORG_MAP, mark_subs_rendered,
 )
 
 
@@ -85,16 +88,9 @@ def force_regen() -> None:
     )
 
     generated_at = _now_local().strftime("%Y-%m-%d %H:%M WIB")
-    write_index(
-        total_streams,
-        total_channels,
-        generated_at,
-        stream_counts,
-        all_streams_by_channel,
-        logos,
-        channel_ids_map,
-        subscribers,
-    )
+    write_index(total_streams, total_channels, generated_at,
+                stream_counts, all_streams_by_channel)
+    mark_subs_rendered()
 
     conn.close()
     hist.close()
