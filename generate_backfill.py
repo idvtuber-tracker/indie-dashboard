@@ -67,7 +67,7 @@ def generate_backfill() -> None:
     # quiet channel would never show the new numbers. If a newer snapshot date
     # exists than the one last rendered (dashboard/subs_state.json), this marks
     # EVERY channel and org dirty (in place). Stream pages are not affected.
-    subs_refresh = apply_subs_refresh(resolved_channels, dirty_channels, dirty_orgs)
+    subs_refresh = apply_subs_refresh(resolved_channels, dirty_channels)
 
     log.info(
         "Backfill build plan: %d stream page(s), %d channel page(s), "
