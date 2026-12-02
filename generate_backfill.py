@@ -33,6 +33,7 @@ from dashboard_core import (
     fetch_all_streams, compute_dirty_set, build_dirty_work_list,
     generate_stream_pages, regenerate_channel_pages, regenerate_org_pages,
     write_index, write_search_index, write_live_page,
+    apply_subs_refresh, mark_subs_rendered,
 )
 
 
@@ -67,7 +68,7 @@ def generate_backfill() -> None:
     # quiet channel would never show the new numbers. If a newer snapshot date
     # exists than the one last rendered (dashboard/subs_state.json), this marks
     # EVERY channel and org dirty (in place). Stream pages are not affected.
-    subs_refresh = apply_subs_refresh(resolved_channels, dirty_channels)
+    subs_refresh = apply_subs_refresh(resolved_channels, dirty_channels, dirty_orgs)
 
     log.info(
         "Backfill build plan: %d stream page(s), %d channel page(s), "
