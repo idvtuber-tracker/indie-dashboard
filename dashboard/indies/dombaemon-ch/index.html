@@ -16,7 +16,38 @@
   gtag('js', new Date());
   gtag('config', 'G-29RTBLR6HQ');
 </script>
-
+<style>
+:root { --subs-up: #47ffb2; }
+[data-theme="light"] { --subs-up: #0b7a4b; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --subs-up: #0b7a4b; } }
+.sp { display:inline-flex; border:1px solid var(--border); border-radius:99px; overflow:hidden;
+      font-family:var(--font-mono); font-size:0.58rem; line-height:1.5; white-space:nowrap; vertical-align:middle; }
+.sp .sk { padding:0 0.45rem; background:var(--surface2); color:var(--muted); letter-spacing:0.1em; }
+.sp .sv { padding:0 0.5rem; }
+.sv[hidden], .ohs-d[hidden], .sg-chart[hidden] { display:none !important; }
+.sv.up, .ohs-d.up { color:var(--subs-up); } .sv.dn, .ohs-d.dn { color:var(--red); }
+.sv.fl, .ohs-d.fl { color:var(--muted); }
+.sp .sv.up { background:color-mix(in srgb, var(--subs-up) 12%, transparent); }
+.sp .sv.dn { background:color-mix(in srgb, var(--red) 12%, transparent); }
+.ch-sub-delta { margin:0.35rem 0 0; min-height:1.15rem; }
+.ohs-sub { font-size:0.58rem; margin-top:0.1rem; } .sv-note { color:var(--muted); }
+.hero-meta-item .sp { margin-left:0.35rem; }
+.subs-spark { width:100%; height:44px; display:block; margin-top:0.6rem; }
+.subs-spark path { fill:none; stroke:var(--org-color); stroke-width:2; }
+.subs-drow { display:flex; justify-content:space-between; padding:0.5rem 1.25rem; border-top:1px solid var(--border); font-size:0.7rem; }
+.subs-dlbl { color:var(--muted); text-transform:uppercase; letter-spacing:0.12em; font-size:0.58rem; }
+.subs-drow .up { color:var(--subs-up); } .subs-drow .dn { color:var(--red); } .subs-drow .fl, .subs-pct { color:var(--muted); }
+.subs-more { display:block; padding:0.6rem 1.25rem; border-top:1px solid var(--border); font-size:0.62rem;
+             letter-spacing:0.1em; text-transform:uppercase; text-decoration:none; color:var(--accent-text); }
+.subs-more:hover { background:var(--surface2); }
+.sg-grid { stroke:var(--border); } .sg-ax { fill:var(--muted); font:10px var(--font-mono); }
+.sg-line { fill:none; stroke:var(--org-color); stroke-width:2; }
+.sg-up { fill:var(--subs-up); fill-opacity:0.75; } .sg-dn { fill:var(--red); fill-opacity:0.75; }
+.sg-legend { font-size:0.62rem; color:var(--muted); }
+.sg-key { display:inline-block; vertical-align:middle; margin-right:0.2rem; }
+.sg-key-line { width:14px; height:2px; background:var(--org-color); } .sg-key-bar { width:8px; height:10px; background:var(--subs-up); }
+.monthly-tbl .up { color:var(--subs-up); } .monthly-tbl .dn { color:var(--red); } .monthly-tbl .fl { color:var(--muted); }
+</style>
 <link rel="stylesheet" href="../../theme.css">
 <link rel="stylesheet" href="../../dashboard.css">
 <style>
@@ -58,7 +89,7 @@
         </div>
         <div class="hero-name">Dombaemon Ch.</div>
         <div class="hero-meta-row">
-          <div class="hero-meta-item"><span>Subscribers</span><strong>1,340</strong></div>
+          <div class="hero-meta-item"><span>Subscribers</span><strong>1,340</strong><span class="js-subs-wrap"><span class="sp"><span class="sv fl" data-sr="7d" hidden>collecting · 0d</span><span class="sv fl" data-sr="30d">collecting · 0d</span></span></span></div>
           <div class="hero-meta-item"><span>Total views</span><strong>4,500</strong></div>
           <div class="hero-meta-item"><span>Tracking</span><strong>Oct 2026 – Nov 2026</strong></div>
         </div>
@@ -68,7 +99,7 @@
       </div>
     </div>
   </div>
-  <div class="range-chips" id="channelRange" data-streams-7d="4" data-streams-30d="18" data-streams-all="22" data-peak-7d="9" data-peak-30d="44" data-peak-all="49" style="margin-bottom:0.75rem;">
+  <div class="range-chips" id="channelRange" data-streams-7d="3" data-streams-30d="18" data-streams-all="22" data-peak-7d="9" data-peak-30d="44" data-peak-all="49" style="margin-bottom:0.75rem;">
     <span class="range-chip" data-range="7d">7D</span>
     <span class="range-chip active" data-range="30d">30D</span>
     <span class="range-chip" data-range="all">ALL</span>
@@ -712,7 +743,9 @@
         <div class="subs-body">
           <div class="subs-count">1,340</div>
           <div class="subs-label">YouTube subscribers</div>
+          
         </div>
+        <div class="subs-drow"><span class="subs-dlbl">7 days</span><span><span class="fl">collecting · 0d</span></span></div><div class="subs-drow"><span class="subs-dlbl">30 days</span><span><span class="fl">collecting · 0d</span></span></div>
       </div>
       <div class="side-panel">
         <div class="panel-hdr">Channel records</div>
@@ -759,6 +792,8 @@
       wrap.querySelectorAll(".range-chip").forEach(function(c){ c.classList.remove("active"); });
       chip.classList.add("active");
       var range = chip.getAttribute("data-range") || "30d";
+      document.querySelectorAll("[data-sr]").forEach(function(el){ el.hidden = el.getAttribute("data-sr") !== range; });
+      document.querySelectorAll(".js-subs-wrap").forEach(function(el){ el.style.visibility = range === "all" ? "hidden" : ""; });
       if (streamsEl) streamsEl.textContent = wrap.getAttribute("data-streams-" + range) || "0";
       if (peakEl) {
         var p = wrap.getAttribute("data-peak-" + range) || "0";
