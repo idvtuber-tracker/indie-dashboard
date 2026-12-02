@@ -47,13 +47,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.HISTORY_REPO_PAT }}
         run: |
-          mkdir -p idvt-history
+          mkdir -p idvt-indie-history
           if gh release download data \
-              --repo "${{ github.repository_owner }}/idvt-history" \
+              --repo "${{ github.repository_owner }}/idvt-indie-history" \
               --pattern history.db \
-              --dir idvt-history \
+              --dir idvt-indie-history \
               --clobber 2>/dev/null; then
-            echo "history.db downloaded ($(du -h idvt-history/history.db | cut -f1))."
+            echo "history.db downloaded ($(du -h idvt-indie-history/history.db | cut -f1))."
           else
             echo "No history.db asset found — dashboard will build without archived data."
           fi
@@ -69,12 +69,12 @@ jobs:
 
       - name: Clear stale LIVE manifest entries
         env:
-          HISTORY_DB_PATH: ${{ github.workspace }}/idvt-history/history.db
+          HISTORY_DB_PATH: ${{ github.workspace }}/idvt-indie-history/history.db
         run: python fix_stale_live_pages.py
 
       - name: Regenerate cleared pages via backfill
         env:
-          HISTORY_DB_PATH: ${{ github.workspace }}/idvt-history/history.db
+          HISTORY_DB_PATH: ${{ github.workspace }}/idvt-indie-history/history.db
         run: python generate_backfill.py
 
       - name: Upload Pages artifact
