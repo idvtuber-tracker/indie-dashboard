@@ -62,13 +62,21 @@ def generate_backfill() -> None:
         all_streams_by_channel, manifest, include_new_vods=True
     )
 
+    # Subscriber growth: channel_stats_daily gets one new snapshot per day, and
+    # channel/org/growth pages only regenerate when a stream is dirty — so a
+    # quiet channel would never show the new numbers. If a newer snapshot date
+    # exists than the one last rendered (dashboard/subs_state.json), this marks
+    # EVERY channel and org dirty (in place). Stream pages are not affected.
+    subs_refresh = apply_subs_refresh(resolved_channels, dirty_channels, dirty_orgs)
+
     log.info(
         "Backfill build plan: %d stream page(s), %d channel page(s), "
-        "%d org page(s).",
-        len(dirty_video_ids), len(dirty_channels), len(dirty_orgs)
+        "%d org page(s)%s.",
+        len(dirty_video_ids), len(dirty_channels), len(dirty_orgs),
+        " (includes daily subscriber refresh)" if subs_refresh else ""
     )
 
-    if not dirty_video_ids:
+    if not dirty_video_ids and not subs_refresh:
         log.info("Nothing to backfill for stream pages — manifest is fully reconciled.")
         # Still worth refreshing search-index.json/live.html even with no
         # dirty streams: channel/org metadata (subscriber counts, who's
@@ -112,12 +120,15 @@ def generate_backfill() -> None:
 
     generated_at = _now_local().strftime("%Y-%m-%d %H:%M WIB")
     write_index(total_streams, total_channels, generated_at,
-                stream_counts, all_streams_by_channel,
-                logos, channel_ids_map, subscribers)
+                stream_counts, all_streams_by_channel)
+                
     write_search_index(resolved_channels, all_streams_by_channel)
     write_live_page(all_streams_by_channel, logos, channel_ids_map)
 
     save_manifest(manifest)
+    if subs_refresh:
+        # Only after pages are written, so a crash mid-run retries next hour.
+        mark_subs_rendered()
     conn.close()
     if hist:
         hist.close()
