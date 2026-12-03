@@ -9146,7 +9146,7 @@
     "ch_slug": "10jin",
     "ch_name": "10JIN",
     "status": "live",
-    "generated_at": "2026-12-03 18:01 WIB"
+    "generated_at": "2026-12-03 18:34 WIB"
   },
   "8AvmX8II2YE": {
     "org_slug": "indies",
@@ -9174,7 +9174,7 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-03 18:01 WIB"
+    "generated_at": "2026-12-03 18:34 WIB"
   },
   "Z-SkiDlz01k": {
     "org_slug": "indies",
@@ -9194,7 +9194,21 @@
     "org_slug": "indies",
     "ch_slug": "senka",
     "ch_name": "Senka",
+    "status": "vod",
+    "generated_at": "2026-12-03 18:34 WIB"
+  },
+  "W3uMGko5UVM": {
+    "org_slug": "indies",
+    "ch_slug": "lavatia-laflarld",
+    "ch_name": "Lavatia Laflarld",
     "status": "live",
-    "generated_at": "2026-12-03 18:01 WIB"
+    "generated_at": "2026-12-03 18:34 WIB"
+  },
+  "ijZaJY-O-tA": {
+    "org_slug": "indies",
+    "ch_slug": "bianca-hantu",
+    "ch_name": "Bianca Hantu",
+    "status": "live",
+    "generated_at": "2026-12-03 18:34 WIB"
   }
 }
