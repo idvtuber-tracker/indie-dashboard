@@ -1,0 +1,78 @@
+name: Diagnose Subscriber Growth (one-off)
+
+# READ-ONLY diagnostic. Runs diagnose_subs.py, which loads channel_stats_daily
+# (live Postgres + history.db) and reports why growth.html pages are or are not
+# being generated: snapshot dates found, ORG_MAP channels with rows, channel_ids
+# that don't match, and a per-channel outcome. It writes no pages, does not
+# deploy, and does not touch the manifest, so it is safe to run at any time and
+# needs no concurrency group.
+#
+# Delete this file (and diagnose_subs.py) once growth pages generate correctly.
+#
+# Place it in the dashboard repo: .github/workflows/diagnose_subs.yml
+# diagnose_subs.py goes in the repo root, next to dashboard_core.py.
+#
+# INDIE REPO: change HISTORY_REPO below from idvt-history to idvt-indie-history.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+
+    env:
+      AIVEN_DATABASE_URL: ${{ secrets.AIVEN_DATABASE_URL }}
+      HISTORY_REPO:       idvt-history          # indie: idvt-indie-history
+      HISTORY_DB_PATH:    ${{ github.workspace }}/idvt-history/history.db
+      PYTHONUTF8:         "1"
+      PYTHONIOENCODING:   "utf-8"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # history.db now lives in a release asset. If this step fails (wrong tag,
+      # token without access to the private repo), the diagnostic still runs
+      # and reports on the live Postgres rows only; the archive part will just
+      # say history.db was not found.
+      - name: Download history.db from release asset
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.HISTORY_REPO_PAT }}
+        run: |
+          mkdir -p idvt-history
+          gh release download \
+            --repo "${{ github.repository_owner }}/${HISTORY_REPO}" \
+            --pattern "history.db" \
+            --dir idvt-history --clobber
+          ls -la idvt-history
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # shell: bash enables pipefail, so a crash in the script still fails the
+      # step even though its output goes through tee.
+      - name: Run diagnose_subs.py
+        shell: bash
+        run: python diagnose_subs.py 2>&1 | tee diagnose_output.txt
+
+      - name: Show result in the job summary
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo '### Subscriber growth diagnostic'
+            echo '```'
+            cat diagnose_output.txt 2>/dev/null || echo "(no output captured)"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
