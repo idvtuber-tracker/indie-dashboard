@@ -9131,7 +9131,14 @@
     "org_slug": "indies",
     "ch_slug": "lavatia-laflarld",
     "ch_name": "Lavatia Laflarld",
+    "status": "vod",
+    "generated_at": "2026-12-03 11:01 WIB"
+  },
+  "6SpdSZugdtE": {
+    "org_slug": "indies",
+    "ch_slug": "ellyra-yoora-ch",
+    "ch_name": "Ellyra Yoora ch.",
     "status": "live",
-    "generated_at": "2026-12-03 10:02 WIB"
+    "generated_at": "2026-12-03 11:01 WIB"
   }
 }
