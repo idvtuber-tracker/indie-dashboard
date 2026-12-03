@@ -9229,8 +9229,8 @@
     "org_slug": "indies",
     "ch_slug": "rieru-shindou-ch-davidbeatt",
     "ch_name": "Rieru Shindou Ch.〖 Davidbeatt 】",
-    "status": "live",
-    "generated_at": "2026-12-04 01:59 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-04 04:55 WIB"
   },
   "ruQzZ4U1NMo": {
     "org_slug": "indies",
@@ -9315,5 +9315,12 @@
     "ch_name": "Amarynn",
     "status": "vod",
     "generated_at": "2026-12-04 00:56 WIB"
+  },
+  "yCCVuzNo5cQ": {
+    "org_slug": "indies",
+    "ch_slug": "dombaemon-ch",
+    "ch_name": "Dombaemon Ch.",
+    "status": "live",
+    "generated_at": "2026-12-04 04:55 WIB"
   }
 }
