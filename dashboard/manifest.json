@@ -9146,7 +9146,7 @@
     "ch_slug": "10jin",
     "ch_name": "10JIN",
     "status": "live",
-    "generated_at": "2026-12-03 19:38 WIB"
+    "generated_at": "2026-12-03 20:10 WIB"
   },
   "8AvmX8II2YE": {
     "org_slug": "indies",
@@ -9173,8 +9173,8 @@
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
-    "status": "live",
-    "generated_at": "2026-12-03 19:38 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-03 20:10 WIB"
   },
   "Z-SkiDlz01k": {
     "org_slug": "indies",
@@ -9209,27 +9209,48 @@
     "ch_slug": "bianca-hantu",
     "ch_name": "Bianca Hantu",
     "status": "live",
-    "generated_at": "2026-12-03 19:38 WIB"
+    "generated_at": "2026-12-03 20:10 WIB"
   },
   "jpS5sPG8HDc": {
     "org_slug": "indies",
     "ch_slug": "walherich",
     "ch_name": "Walherich",
     "status": "live",
-    "generated_at": "2026-12-03 19:38 WIB"
+    "generated_at": "2026-12-03 20:10 WIB"
   },
   "lfhRse6t4vM": {
     "org_slug": "indies",
     "ch_slug": "yukita-yokku-mabaru",
     "ch_name": "Yukita Yokku Mabaru",
     "status": "live",
-    "generated_at": "2026-12-03 19:38 WIB"
+    "generated_at": "2026-12-03 20:10 WIB"
   },
   "r2O_Rg2Rx8M": {
     "org_slug": "indies",
     "ch_slug": "rieru-shindou-ch-davidbeatt",
     "ch_name": "Rieru Shindou Ch.〖 Davidbeatt 】",
     "status": "live",
-    "generated_at": "2026-12-03 19:38 WIB"
+    "generated_at": "2026-12-03 20:10 WIB"
+  },
+  "ruQzZ4U1NMo": {
+    "org_slug": "indies",
+    "ch_slug": "key-oriesa-ch",
+    "ch_name": "Key Oriesa Ch.",
+    "status": "live",
+    "generated_at": "2026-12-03 20:10 WIB"
+  },
+  "b90HvfxV-is": {
+    "org_slug": "indies",
+    "ch_slug": "selena-amaris",
+    "ch_name": "Selena AmariS",
+    "status": "live",
+    "generated_at": "2026-12-03 20:10 WIB"
+  },
+  "Pue8aumP2s4": {
+    "org_slug": "indies",
+    "ch_slug": "pingu-ch",
+    "ch_name": "Pingu Ch.",
+    "status": "live",
+    "generated_at": "2026-12-03 20:10 WIB"
   }
 }
