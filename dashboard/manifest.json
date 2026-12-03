@@ -9139,20 +9139,27 @@
     "ch_slug": "ellyra-yoora-ch",
     "ch_name": "Ellyra Yoora ch.",
     "status": "live",
-    "generated_at": "2026-12-03 12:27 WIB"
+    "generated_at": "2026-12-03 12:43 WIB"
   },
   "GSB7v9uvG30": {
     "org_slug": "indies",
     "ch_slug": "10jin",
     "ch_name": "10JIN",
     "status": "live",
-    "generated_at": "2026-12-03 12:27 WIB"
+    "generated_at": "2026-12-03 12:43 WIB"
   },
   "8AvmX8II2YE": {
     "org_slug": "indies",
     "ch_slug": "chiyo-chiyori-vtuber",
     "ch_name": "Chiyo Chiyori | VTuber",
     "status": "live",
-    "generated_at": "2026-12-03 12:27 WIB"
+    "generated_at": "2026-12-03 12:43 WIB"
+  },
+  "zsJ0o63KXh0": {
+    "org_slug": "indies",
+    "ch_slug": "vanta-arissa-ch",
+    "ch_name": "Vanta Arissa Ch.",
+    "status": "live",
+    "generated_at": "2026-12-03 12:43 WIB"
   }
 }
