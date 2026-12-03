@@ -12,7 +12,7 @@ name: Diagnose Subscriber Growth (one-off)
 # Place it in the dashboard repo: .github/workflows/diagnose_subs.yml
 # diagnose_subs.py goes in the repo root, next to dashboard_core.py.
 #
-# INDIE REPO: change HISTORY_REPO below from idvt-history to idvt-indie-history.
+# INDIE REPO: change HISTORY_REPO below from idvt-indie-history to idvt-indie-history.
 
 on:
   workflow_dispatch:
@@ -26,8 +26,8 @@ jobs:
 
     env:
       AIVEN_DATABASE_URL: ${{ secrets.AIVEN_DATABASE_URL }}
-      HISTORY_REPO:       idvt-history          # indie: idvt-indie-history
-      HISTORY_DB_PATH:    ${{ github.workspace }}/idvt-history/history.db
+      HISTORY_REPO:       idvt-indie-history          # indie: idvt-indie-history
+      HISTORY_DB_PATH:    idvt-indie-history/history.db
       PYTHONUTF8:         "1"
       PYTHONIOENCODING:   "utf-8"
 
@@ -44,12 +44,12 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.HISTORY_REPO_PAT }}
         run: |
-          mkdir -p idvt-history
+          mkdir -p idvt-indie-history
           gh release download \
             --repo "${{ github.repository_owner }}/${HISTORY_REPO}" \
             --pattern "history.db" \
-            --dir idvt-history --clobber
-          ls -la idvt-history
+            --dir idvt-indie-history --clobber
+          ls -la idvt-indie-history
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
