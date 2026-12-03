@@ -9124,7 +9124,14 @@
     "org_slug": "indies",
     "ch_slug": "chelly-mcbunny",
     "ch_name": "Chelly McBunny",
+    "status": "vod",
+    "generated_at": "2026-12-03 09:00 WIB"
+  },
+  "vbLCWXZxoTg": {
+    "org_slug": "indies",
+    "ch_slug": "lavatia-laflarld",
+    "ch_name": "Lavatia Laflarld",
     "status": "live",
-    "generated_at": "2026-12-03 07:56 WIB"
+    "generated_at": "2026-12-03 09:00 WIB"
   }
 }
