@@ -9419,7 +9419,7 @@
     "ch_slug": "pingu-ch",
     "ch_name": "Pingu Ch.",
     "status": "live",
-    "generated_at": "2026-12-04 22:26 WIB"
+    "generated_at": "2026-12-04 22:41 WIB"
   },
   "YwquWv7OoKs": {
     "org_slug": "indies",
@@ -9433,7 +9433,7 @@
     "ch_slug": "chiyo-chiyori-vtuber",
     "ch_name": "Chiyo Chiyori | VTuber",
     "status": "live",
-    "generated_at": "2026-12-04 22:26 WIB"
+    "generated_at": "2026-12-04 22:41 WIB"
   },
   "ihjMiR0AIYE": {
     "org_slug": "indies",
@@ -9447,7 +9447,7 @@
     "ch_slug": "myrcella-enamourada-ch",
     "ch_name": "Myrcella Enamourada Ch.",
     "status": "live",
-    "generated_at": "2026-12-04 22:26 WIB"
+    "generated_at": "2026-12-04 22:41 WIB"
   },
   "TWLnGga1oTc": {
     "org_slug": "indies",
@@ -9461,7 +9461,7 @@
     "ch_slug": "zeyayaya",
     "ch_name": "Zeyayaya",
     "status": "live",
-    "generated_at": "2026-12-04 22:26 WIB"
+    "generated_at": "2026-12-04 22:41 WIB"
   },
   "J7-P1BTBoU4": {
     "org_slug": "indies",
@@ -9482,34 +9482,41 @@
     "ch_slug": "onic-kokoro-ch",
     "ch_name": "ONIC KOKORO Ch. こころ",
     "status": "live",
-    "generated_at": "2026-12-04 22:26 WIB"
+    "generated_at": "2026-12-04 22:41 WIB"
   },
   "o7MFsTZL_yE": {
     "org_slug": "indies",
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-04 22:26 WIB"
+    "generated_at": "2026-12-04 22:41 WIB"
   },
   "4YLmW1w_aUg": {
     "org_slug": "indies",
     "ch_slug": "arikyami",
     "ch_name": "arikyami",
     "status": "live",
-    "generated_at": "2026-12-04 22:26 WIB"
+    "generated_at": "2026-12-04 22:41 WIB"
   },
   "TNLHFw5pLOo": {
     "org_slug": "indies",
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-04 22:26 WIB"
+    "generated_at": "2026-12-04 22:41 WIB"
   },
   "98gOSE-lW-k": {
     "org_slug": "indies",
     "ch_slug": "kumis-aster-nihil-action",
     "ch_name": "Kumis Aster 〘 Nihil Action 〙",
     "status": "live",
-    "generated_at": "2026-12-04 22:26 WIB"
+    "generated_at": "2026-12-04 22:41 WIB"
+  },
+  "MpZ2JNz3IDI": {
+    "org_slug": "indies",
+    "ch_slug": "senka",
+    "ch_name": "Senka",
+    "status": "live",
+    "generated_at": "2026-12-04 22:41 WIB"
   }
 }
