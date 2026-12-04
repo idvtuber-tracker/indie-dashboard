@@ -9391,7 +9391,7 @@
     "ch_slug": "reila",
     "ch_name": "Reila",
     "status": "live",
-    "generated_at": "2026-12-04 20:17 WIB"
+    "generated_at": "2026-12-04 20:33 WIB"
   },
   "RzL-e_iXhFc": {
     "org_slug": "indies",
@@ -9405,69 +9405,76 @@
     "ch_slug": "yukita-yokku-mabaru",
     "ch_name": "Yukita Yokku Mabaru",
     "status": "live",
-    "generated_at": "2026-12-04 20:17 WIB"
+    "generated_at": "2026-12-04 20:33 WIB"
   },
   "SiGo4gg5yac": {
     "org_slug": "indies",
     "ch_slug": "risa-kanae-ch",
     "ch_name": "Risa Kanae Ch.",
-    "status": "live",
-    "generated_at": "2026-12-04 20:17 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-04 20:33 WIB"
   },
   "FNegOMp-pgE": {
     "org_slug": "indies",
     "ch_slug": "pingu-ch",
     "ch_name": "Pingu Ch.",
     "status": "live",
-    "generated_at": "2026-12-04 20:17 WIB"
+    "generated_at": "2026-12-04 20:33 WIB"
   },
   "YwquWv7OoKs": {
     "org_slug": "indies",
     "ch_slug": "selena-amaris",
     "ch_name": "Selena AmariS",
     "status": "live",
-    "generated_at": "2026-12-04 20:17 WIB"
+    "generated_at": "2026-12-04 20:33 WIB"
   },
   "Xtowv1TtxmU": {
     "org_slug": "indies",
     "ch_slug": "chiyo-chiyori-vtuber",
     "ch_name": "Chiyo Chiyori | VTuber",
     "status": "live",
-    "generated_at": "2026-12-04 20:17 WIB"
+    "generated_at": "2026-12-04 20:33 WIB"
   },
   "ihjMiR0AIYE": {
     "org_slug": "indies",
     "ch_slug": "momochan-ch",
     "ch_name": "Momochan Ch.",
     "status": "live",
-    "generated_at": "2026-12-04 20:17 WIB"
+    "generated_at": "2026-12-04 20:33 WIB"
   },
   "rmd1W7Kav6k": {
     "org_slug": "indies",
     "ch_slug": "myrcella-enamourada-ch",
     "ch_name": "Myrcella Enamourada Ch.",
     "status": "live",
-    "generated_at": "2026-12-04 20:17 WIB"
+    "generated_at": "2026-12-04 20:33 WIB"
   },
   "TWLnGga1oTc": {
     "org_slug": "indies",
     "ch_slug": "senka",
     "ch_name": "Senka",
     "status": "live",
-    "generated_at": "2026-12-04 20:17 WIB"
+    "generated_at": "2026-12-04 20:33 WIB"
   },
   "60ck1eWKyqI": {
     "org_slug": "indies",
     "ch_slug": "zeyayaya",
     "ch_name": "Zeyayaya",
     "status": "live",
-    "generated_at": "2026-12-04 20:17 WIB"
+    "generated_at": "2026-12-04 20:33 WIB"
   },
   "J7-P1BTBoU4": {
     "org_slug": "indies",
     "ch_slug": "amelia-nicoletta",
     "ch_name": "Amelia Nicoletta",
     "status": "live",
-    "generated_at": "2026-12-04 20:17 WIB"
+    "generated_at": "2026-12-04 20:33 WIB"
+  },
+  "_l-PSqBhwd0": {
+    "org_slug": "indies",
+    "ch_slug": "bianca-hantu",
+    "ch_name": "Bianca Hantu",
+    "status": "live",
+    "generated_at": "2026-12-04 20:33 WIB"
   }
 }
