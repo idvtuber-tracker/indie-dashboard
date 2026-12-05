@@ -9573,7 +9573,7 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-05 22:22 WIB"
+    "generated_at": "2026-12-05 22:38 WIB"
   },
   "AJmOj0xQqqg": {
     "org_slug": "indies",
@@ -9615,14 +9615,14 @@
     "ch_slug": "justmiu-ch",
     "ch_name": "JustMiU ch.",
     "status": "live",
-    "generated_at": "2026-12-05 22:22 WIB"
+    "generated_at": "2026-12-05 22:38 WIB"
   },
   "cZ587A66TCY": {
     "org_slug": "indies",
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-05 22:22 WIB"
+    "generated_at": "2026-12-05 22:38 WIB"
   },
   "V7ofoUFzJAY": {
     "org_slug": "indies",
@@ -9635,15 +9635,15 @@
     "org_slug": "indies",
     "ch_slug": "amelia-nicoletta",
     "ch_name": "Amelia Nicoletta",
-    "status": "live",
-    "generated_at": "2026-12-05 22:22 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-05 22:38 WIB"
   },
   "JgPM6ZabD-E": {
     "org_slug": "indies",
     "ch_slug": "lonawyn",
     "ch_name": "lonawyn",
     "status": "live",
-    "generated_at": "2026-12-05 22:22 WIB"
+    "generated_at": "2026-12-05 22:38 WIB"
   },
   "wWLfjJEZzqI": {
     "org_slug": "indies",
@@ -9656,14 +9656,21 @@
     "org_slug": "indies",
     "ch_slug": "chiachasm",
     "ch_name": "Chiachasm / チアキャズム",
-    "status": "live",
-    "generated_at": "2026-12-05 22:22 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-05 22:38 WIB"
   },
   "jZITq-zw1Qg": {
     "org_slug": "indies",
     "ch_slug": "kumis-aster-nihil-action",
     "ch_name": "Kumis Aster 〘 Nihil Action 〙",
     "status": "live",
-    "generated_at": "2026-12-05 22:22 WIB"
+    "generated_at": "2026-12-05 22:38 WIB"
+  },
+  "ZQlHmWFxbEk": {
+    "org_slug": "indies",
+    "ch_slug": "onic-kokoro-ch",
+    "ch_name": "ONIC KOKORO Ch. こころ",
+    "status": "live",
+    "generated_at": "2026-12-05 22:38 WIB"
   }
 }
