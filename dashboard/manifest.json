@@ -9530,7 +9530,14 @@
     "org_slug": "indies",
     "ch_slug": "dombaemon-ch",
     "ch_name": "Dombaemon Ch.",
+    "status": "vod",
+    "generated_at": "2026-12-05 09:04 WIB"
+  },
+  "oOJlZSOebIE": {
+    "org_slug": "indies",
+    "ch_slug": "lavatia-laflarld",
+    "ch_name": "Lavatia Laflarld",
     "status": "live",
-    "generated_at": "2026-12-05 08:48 WIB"
+    "generated_at": "2026-12-05 09:04 WIB"
   }
 }
