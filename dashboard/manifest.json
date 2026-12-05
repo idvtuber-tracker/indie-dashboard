@@ -9544,7 +9544,14 @@
     "org_slug": "indies",
     "ch_slug": "urekanfaiz",
     "ch_name": "UrekanFaiz 〘 𝗢𝘁𝗵𝗼𝗸𝗢𝘁𝗵𝗼𝗸 〙",
+    "status": "vod",
+    "generated_at": "2026-12-05 12:00 WIB"
+  },
+  "7JriudKlHHE": {
+    "org_slug": "indies",
+    "ch_slug": "hon-nana-ch",
+    "ch_name": "Hon Nana Ch.",
     "status": "live",
-    "generated_at": "2026-12-05 11:27 WIB"
+    "generated_at": "2026-12-05 12:00 WIB"
   }
 }
