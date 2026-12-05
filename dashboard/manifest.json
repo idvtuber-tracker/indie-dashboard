@@ -9573,14 +9573,14 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-05 18:24 WIB"
+    "generated_at": "2026-12-05 18:40 WIB"
   },
   "AJmOj0xQqqg": {
     "org_slug": "indies",
     "ch_slug": "tsuzuri-neventine",
     "ch_name": "Tsuzuri Neventine",
     "status": "live",
-    "generated_at": "2026-12-05 18:24 WIB"
+    "generated_at": "2026-12-05 18:40 WIB"
   },
   "qElR4dpXO4Q": {
     "org_slug": "indies",
@@ -9595,5 +9595,12 @@
     "ch_name": "Lavatia Laflarld",
     "status": "vod",
     "generated_at": "2026-12-05 17:35 WIB"
+  },
+  "hDf-U8chwi8": {
+    "org_slug": "indies",
+    "ch_slug": "rupi-nephore",
+    "ch_name": "Rupi Nephore",
+    "status": "live",
+    "generated_at": "2026-12-05 18:40 WIB"
   }
 }
