@@ -9748,13 +9748,20 @@
     "ch_slug": "solace-amerta",
     "ch_name": "Solace Amerta",
     "status": "live",
-    "generated_at": "2026-12-06 19:01 WIB"
+    "generated_at": "2026-12-06 19:17 WIB"
   },
   "rWyr3qNq0N4": {
     "org_slug": "indies",
     "ch_slug": "dombaemon-ch",
     "ch_name": "Dombaemon Ch.",
+    "status": "vod",
+    "generated_at": "2026-12-06 19:17 WIB"
+  },
+  "k6AxTdA41dQ": {
+    "org_slug": "indies",
+    "ch_slug": "reila",
+    "ch_name": "Reila",
     "status": "live",
-    "generated_at": "2026-12-06 19:01 WIB"
+    "generated_at": "2026-12-06 19:17 WIB"
   }
 }
