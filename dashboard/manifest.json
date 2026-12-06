@@ -9698,7 +9698,14 @@
     "org_slug": "indies",
     "ch_slug": "araasaurus",
     "ch_name": "araasaurus",
+    "status": "vod",
+    "generated_at": "2026-12-06 12:56 WIB"
+  },
+  "qzZAi7QvNRo": {
+    "org_slug": "indies",
+    "ch_slug": "senka",
+    "ch_name": "Senka",
     "status": "live",
-    "generated_at": "2026-12-06 12:40 WIB"
+    "generated_at": "2026-12-06 12:56 WIB"
   }
 }
