@@ -9761,21 +9761,28 @@
     "org_slug": "indies",
     "ch_slug": "reila",
     "ch_name": "Reila",
-    "status": "live",
-    "generated_at": "2026-12-06 20:06 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-06 20:22 WIB"
   },
   "6MHSFEr9S2k": {
     "org_slug": "indies",
     "ch_slug": "dombaemon-ch",
     "ch_name": "Dombaemon Ch.",
     "status": "live",
-    "generated_at": "2026-12-06 20:06 WIB"
+    "generated_at": "2026-12-06 20:22 WIB"
   },
   "CVAqPCIntM0": {
     "org_slug": "indies",
     "ch_slug": "amarynn",
     "ch_name": "Amarynn",
     "status": "live",
-    "generated_at": "2026-12-06 20:06 WIB"
+    "generated_at": "2026-12-06 20:22 WIB"
+  },
+  "0U2Xr1_Ifzs": {
+    "org_slug": "indies",
+    "ch_slug": "kurohiko",
+    "ch_name": "Kurohiko",
+    "status": "live",
+    "generated_at": "2026-12-06 20:22 WIB"
   }
 }
