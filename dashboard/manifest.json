@@ -9706,13 +9706,20 @@
     "ch_slug": "senka",
     "ch_name": "Senka",
     "status": "live",
-    "generated_at": "2026-12-06 13:11 WIB"
+    "generated_at": "2026-12-06 13:44 WIB"
   },
   "Nku1W-w3gMA": {
     "org_slug": "indies",
     "ch_slug": "jelly-si-curut-bodas-ch",
     "ch_name": "Jelly si Curut Bodas Ch.",
     "status": "live",
-    "generated_at": "2026-12-06 13:11 WIB"
+    "generated_at": "2026-12-06 13:44 WIB"
+  },
+  "fJXtliDBnDo": {
+    "org_slug": "indies",
+    "ch_slug": "zeyayaya",
+    "ch_name": "Zeyayaya",
+    "status": "live",
+    "generated_at": "2026-12-06 13:44 WIB"
   }
 }
