@@ -9894,14 +9894,28 @@
     "org_slug": "indies",
     "ch_slug": "tsuzuri-neventine",
     "ch_name": "Tsuzuri Neventine",
-    "status": "live",
-    "generated_at": "2026-12-07 17:59 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-07 18:31 WIB"
   },
   "_fQai9gYC_s": {
     "org_slug": "indies",
     "ch_slug": "bianca-hantu",
     "ch_name": "Bianca Hantu",
     "status": "live",
-    "generated_at": "2026-12-07 17:59 WIB"
+    "generated_at": "2026-12-07 18:31 WIB"
+  },
+  "7HfrH1sOBS0": {
+    "org_slug": "indies",
+    "ch_slug": "arcannej",
+    "ch_name": "arcanneJ",
+    "status": "live",
+    "generated_at": "2026-12-07 18:31 WIB"
+  },
+  "yamZyG3brys": {
+    "org_slug": "indies",
+    "ch_slug": "vanta-arissa-ch",
+    "ch_name": "Vanta Arissa Ch.",
+    "status": "live",
+    "generated_at": "2026-12-07 18:31 WIB"
   }
 }
