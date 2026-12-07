@@ -9902,20 +9902,27 @@
     "ch_slug": "bianca-hantu",
     "ch_name": "Bianca Hantu",
     "status": "live",
-    "generated_at": "2026-12-07 18:31 WIB"
+    "generated_at": "2026-12-07 19:03 WIB"
   },
   "7HfrH1sOBS0": {
     "org_slug": "indies",
     "ch_slug": "arcannej",
     "ch_name": "arcanneJ",
     "status": "live",
-    "generated_at": "2026-12-07 18:31 WIB"
+    "generated_at": "2026-12-07 19:03 WIB"
   },
   "yamZyG3brys": {
     "org_slug": "indies",
     "ch_slug": "vanta-arissa-ch",
     "ch_name": "Vanta Arissa Ch.",
+    "status": "vod",
+    "generated_at": "2026-12-07 19:03 WIB"
+  },
+  "iw4KhNIpGHA": {
+    "org_slug": "indies",
+    "ch_slug": "onic-kokoro-ch",
+    "ch_name": "ONIC KOKORO Ch. こころ",
     "status": "live",
-    "generated_at": "2026-12-07 18:31 WIB"
+    "generated_at": "2026-12-07 19:03 WIB"
   }
 }
