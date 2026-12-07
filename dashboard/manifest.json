@@ -9887,14 +9887,21 @@
     "org_slug": "indies",
     "ch_slug": "caroline-phoenixa-ch",
     "ch_name": "Caroline Phoenixa Ch.",
-    "status": "live",
-    "generated_at": "2026-12-07 17:43 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-07 17:59 WIB"
   },
   "7yzrl64b1ks": {
     "org_slug": "indies",
     "ch_slug": "tsuzuri-neventine",
     "ch_name": "Tsuzuri Neventine",
     "status": "live",
-    "generated_at": "2026-12-07 17:43 WIB"
+    "generated_at": "2026-12-07 17:59 WIB"
+  },
+  "_fQai9gYC_s": {
+    "org_slug": "indies",
+    "ch_slug": "bianca-hantu",
+    "ch_name": "Bianca Hantu",
+    "status": "live",
+    "generated_at": "2026-12-07 17:59 WIB"
   }
 }
