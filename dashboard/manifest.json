@@ -10020,8 +10020,8 @@
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
-    "status": "live",
-    "generated_at": "2026-12-12 03:36 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-12 06:08 WIB"
   },
   "TLfRzz2FPkU": {
     "org_slug": "indies",
@@ -10076,7 +10076,14 @@
     "org_slug": "indies",
     "ch_slug": "senka",
     "ch_name": "Senka",
+    "status": "vod",
+    "generated_at": "2026-12-12 06:08 WIB"
+  },
+  "J5AgliFJpPs": {
+    "org_slug": "indies",
+    "ch_slug": "hon-nana-ch",
+    "ch_name": "Hon Nana Ch.",
     "status": "live",
-    "generated_at": "2026-12-12 03:36 WIB"
+    "generated_at": "2026-12-12 06:08 WIB"
   }
 }
