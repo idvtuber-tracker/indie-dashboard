@@ -10090,14 +10090,21 @@
     "org_slug": "indies",
     "ch_slug": "rupi-nephore",
     "ch_name": "Rupi Nephore",
-    "status": "live",
-    "generated_at": "2026-12-12 09:59 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-12 10:33 WIB"
   },
   "4OZJtHY_A9o": {
     "org_slug": "indies",
     "ch_slug": "lavatia-laflarld",
     "ch_name": "Lavatia Laflarld",
     "status": "live",
-    "generated_at": "2026-12-12 09:59 WIB"
+    "generated_at": "2026-12-12 10:33 WIB"
+  },
+  "cpgbpJpq6pE": {
+    "org_slug": "indies",
+    "ch_slug": "yukita-yokku-mabaru",
+    "ch_name": "Yukita Yokku Mabaru",
+    "status": "live",
+    "generated_at": "2026-12-12 10:33 WIB"
   }
 }
