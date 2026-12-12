@@ -10258,8 +10258,8 @@
     "org_slug": "indies",
     "ch_slug": "myrcella-enamourada-ch",
     "ch_name": "Myrcella Enamourada Ch.",
-    "status": "live",
-    "generated_at": "2026-12-13 01:47 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-13 03:19 WIB"
   },
   "_P7QTNbFgz4": {
     "org_slug": "indies",
@@ -10300,8 +10300,8 @@
     "org_slug": "indies",
     "ch_slug": "kumis-aster-nihil-action",
     "ch_name": "Kumis Aster 〘 Nihil Action 〙",
-    "status": "live",
-    "generated_at": "2026-12-13 01:47 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-13 03:19 WIB"
   },
   "5iYuImtesLI": {
     "org_slug": "indies",
@@ -10309,5 +10309,12 @@
     "ch_name": "Senka",
     "status": "vod",
     "generated_at": "2026-12-13 00:33 WIB"
+  },
+  "L_L4R-Mlx6s": {
+    "org_slug": "indies",
+    "ch_slug": "senka",
+    "ch_name": "Senka",
+    "status": "vod",
+    "generated_at": "2026-12-13 03:19 WIB"
   }
 }
