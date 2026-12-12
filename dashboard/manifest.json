@@ -10097,8 +10097,8 @@
     "org_slug": "indies",
     "ch_slug": "lavatia-laflarld",
     "ch_name": "Lavatia Laflarld",
-    "status": "live",
-    "generated_at": "2026-12-12 12:25 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-12 13:43 WIB"
   },
   "cpgbpJpq6pE": {
     "org_slug": "indies",
@@ -10134,5 +10134,12 @@
     "ch_name": "Selena AmariS",
     "status": "vod",
     "generated_at": "2026-12-12 11:54 WIB"
+  },
+  "jW-ViI4PvgQ": {
+    "org_slug": "indies",
+    "ch_slug": "arpina-helios-nihil-action",
+    "ch_name": "Arpina Helios〘 Nihil Action 〙",
+    "status": "live",
+    "generated_at": "2026-12-12 13:43 WIB"
   }
 }
