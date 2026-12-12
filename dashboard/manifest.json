@@ -10146,8 +10146,8 @@
     "org_slug": "indies",
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
-    "status": "live",
-    "generated_at": "2026-12-12 17:43 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-12 17:59 WIB"
   },
   "TlzmTJyCPII": {
     "org_slug": "indies",
@@ -10161,7 +10161,7 @@
     "ch_slug": "10jin",
     "ch_name": "10JIN",
     "status": "live",
-    "generated_at": "2026-12-12 17:43 WIB"
+    "generated_at": "2026-12-12 17:59 WIB"
   },
   "dCmIeclgW5c": {
     "org_slug": "indies",
@@ -10175,20 +10175,20 @@
     "ch_slug": "hon-nana-ch",
     "ch_name": "Hon Nana Ch.",
     "status": "live",
-    "generated_at": "2026-12-12 17:43 WIB"
+    "generated_at": "2026-12-12 17:59 WIB"
   },
   "eYIe4vWsHf0": {
     "org_slug": "indies",
     "ch_slug": "jelly-si-curut-bodas-ch",
     "ch_name": "Jelly si Curut Bodas Ch.",
-    "status": "live",
-    "generated_at": "2026-12-12 17:43 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-12 17:59 WIB"
   },
   "7_zScYWo5LE": {
     "org_slug": "indies",
     "ch_slug": "rupi-nephore",
     "ch_name": "Rupi Nephore",
     "status": "live",
-    "generated_at": "2026-12-12 17:43 WIB"
+    "generated_at": "2026-12-12 17:59 WIB"
   }
 }
