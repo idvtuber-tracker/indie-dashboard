@@ -10161,7 +10161,7 @@
     "ch_slug": "10jin",
     "ch_name": "10JIN",
     "status": "live",
-    "generated_at": "2026-12-12 20:23 WIB"
+    "generated_at": "2026-12-12 20:38 WIB"
   },
   "dCmIeclgW5c": {
     "org_slug": "indies",
@@ -10203,7 +10203,7 @@
     "ch_slug": "chiyo-chiyori-vtuber",
     "ch_name": "Chiyo Chiyori | VTuber",
     "status": "live",
-    "generated_at": "2026-12-12 20:23 WIB"
+    "generated_at": "2026-12-12 20:38 WIB"
   },
   "jZ6O0Uu6Kd4": {
     "org_slug": "indies",
@@ -10216,7 +10216,28 @@
     "org_slug": "indies",
     "ch_slug": "reila",
     "ch_name": "Reila",
+    "status": "vod",
+    "generated_at": "2026-12-12 20:38 WIB"
+  },
+  "yAgKdh1JjJk": {
+    "org_slug": "indies",
+    "ch_slug": "amelia-nicoletta",
+    "ch_name": "Amelia Nicoletta",
     "status": "live",
-    "generated_at": "2026-12-12 20:23 WIB"
+    "generated_at": "2026-12-12 20:38 WIB"
+  },
+  "XCgb3e4TYLc": {
+    "org_slug": "indies",
+    "ch_slug": "jiro-akito-ch",
+    "ch_name": "Jiro Akito Ch。",
+    "status": "live",
+    "generated_at": "2026-12-12 20:38 WIB"
+  },
+  "jC6PDuIrAZ4": {
+    "org_slug": "indies",
+    "ch_slug": "urekanfaiz",
+    "ch_name": "UrekanFaiz 〘 𝗢𝘁𝗵𝗼𝗸𝗢𝘁𝗵𝗼𝗸 〙",
+    "status": "live",
+    "generated_at": "2026-12-12 20:38 WIB"
   }
 }
