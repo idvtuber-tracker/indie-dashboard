@@ -10161,7 +10161,7 @@
     "ch_slug": "10jin",
     "ch_name": "10JIN",
     "status": "live",
-    "generated_at": "2026-12-12 17:59 WIB"
+    "generated_at": "2026-12-12 18:31 WIB"
   },
   "dCmIeclgW5c": {
     "org_slug": "indies",
@@ -10174,8 +10174,8 @@
     "org_slug": "indies",
     "ch_slug": "hon-nana-ch",
     "ch_name": "Hon Nana Ch.",
-    "status": "live",
-    "generated_at": "2026-12-12 17:59 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-12 18:31 WIB"
   },
   "eYIe4vWsHf0": {
     "org_slug": "indies",
@@ -10189,6 +10189,13 @@
     "ch_slug": "rupi-nephore",
     "ch_name": "Rupi Nephore",
     "status": "live",
-    "generated_at": "2026-12-12 17:59 WIB"
+    "generated_at": "2026-12-12 18:31 WIB"
+  },
+  "7kgmsAnSQ4U": {
+    "org_slug": "indies",
+    "ch_slug": "amarynn",
+    "ch_name": "Amarynn",
+    "status": "live",
+    "generated_at": "2026-12-12 18:31 WIB"
   }
 }
