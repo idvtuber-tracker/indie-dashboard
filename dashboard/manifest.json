@@ -10098,13 +10098,41 @@
     "ch_slug": "lavatia-laflarld",
     "ch_name": "Lavatia Laflarld",
     "status": "live",
-    "generated_at": "2026-12-12 11:36 WIB"
+    "generated_at": "2026-12-12 11:54 WIB"
   },
   "cpgbpJpq6pE": {
     "org_slug": "indies",
     "ch_slug": "yukita-yokku-mabaru",
     "ch_name": "Yukita Yokku Mabaru",
     "status": "live",
-    "generated_at": "2026-12-12 11:36 WIB"
+    "generated_at": "2026-12-12 11:54 WIB"
+  },
+  "Hh7nv-SVPHw": {
+    "org_slug": "indies",
+    "ch_slug": "noemi-hestia",
+    "ch_name": "Noemi Hestia",
+    "status": "vod",
+    "generated_at": "2026-12-12 11:54 WIB"
+  },
+  "zgK71F7yzvI": {
+    "org_slug": "indies",
+    "ch_slug": "arpina-helios-nihil-action",
+    "ch_name": "Arpina Helios〘 Nihil Action 〙",
+    "status": "vod",
+    "generated_at": "2026-12-12 11:54 WIB"
+  },
+  "3A_yuSX_sDg": {
+    "org_slug": "indies",
+    "ch_slug": "cappie-bara-ch",
+    "ch_name": "Cappie Bara Ch.",
+    "status": "vod",
+    "generated_at": "2026-12-12 11:54 WIB"
+  },
+  "DPWb2yg7lrc": {
+    "org_slug": "indies",
+    "ch_slug": "selena-amaris",
+    "ch_name": "Selena AmariS",
+    "status": "vod",
+    "generated_at": "2026-12-12 11:54 WIB"
   }
 }
