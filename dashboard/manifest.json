@@ -10349,35 +10349,42 @@
     "org_slug": "indies",
     "ch_slug": "vanta-arissa-ch",
     "ch_name": "Vanta Arissa Ch.",
-    "status": "live",
-    "generated_at": "2026-12-13 14:46 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-13 15:20 WIB"
   },
   "M861VNUN3nc": {
     "org_slug": "indies",
     "ch_slug": "phinia-ch",
     "ch_name": "Phinia ch.",
     "status": "live",
-    "generated_at": "2026-12-13 14:46 WIB"
+    "generated_at": "2026-12-13 15:20 WIB"
   },
   "YNIPh8gv9wg": {
     "org_slug": "indies",
     "ch_slug": "arpina-helios-nihil-action",
     "ch_name": "Arpina Helios〘 Nihil Action 〙",
     "status": "live",
-    "generated_at": "2026-12-13 14:46 WIB"
+    "generated_at": "2026-12-13 15:20 WIB"
   },
   "pVmAooFXY6Q": {
     "org_slug": "indies",
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-13 14:46 WIB"
+    "generated_at": "2026-12-13 15:20 WIB"
   },
   "AioEq8VtyOs": {
     "org_slug": "indies",
     "ch_slug": "lavatia-laflarld",
     "ch_name": "Lavatia Laflarld",
     "status": "live",
-    "generated_at": "2026-12-13 14:46 WIB"
+    "generated_at": "2026-12-13 15:20 WIB"
+  },
+  "rweFG2FDhYo": {
+    "org_slug": "indies",
+    "ch_slug": "jelly-si-curut-bodas-ch",
+    "ch_name": "Jelly si Curut Bodas Ch.",
+    "status": "live",
+    "generated_at": "2026-12-13 15:20 WIB"
   }
 }
