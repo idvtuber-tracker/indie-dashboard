@@ -2537,6 +2537,15 @@ def write_channel_page(org_slug: str, org: dict, ch_name: str,
         month_key = dt.strftime("%B %Y") if dt else "Unknown"
         months.setdefault(month_key, []).append(stream)
 
+    # ── group streams by year → month (two-level expanding list) ─────────────
+    # `months` above is kept as-is: the sidebar monthly summary still uses it.
+    years: OrderedDict = OrderedDict()
+    for stream in streams:
+        dt = _stream_dt(stream)
+        yr = str(dt.year) if dt else "Unknown"
+        mk = dt.strftime("%B %Y") if dt else "Unknown"
+        years.setdefault(yr, OrderedDict()).setdefault(mk, []).append(stream)
+
     # ── monthly summary table (for sidebar) ───────────────────────────────────
     monthly_peaks = {}
     for mk, ms in months.items():
@@ -2602,7 +2611,7 @@ def write_channel_page(org_slug: str, org: dict, ch_name: str,
         f'  </div>\n'
     ) if recent_8 else ""
 
-    # ── chronological stream list — collapsible month groups ─────────────────
+    # ── chronological stream list — collapsible year → month groups ─────────────────
     def _row_item(stream) -> str:
         vid      = stream["video_id"]
         v_slug   = slugify(vid)
@@ -2643,22 +2652,45 @@ def write_channel_page(org_slug: str, org: dict, ch_name: str,
             f'  </a>\n'
         )
 
-    # Build one collapsible group per month; first month open by default
-    chron_groups = ""
-    for i, (mk, ms) in enumerate(months.items()):
-        open_cls = " is-open" if i == 0 else ""
-        rows_html = "".join(_row_item(s) for s in ms)
-        chron_groups += (
-            f'  <div class="month-group{open_cls}">\n'
-            f'    <button class="month-toggle" aria-expanded="{"true" if i == 0 else "false"}">\n'
-            f'      <span class="month-toggle-left">{mk}</span>\n'
-            f'      <span class="month-toggle-right">'
+    # Two-level collapsible list: year -> month -> streams.
+    # Newest year and its newest month are open by default.
+    def _month_group(mk, ms, is_open) -> str:
+        month_label = mk.rsplit(" ", 1)[0] if mk != "Unknown" else mk   # "December 2026" -> "December"
+        rows_html   = "".join(_row_item(s) for s in ms)
+        return (
+            f'    <div class="month-group{" is-open" if is_open else ""}">\n'
+            f'      <button class="month-toggle" aria-expanded="{"true" if is_open else "false"}">\n'
+            f'        <span class="month-toggle-left">{month_label}</span>\n'
+            f'        <span class="month-toggle-right">'
             f'<span class="month-cnt-badge">{len(ms)}</span>'
             f'<span class="month-chevron">▾</span>'
             f'</span>\n'
-            f'    </button>\n'
-            f'    <div class="month-body">\n'
+            f'      </button>\n'
+            f'      <div class="month-body">\n'
             + rows_html
+            + f'      </div>\n'
+            f'    </div>\n'
+        )
+
+    chron_groups = ""
+    for yi, (yr, ym) in enumerate(years.items()):
+        y_open  = (yi == 0)
+        y_count = sum(len(v) for v in ym.values())
+        inner   = "".join(
+            _month_group(mk, ms, y_open and mi == 0)
+            for mi, (mk, ms) in enumerate(ym.items())
+        )
+        chron_groups += (
+            f'  <div class="year-group{" is-open" if y_open else ""}">\n'
+            f'    <button class="year-toggle" aria-expanded="{"true" if y_open else "false"}">\n'
+            f'      <span class="year-toggle-left">{yr}</span>\n'
+            f'      <span class="month-toggle-right">'
+            f'<span class="month-cnt-badge">{y_count}</span>'
+            f'<span class="year-chevron">▾</span>'
+            f'</span>\n'
+            f'    </button>\n'
+            f'    <div class="year-body">\n'
+            + inner
             + f'    </div>\n'
             f'  </div>\n'
         )
@@ -2669,13 +2701,16 @@ def write_channel_page(org_slug: str, org: dict, ch_name: str,
     chron_js = (
         '<script>\n'
         '(function(){\n'
-        '  document.querySelectorAll(".month-toggle").forEach(function(btn){\n'
-        '    btn.addEventListener("click", function(){\n'
-        '      var grp = btn.closest(".month-group");\n'
-        '      var open = grp.classList.toggle("is-open");\n'
-        '      btn.setAttribute("aria-expanded", open ? "true" : "false");\n'
+        '  function wire(btnSel, grpSel){\n'
+        '    document.querySelectorAll(btnSel).forEach(function(btn){\n'
+        '      btn.addEventListener("click", function(){\n'
+        '        var open = btn.closest(grpSel).classList.toggle("is-open");\n'
+        '        btn.setAttribute("aria-expanded", open ? "true" : "false");\n'
+        '      });\n'
         '    });\n'
-        '  });\n'
+        '  }\n'
+        '  wire(".year-toggle",  ".year-group");\n'
+        '  wire(".month-toggle", ".month-group");\n'
         '})();\n'
         '</script>\n'
     )
