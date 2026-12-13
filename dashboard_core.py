@@ -2553,17 +2553,32 @@ def write_channel_page(org_slug: str, org: dict, ch_name: str,
         monthly_peaks[mk] = mp
     global_best_month = max(monthly_peaks, key=monthly_peaks.get) if monthly_peaks else None
 
+    # Two-level tree: year row (aggregate) -> month rows. Newest year open.
     monthly_rows = ""
-    for mk, ms in months.items():
-        is_best = mk == global_best_month
-        tr_cls  = ' class="month-best-row"' if is_best else ""
-        pk      = monthly_peaks.get(mk, 0)
+    for yi, (yr, ym) in enumerate(years.items()):
+        y_open  = (yi == 0)
+        y_count = sum(len(v) for v in ym.values())
+        y_peak  = max((monthly_peaks.get(mk, 0) for mk in ym), default=0)
+        month_trs = ""
+        for mk, ms in ym.items():
+            label  = mk.rsplit(" ", 1)[0] if mk != "Unknown" else mk
+            tr_cls = "sum-month-row month-best-row" if mk == global_best_month else "sum-month-row"
+            month_trs += (
+                f'      <tr class="{tr_cls}">\n'
+                f'        <td><span class="month-a">{label}</span></td>\n'
+                f'        <td><span class="month-cnt">{len(ms)}</span></td>\n'
+                f'        <td class="month-peak">{fmt(monthly_peaks.get(mk, 0))}</td>\n'
+                f'      </tr>\n'
+            )
         monthly_rows += (
-            f'      <tr{tr_cls}>\n'
-            f'        <td><a class="month-a" href="#">{mk}</a></td>\n'
-            f'        <td><span class="month-cnt">{len(ms)}</span></td>\n'
-            f'        <td class="month-peak">{fmt(pk)}</td>\n'
+            f'    <tbody class="sum-year-group{" is-open" if y_open else ""}">\n'
+            f'      <tr class="sum-year-row" tabindex="0" role="button" aria-expanded="{"true" if y_open else "false"}">\n'
+            f'        <td><span class="sum-chevron">▾</span>{yr}</td>\n'
+            f'        <td><span class="month-cnt">{y_count}</span></td>\n'
+            f'        <td class="month-peak">{fmt(y_peak)}</td>\n'
             f'      </tr>\n'
+            + month_trs
+            + f'    </tbody>\n'
         )
 
     # ── recent streams card grid (latest 8, full-width 4×2) ──────────────────
@@ -2711,6 +2726,16 @@ def write_channel_page(org_slug: str, org: dict, ch_name: str,
         '  }\n'
         '  wire(".year-toggle",  ".year-group");\n'
         '  wire(".month-toggle", ".month-group");\n'
+        '  document.querySelectorAll(".sum-year-row").forEach(function(row){\n'
+        '    function toggle(){\n'
+        '      var open = row.closest(".sum-year-group").classList.toggle("is-open");\n'
+        '      row.setAttribute("aria-expanded", open ? "true" : "false");\n'
+        '    }\n'
+        '    row.addEventListener("click", toggle);\n'
+        '    row.addEventListener("keydown", function(e){\n'
+        '      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }\n'
+        '    });\n'
+        '  });\n'
         '})();\n'
         '</script>\n'
     )
@@ -2751,7 +2776,7 @@ def write_channel_page(org_slug: str, org: dict, ch_name: str,
 
     stream_list_html = (
         f'    <div class="stream-list-panel">\n'
-        f'      <div class="panel-hdr">All streams — by month</div>\n'
+        f'      <div class="panel-hdr">All streams — chronologically</div>\n'
         + chron_groups
         + f'    </div>\n'
     )
@@ -2824,15 +2849,13 @@ def write_channel_page(org_slug: str, org: dict, ch_name: str,
         + f'    <div class="sidebar-col">\n'
         # 1. monthly summary
         + f'      <div class="side-panel">\n'
-        f'        <div class="panel-hdr">Monthly summary</div>\n'
-        f'        <table class="monthly-tbl">\n'
+        f'        <div class="panel-hdr">Summary</div>\n'
+        f'        <table class="summary-tbl">\n'
         f'          <thead><tr>\n'
-        f'            <th>Month</th><th>Streams</th><th>Peak CCV</th>\n'
+        f'            <th>Date</th><th>Streams</th><th>Peak CCV</th>\n'
         f'          </tr></thead>\n'
-        f'          <tbody>\n'
         + monthly_rows
-        + f'          </tbody>\n'
-        f'        </table>\n'
+        + f'        </table>\n'
         f'      </div>\n'
         # 2. current subscribers (count only, no graph)
         + f'      <div class="side-panel">\n'
