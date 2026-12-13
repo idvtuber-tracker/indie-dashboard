@@ -10335,7 +10335,21 @@
     "org_slug": "indies",
     "ch_slug": "hon-nana-ch",
     "ch_name": "Hon Nana Ch.",
+    "status": "vod",
+    "generated_at": "2026-12-13 12:09 WIB"
+  },
+  "sKK8MEQQrow": {
+    "org_slug": "indies",
+    "ch_slug": "rieru-shindou-ch-davidbeatt",
+    "ch_name": "Rieru Shindou Ch.〖 Davidbeatt 】",
     "status": "live",
-    "generated_at": "2026-12-13 11:34 WIB"
+    "generated_at": "2026-12-13 12:09 WIB"
+  },
+  "_T2lmYbU0xI": {
+    "org_slug": "indies",
+    "ch_slug": "vanta-arissa-ch",
+    "ch_name": "Vanta Arissa Ch.",
+    "status": "live",
+    "generated_at": "2026-12-13 12:09 WIB"
   }
 }
