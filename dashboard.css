@@ -604,6 +604,22 @@ header { animation: fadeUp 0.5s ease both; }
 .month-body { display: none; }
 .month-group.is-open .month-body { display: block; }
 
+/* collapsible year group (outer level; wraps the month groups above).
+   Child selectors (>) keep a year's open/closed state from leaking into the
+   nested month groups. */
+.year-group { border-bottom: 1px solid var(--border); }
+.year-group:last-child { border-bottom: none; }
+.year-toggle { display: flex; align-items: center; justify-content: space-between; padding: 0.75rem 1.25rem; font-family: "Fraunces", serif; font-size: 0.95rem; font-weight: 700; color: var(--white); background: var(--surface); cursor: pointer; user-select: none; border: none; width: 100%; text-align: left; gap: 0.75rem; transition: color 0.15s; }
+.year-toggle:hover { color: var(--accent-text); }
+.year-toggle-left { display: flex; align-items: center; gap: 0.55rem; }
+.year-toggle-left::before { content: ""; display: block; width: 7px; height: 7px; border-radius: 2px; background: var(--org-color); flex-shrink: 0; }
+.year-chevron { font-size: 0.6rem; transition: transform 0.25s; display: inline-block; color: var(--muted); }
+.year-group.is-open > .year-toggle .year-chevron { transform: rotate(180deg); }
+.year-body { display: none; border-top: 1px solid var(--border); }
+.year-group.is-open > .year-body { display: block; }
+/* indent months so the hierarchy reads clearly */
+.year-body .month-toggle { padding-left: 2rem; }
+
 .stream-row-item { display: flex; gap: 0.9rem; padding: 0.8rem 1.25rem; border-bottom: 1px solid var(--border); text-decoration: none; color: inherit; position: relative; transition: background 0.15s; }
 .stream-row-item:last-child { border-bottom: none; }
 .stream-row-item::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--org-color); transform: scaleY(0); transform-origin: top; transition: transform 0.25s; }
