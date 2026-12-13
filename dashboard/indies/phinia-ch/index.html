@@ -237,7 +237,7 @@
   </div>
   <div class="ch-main-grid">
     <div class="stream-list-panel">
-      <div class="panel-hdr">All streams — by month</div>
+      <div class="panel-hdr">All streams — chronologically</div>
   <div class="year-group is-open">
     <button class="year-toggle" aria-expanded="true">
       <span class="year-toggle-left">2026</span>
@@ -262,7 +262,7 @@
         <span class="row-sep">·</span>
         <span>12:56 WIB</span>
         <span class="row-sep">·</span>
-        <span>3h 26m</span>
+        <span>3h 27m</span>
       </div>
       <div class="stream-row-stats">
         <span class="rs">&#128065; <span class="rs-peak">13</span> peak</span>
@@ -1218,28 +1218,33 @@
     </div>
     <div class="sidebar-col">
       <div class="side-panel">
-        <div class="panel-hdr">Monthly summary</div>
-        <table class="monthly-tbl">
+        <div class="panel-hdr">Summary</div>
+        <table class="summary-tbl">
           <thead><tr>
-            <th>Month</th><th>Streams</th><th>Peak CCV</th>
+            <th>Date</th><th>Streams</th><th>Peak CCV</th>
           </tr></thead>
-          <tbody>
-      <tr>
-        <td><a class="month-a" href="#">December 2026</a></td>
+    <tbody class="sum-year-group is-open">
+      <tr class="sum-year-row" tabindex="0" role="button" aria-expanded="true">
+        <td><span class="sum-chevron">▾</span>2026</td>
+        <td><span class="month-cnt">45</span></td>
+        <td class="month-peak">29</td>
+      </tr>
+      <tr class="sum-month-row">
+        <td><span class="month-a">December</span></td>
         <td><span class="month-cnt">5</span></td>
         <td class="month-peak">24</td>
       </tr>
-      <tr class="month-best-row">
-        <td><a class="month-a" href="#">November 2026</a></td>
+      <tr class="sum-month-row month-best-row">
+        <td><span class="month-a">November</span></td>
         <td><span class="month-cnt">39</span></td>
         <td class="month-peak">29</td>
       </tr>
-      <tr>
-        <td><a class="month-a" href="#">October 2026</a></td>
+      <tr class="sum-month-row">
+        <td><span class="month-a">October</span></td>
         <td><span class="month-cnt">1</span></td>
         <td class="month-peak">26</td>
       </tr>
-          </tbody>
+    </tbody>
         </table>
       </div>
       <div class="side-panel">
@@ -1280,6 +1285,16 @@
   }
   wire(".year-toggle",  ".year-group");
   wire(".month-toggle", ".month-group");
+  document.querySelectorAll(".sum-year-row").forEach(function(row){
+    function toggle(){
+      var open = row.closest(".sum-year-group").classList.toggle("is-open");
+      row.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+    row.addEventListener("click", toggle);
+    row.addEventListener("keydown", function(e){
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
+    });
+  });
 })();
 </script>
 <script>

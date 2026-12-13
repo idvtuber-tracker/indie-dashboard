@@ -112,18 +112,16 @@
   </div>
   <div class="ch-main-grid">
     <div class="stream-list-panel">
-      <div class="panel-hdr">All streams — by month</div>
+      <div class="panel-hdr">All streams — chronologically</div>
   <p class="empty" style="padding:1.25rem;">No streams recorded yet.</p>
     </div>
     <div class="sidebar-col">
       <div class="side-panel">
-        <div class="panel-hdr">Monthly summary</div>
-        <table class="monthly-tbl">
+        <div class="panel-hdr">Summary</div>
+        <table class="summary-tbl">
           <thead><tr>
-            <th>Month</th><th>Streams</th><th>Peak CCV</th>
+            <th>Date</th><th>Streams</th><th>Peak CCV</th>
           </tr></thead>
-          <tbody>
-          </tbody>
         </table>
       </div>
       <div class="side-panel">
@@ -154,11 +152,24 @@
   </div>
 <script>
 (function(){
-  document.querySelectorAll(".month-toggle").forEach(function(btn){
-    btn.addEventListener("click", function(){
-      var grp = btn.closest(".month-group");
-      var open = grp.classList.toggle("is-open");
-      btn.setAttribute("aria-expanded", open ? "true" : "false");
+  function wire(btnSel, grpSel){
+    document.querySelectorAll(btnSel).forEach(function(btn){
+      btn.addEventListener("click", function(){
+        var open = btn.closest(grpSel).classList.toggle("is-open");
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    });
+  }
+  wire(".year-toggle",  ".year-group");
+  wire(".month-toggle", ".month-group");
+  document.querySelectorAll(".sum-year-row").forEach(function(row){
+    function toggle(){
+      var open = row.closest(".sum-year-group").classList.toggle("is-open");
+      row.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+    row.addEventListener("click", toggle);
+    row.addEventListener("keydown", function(e){
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
     });
   });
 })();

@@ -162,13 +162,19 @@
   </div>
   <div class="ch-main-grid">
     <div class="stream-list-panel">
-      <div class="panel-hdr">All streams — by month</div>
-  <div class="month-group is-open">
-    <button class="month-toggle" aria-expanded="true">
-      <span class="month-toggle-left">December 2026</span>
-      <span class="month-toggle-right"><span class="month-cnt-badge">2</span><span class="month-chevron">▾</span></span>
+      <div class="panel-hdr">All streams — chronologically</div>
+  <div class="year-group is-open">
+    <button class="year-toggle" aria-expanded="true">
+      <span class="year-toggle-left">2026</span>
+      <span class="month-toggle-right"><span class="month-cnt-badge">3</span><span class="year-chevron">▾</span></span>
     </button>
-    <div class="month-body">
+    <div class="year-body">
+    <div class="month-group is-open">
+      <button class="month-toggle" aria-expanded="true">
+        <span class="month-toggle-left">December</span>
+        <span class="month-toggle-right"><span class="month-cnt-badge">2</span><span class="month-chevron">▾</span></span>
+      </button>
+      <div class="month-body">
   <a class="stream-row-item" href="mmvki9pg4sa.html">
     <div class="stream-thumb-cell">
       <img src="https://i.ytimg.com/vi/MmVki9pg4sA/mqdefault_live.jpg" alt="" loading="lazy" onerror="this.parentNode.innerHTML='<div class=&quot;th-placeholder&quot;&gt;&#9654;</div>'">
@@ -211,14 +217,14 @@
       </div>
     </div>
   </a>
+      </div>
     </div>
-  </div>
-  <div class="month-group">
-    <button class="month-toggle" aria-expanded="false">
-      <span class="month-toggle-left">November 2026</span>
-      <span class="month-toggle-right"><span class="month-cnt-badge">1</span><span class="month-chevron">▾</span></span>
-    </button>
-    <div class="month-body">
+    <div class="month-group">
+      <button class="month-toggle" aria-expanded="false">
+        <span class="month-toggle-left">November</span>
+        <span class="month-toggle-right"><span class="month-cnt-badge">1</span><span class="month-chevron">▾</span></span>
+      </button>
+      <div class="month-body">
   <a class="stream-row-item" href="gdil7anxevk.html">
     <div class="stream-thumb-cell">
       <img src="https://i.ytimg.com/vi/gdiL7aNXEVk/mqdefault_live.jpg" alt="" loading="lazy" onerror="this.parentNode.innerHTML='<div class=&quot;th-placeholder&quot;&gt;&#9654;</div>'">
@@ -240,28 +246,35 @@
       </div>
     </div>
   </a>
+      </div>
+    </div>
     </div>
   </div>
     </div>
     <div class="sidebar-col">
       <div class="side-panel">
-        <div class="panel-hdr">Monthly summary</div>
-        <table class="monthly-tbl">
+        <div class="panel-hdr">Summary</div>
+        <table class="summary-tbl">
           <thead><tr>
-            <th>Month</th><th>Streams</th><th>Peak CCV</th>
+            <th>Date</th><th>Streams</th><th>Peak CCV</th>
           </tr></thead>
-          <tbody>
-      <tr class="month-best-row">
-        <td><a class="month-a" href="#">December 2026</a></td>
+    <tbody class="sum-year-group is-open">
+      <tr class="sum-year-row" tabindex="0" role="button" aria-expanded="true">
+        <td><span class="sum-chevron">▾</span>2026</td>
+        <td><span class="month-cnt">3</span></td>
+        <td class="month-peak">40</td>
+      </tr>
+      <tr class="sum-month-row month-best-row">
+        <td><span class="month-a">December</span></td>
         <td><span class="month-cnt">2</span></td>
         <td class="month-peak">40</td>
       </tr>
-      <tr>
-        <td><a class="month-a" href="#">November 2026</a></td>
+      <tr class="sum-month-row">
+        <td><span class="month-a">November</span></td>
         <td><span class="month-cnt">1</span></td>
         <td class="month-peak">27</td>
       </tr>
-          </tbody>
+    </tbody>
         </table>
       </div>
       <div class="side-panel">
@@ -292,11 +305,24 @@
   </div>
 <script>
 (function(){
-  document.querySelectorAll(".month-toggle").forEach(function(btn){
-    btn.addEventListener("click", function(){
-      var grp = btn.closest(".month-group");
-      var open = grp.classList.toggle("is-open");
-      btn.setAttribute("aria-expanded", open ? "true" : "false");
+  function wire(btnSel, grpSel){
+    document.querySelectorAll(btnSel).forEach(function(btn){
+      btn.addEventListener("click", function(){
+        var open = btn.closest(grpSel).classList.toggle("is-open");
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    });
+  }
+  wire(".year-toggle",  ".year-group");
+  wire(".month-toggle", ".month-group");
+  document.querySelectorAll(".sum-year-row").forEach(function(row){
+    function toggle(){
+      var open = row.closest(".sum-year-group").classList.toggle("is-open");
+      row.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+    row.addEventListener("click", toggle);
+    row.addEventListener("keydown", function(e){
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
     });
   });
 })();

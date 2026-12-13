@@ -90,7 +90,7 @@
         <div class="hero-name">Jelly si Curut Bodas Ch.</div>
         <div class="hero-meta-row">
           <div class="hero-meta-item"><span>Subscribers</span><strong>25,100</strong><span class="js-subs-wrap"><span class="sp"><span class="sv fl" data-sr="7d" hidden>▬ flat · 7d</span><span class="sv fl" data-sr="30d">collecting · 11d</span></span></span></div>
-          <div class="hero-meta-item"><span>Total views</span><strong>16,105</strong></div>
+          <div class="hero-meta-item"><span>Total views</span><strong>16,109</strong></div>
           <div class="hero-meta-item"><span>Tracking</span><strong>Aug 2026 – Dec 2026</strong></div>
         </div>
       </div>
@@ -108,7 +108,7 @@
     <div class="kpi-cell"><div class="kpi-label">Streams tracked</div><div class="kpi-value js-streams">17</div><div class="kpi-sub">Aug 2026 – Dec 2026</div></div>
     <div class="kpi-cell"><div class="kpi-label">Peak CCV</div><div class="kpi-value js-peak">46</div><div class="kpi-sub">Selected range</div></div>
     <div class="kpi-cell"><div class="kpi-label">Avg peak CCV</div><div class="kpi-value">30</div><div class="kpi-sub">Per stream, all-time</div></div>
-    <div class="kpi-cell"><div class="kpi-label">Total views</div><div class="kpi-value">16,105</div><div class="kpi-sub">All-time</div></div>
+    <div class="kpi-cell"><div class="kpi-label">Total views</div><div class="kpi-value">16,109</div><div class="kpi-sub">All-time</div></div>
   </div>
   <div class="recent-streams-section">
     <div class="recent-streams-hdr">Recent streams</div>
@@ -124,7 +124,7 @@
         <div class="rc-stats">
           <span>&#128065; <span class="rc-peak">37</span></span>
           <span>&#9825; 61</span>
-          <span>&#9654; 261</span>
+          <span>&#9654; 265</span>
         </div>
       </div>
     </a>
@@ -237,7 +237,7 @@
   </div>
   <div class="ch-main-grid">
     <div class="stream-list-panel">
-      <div class="panel-hdr">All streams — by month</div>
+      <div class="panel-hdr">All streams — chronologically</div>
   <div class="year-group is-open">
     <button class="year-toggle" aria-expanded="true">
       <span class="year-toggle-left">2026</span>
@@ -262,12 +262,12 @@
         <span class="row-sep">·</span>
         <span>15:04 WIB</span>
         <span class="row-sep">·</span>
-        <span>1h 18m</span>
+        <span>1h 19m</span>
       </div>
       <div class="stream-row-stats">
         <span class="rs">&#128065; <span class="rs-peak">37</span> peak</span>
         <span class="rs">&#9825; 61</span>
-        <span class="rs">&#9654; 261</span>
+        <span class="rs">&#9654; 265</span>
       </div>
     </div>
   </a>
@@ -1465,38 +1465,43 @@
     </div>
     <div class="sidebar-col">
       <div class="side-panel">
-        <div class="panel-hdr">Monthly summary</div>
-        <table class="monthly-tbl">
+        <div class="panel-hdr">Summary</div>
+        <table class="summary-tbl">
           <thead><tr>
-            <th>Month</th><th>Streams</th><th>Peak CCV</th>
+            <th>Date</th><th>Streams</th><th>Peak CCV</th>
           </tr></thead>
-          <tbody>
-      <tr>
-        <td><a class="month-a" href="#">December 2026</a></td>
+    <tbody class="sum-year-group is-open">
+      <tr class="sum-year-row" tabindex="0" role="button" aria-expanded="true">
+        <td><span class="sum-chevron">▾</span>2026</td>
+        <td><span class="month-cnt">56</span></td>
+        <td class="month-peak">65</td>
+      </tr>
+      <tr class="sum-month-row">
+        <td><span class="month-a">December</span></td>
         <td><span class="month-cnt">6</span></td>
         <td class="month-peak">46</td>
       </tr>
-      <tr>
-        <td><a class="month-a" href="#">November 2026</a></td>
+      <tr class="sum-month-row">
+        <td><span class="month-a">November</span></td>
         <td><span class="month-cnt">14</span></td>
         <td class="month-peak">44</td>
       </tr>
-      <tr class="month-best-row">
-        <td><a class="month-a" href="#">October 2026</a></td>
+      <tr class="sum-month-row month-best-row">
+        <td><span class="month-a">October</span></td>
         <td><span class="month-cnt">17</span></td>
         <td class="month-peak">65</td>
       </tr>
-      <tr>
-        <td><a class="month-a" href="#">September 2026</a></td>
+      <tr class="sum-month-row">
+        <td><span class="month-a">September</span></td>
         <td><span class="month-cnt">18</span></td>
         <td class="month-peak">51</td>
       </tr>
-      <tr>
-        <td><a class="month-a" href="#">August 2026</a></td>
+      <tr class="sum-month-row">
+        <td><span class="month-a">August</span></td>
         <td><span class="month-cnt">1</span></td>
         <td class="month-peak">21</td>
       </tr>
-          </tbody>
+    </tbody>
         </table>
       </div>
       <div class="side-panel">
@@ -1537,6 +1542,16 @@
   }
   wire(".year-toggle",  ".year-group");
   wire(".month-toggle", ".month-group");
+  document.querySelectorAll(".sum-year-row").forEach(function(row){
+    function toggle(){
+      var open = row.closest(".sum-year-group").classList.toggle("is-open");
+      row.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+    row.addEventListener("click", toggle);
+    row.addEventListener("keydown", function(e){
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
+    });
+  });
 })();
 </script>
 <script>

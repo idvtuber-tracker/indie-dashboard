@@ -609,11 +609,11 @@ header { animation: fadeUp 0.5s ease both; }
    nested month groups. */
 .year-group { border-bottom: 1px solid var(--border); }
 .year-group:last-child { border-bottom: none; }
-.year-toggle { display: flex; align-items: center; justify-content: space-between; padding: 0.75rem 1.25rem; font-family: "Fraunces", serif; font-size: 0.95rem; font-weight: 700; color: var(--white); background: var(--surface); cursor: pointer; user-select: none; border: none; width: 100%; text-align: left; gap: 0.75rem; transition: color 0.15s; }
+.year-toggle { display: flex; align-items: center; justify-content: space-between; padding: 0.6rem 1.25rem; font-family: inherit; font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: var(--text); background: var(--surface); cursor: pointer; user-select: none; border: none; width: 100%; text-align: left; gap: 0.75rem; transition: color 0.15s; }
 .year-toggle:hover { color: var(--accent-text); }
 .year-toggle-left { display: flex; align-items: center; gap: 0.55rem; }
 .year-toggle-left::before { content: ""; display: block; width: 7px; height: 7px; border-radius: 2px; background: var(--org-color); flex-shrink: 0; }
-.year-chevron { font-size: 0.6rem; transition: transform 0.25s; display: inline-block; color: var(--muted); }
+.year-chevron { font-size: 0.55rem; transition: transform 0.25s; display: inline-block; color: var(--muted); }
 .year-group.is-open > .year-toggle .year-chevron { transform: rotate(180deg); }
 .year-body { display: none; border-top: 1px solid var(--border); }
 .year-group.is-open > .year-body { display: block; }
@@ -656,6 +656,25 @@ header { animation: fadeUp 0.5s ease both; }
 .month-peak { color: var(--accent-text); font-weight: 500; }
 .month-best-row td { background: color-mix(in srgb, var(--org-color) 4%, transparent); }
 .month-best-row .month-a::after { content: " ★"; color: var(--org-color); font-size: 0.55rem; }
+
+/* Summary panel: year -> month expanding tree (separate from .monthly-tbl,
+   which the subscribers panel still uses) */
+.summary-tbl { width: 100%; border-collapse: collapse; font-size: 0.65rem; }
+.summary-tbl th { padding: 0.5rem 1rem; text-align: left; color: var(--muted); font-size: 0.57rem; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 500; border-bottom: 1px solid var(--border); background: var(--surface2); }
+.summary-tbl th:not(:first-child), .summary-tbl td:not(:first-child) { text-align: right; }
+.summary-tbl td { padding: 0.52rem 1rem; border-bottom: 1px solid var(--border); color: var(--text); }
+.summary-tbl tbody:last-of-type tr:last-child td { border-bottom: none; }
+.summary-tbl tr:hover td { background: var(--surface2); }
+.sum-year-row { cursor: pointer; user-select: none; }
+.sum-year-row td { background: var(--surface); }
+.sum-year-row td:first-child { font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; }
+.sum-year-row:hover td:first-child { color: var(--accent-text); }
+.sum-year-row:focus-visible { outline: 1px solid var(--org-color); outline-offset: -1px; }
+.sum-chevron { display: inline-block; font-size: 0.55rem; margin-right: 0.55rem; color: var(--muted); transition: transform 0.25s; }
+.sum-year-group.is-open .sum-chevron { transform: rotate(180deg); }
+.sum-month-row { display: none; }
+.sum-year-group.is-open .sum-month-row { display: table-row; }
+.sum-month-row td:first-child { padding-left: 2rem; }
 .rec-row { display: flex; justify-content: space-between; align-items: flex-start; padding: 0.8rem 1.25rem; border-bottom: 1px solid var(--border); gap: 0.5rem; }
 .rec-row:last-child { border-bottom: none; }
 .rec-lbl { font-size: 0.56rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-bottom: 0.25rem; }
