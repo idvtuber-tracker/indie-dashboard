@@ -10489,7 +10489,14 @@
     "org_slug": "indies",
     "ch_slug": "phinia-ch",
     "ch_name": "Phinia ch.",
+    "status": "vod",
+    "generated_at": "2026-12-14 10:32 WIB"
+  },
+  "nONTuBpuo5U": {
+    "org_slug": "indies",
+    "ch_slug": "urekanfaiz",
+    "ch_name": "UrekanFaiz 〘 𝗢𝘁𝗵𝗼𝗸𝗢𝘁𝗵𝗼𝗸 〙",
     "status": "live",
-    "generated_at": "2026-12-14 09:59 WIB"
+    "generated_at": "2026-12-14 10:32 WIB"
   }
 }
