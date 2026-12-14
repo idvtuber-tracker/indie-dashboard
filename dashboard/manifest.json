@@ -10475,8 +10475,8 @@
     "org_slug": "indies",
     "ch_slug": "dombaemon-ch",
     "ch_name": "Dombaemon Ch.",
-    "status": "live",
-    "generated_at": "2026-12-14 07:21 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-14 08:16 WIB"
   },
   "P4p-3yfASG0": {
     "org_slug": "indies",
@@ -10484,5 +10484,12 @@
     "ch_name": "Senka",
     "status": "vod",
     "generated_at": "2026-12-14 03:37 WIB"
+  },
+  "MJKTZAQXwJ0": {
+    "org_slug": "indies",
+    "ch_slug": "phinia-ch",
+    "ch_name": "Phinia ch.",
+    "status": "live",
+    "generated_at": "2026-12-14 08:16 WIB"
   }
 }
