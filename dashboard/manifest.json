@@ -10678,7 +10678,14 @@
     "org_slug": "indies",
     "ch_slug": "solace-amerta",
     "ch_name": "Solace Amerta",
+    "status": "vod",
+    "generated_at": "2026-12-15 10:49 WIB"
+  },
+  "oiwJwx8rp80": {
+    "org_slug": "indies",
+    "ch_slug": "lavatia-laflarld",
+    "ch_name": "Lavatia Laflarld",
     "status": "live",
-    "generated_at": "2026-12-15 10:29 WIB"
+    "generated_at": "2026-12-15 10:49 WIB"
   }
 }
