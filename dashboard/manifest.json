@@ -10923,15 +10923,15 @@
     "org_slug": "indies",
     "ch_slug": "tsuzuri-neventine",
     "ch_name": "Tsuzuri Neventine",
-    "status": "live",
-    "generated_at": "2026-12-16 12:38 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-16 12:54 WIB"
   },
   "kctDvfSGtwc": {
     "org_slug": "indies",
     "ch_slug": "phinia-ch",
     "ch_name": "Phinia ch.",
     "status": "live",
-    "generated_at": "2026-12-16 12:38 WIB"
+    "generated_at": "2026-12-16 12:54 WIB"
   },
   "WnuhLhNDxzo": {
     "org_slug": "indies",
@@ -10945,6 +10945,6 @@
     "ch_slug": "eiko-yukashi",
     "ch_name": "Eiko Yukashi",
     "status": "live",
-    "generated_at": "2026-12-16 12:38 WIB"
+    "generated_at": "2026-12-16 12:54 WIB"
   }
 }
