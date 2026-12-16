@@ -10966,41 +10966,55 @@
     "ch_slug": "adelaide-ch",
     "ch_name": "Adelaide Ch.",
     "status": "live",
-    "generated_at": "2026-12-16 20:21 WIB"
+    "generated_at": "2026-12-16 20:52 WIB"
   },
   "iVD4IVsxGk4": {
     "org_slug": "indies",
     "ch_slug": "yukita-yokku-mabaru",
     "ch_name": "Yukita Yokku Mabaru",
-    "status": "live",
-    "generated_at": "2026-12-16 20:21 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-16 20:52 WIB"
   },
   "prs-DUjvBSg": {
     "org_slug": "indies",
     "ch_slug": "eliza-hemlock-ch",
     "ch_name": "Eliza Hemlock Ch.",
     "status": "live",
-    "generated_at": "2026-12-16 20:21 WIB"
+    "generated_at": "2026-12-16 20:52 WIB"
   },
   "oAdtj_dUx2I": {
     "org_slug": "indies",
     "ch_slug": "momochan-ch",
     "ch_name": "Momochan Ch.",
     "status": "live",
-    "generated_at": "2026-12-16 20:21 WIB"
+    "generated_at": "2026-12-16 20:52 WIB"
   },
   "j3H2_Tlyuk8": {
     "org_slug": "indies",
     "ch_slug": "onic-kokoro-ch",
     "ch_name": "ONIC KOKORO Ch. こころ",
     "status": "live",
-    "generated_at": "2026-12-16 20:21 WIB"
+    "generated_at": "2026-12-16 20:52 WIB"
   },
   "RLRoXkHFCmY": {
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-16 20:21 WIB"
+    "generated_at": "2026-12-16 20:52 WIB"
+  },
+  "LfmiSRTZl_Y": {
+    "org_slug": "indies",
+    "ch_slug": "jiro-akito-ch",
+    "ch_name": "Jiro Akito Ch。",
+    "status": "live",
+    "generated_at": "2026-12-16 20:52 WIB"
+  },
+  "1eIjfM5Kyds": {
+    "org_slug": "indies",
+    "ch_slug": "selena-amaris",
+    "ch_name": "Selena AmariS",
+    "status": "live",
+    "generated_at": "2026-12-16 20:52 WIB"
   }
 }
