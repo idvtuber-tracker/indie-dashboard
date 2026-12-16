@@ -10945,7 +10945,7 @@
     "ch_slug": "eiko-yukashi",
     "ch_name": "Eiko Yukashi",
     "status": "live",
-    "generated_at": "2026-12-16 16:21 WIB"
+    "generated_at": "2026-12-16 16:54 WIB"
   },
   "emG6k38IZtI": {
     "org_slug": "indies",
@@ -10959,6 +10959,13 @@
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-16 16:21 WIB"
+    "generated_at": "2026-12-16 16:54 WIB"
+  },
+  "DEj2fUH2Stk": {
+    "org_slug": "indies",
+    "ch_slug": "adelaide-ch",
+    "ch_name": "Adelaide Ch.",
+    "status": "live",
+    "generated_at": "2026-12-16 16:54 WIB"
   }
 }
