@@ -10909,7 +10909,14 @@
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
+    "status": "vod",
+    "generated_at": "2026-12-16 09:15 WIB"
+  },
+  "2wedmN8v1jQ": {
+    "org_slug": "indies",
+    "ch_slug": "urekanfaiz",
+    "ch_name": "UrekanFaiz 〘 𝗢𝘁𝗵𝗼𝗸𝗢𝘁𝗵𝗼𝗸 〙",
     "status": "live",
-    "generated_at": "2026-12-16 07:37 WIB"
+    "generated_at": "2026-12-16 09:15 WIB"
   }
 }
