@@ -11070,7 +11070,14 @@
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
+    "status": "vod",
+    "generated_at": "2026-12-17 06:05 WIB"
+  },
+  "tKQvsMldc68": {
+    "org_slug": "indies",
+    "ch_slug": "kumis-aster-nihil-action",
+    "ch_name": "Kumis Aster 〘 Nihil Action 〙",
     "status": "live",
-    "generated_at": "2026-12-17 05:46 WIB"
+    "generated_at": "2026-12-17 06:05 WIB"
   }
 }
