@@ -10931,7 +10931,7 @@
     "ch_slug": "phinia-ch",
     "ch_name": "Phinia ch.",
     "status": "live",
-    "generated_at": "2026-12-16 12:54 WIB"
+    "generated_at": "2026-12-16 13:09 WIB"
   },
   "WnuhLhNDxzo": {
     "org_slug": "indies",
@@ -10945,6 +10945,13 @@
     "ch_slug": "eiko-yukashi",
     "ch_name": "Eiko Yukashi",
     "status": "live",
-    "generated_at": "2026-12-16 12:54 WIB"
+    "generated_at": "2026-12-16 13:09 WIB"
+  },
+  "emG6k38IZtI": {
+    "org_slug": "indies",
+    "ch_slug": "vanta-arissa-ch",
+    "ch_name": "Vanta Arissa Ch.",
+    "status": "live",
+    "generated_at": "2026-12-16 13:09 WIB"
   }
 }
