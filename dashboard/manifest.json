@@ -10966,20 +10966,34 @@
     "ch_slug": "adelaide-ch",
     "ch_name": "Adelaide Ch.",
     "status": "live",
-    "generated_at": "2026-12-16 19:35 WIB"
+    "generated_at": "2026-12-16 20:05 WIB"
   },
   "iVD4IVsxGk4": {
     "org_slug": "indies",
     "ch_slug": "yukita-yokku-mabaru",
     "ch_name": "Yukita Yokku Mabaru",
     "status": "live",
-    "generated_at": "2026-12-16 19:35 WIB"
+    "generated_at": "2026-12-16 20:05 WIB"
   },
   "prs-DUjvBSg": {
     "org_slug": "indies",
     "ch_slug": "eliza-hemlock-ch",
     "ch_name": "Eliza Hemlock Ch.",
     "status": "live",
-    "generated_at": "2026-12-16 19:35 WIB"
+    "generated_at": "2026-12-16 20:05 WIB"
+  },
+  "oAdtj_dUx2I": {
+    "org_slug": "indies",
+    "ch_slug": "momochan-ch",
+    "ch_name": "Momochan Ch.",
+    "status": "live",
+    "generated_at": "2026-12-16 20:05 WIB"
+  },
+  "j3H2_Tlyuk8": {
+    "org_slug": "indies",
+    "ch_slug": "onic-kokoro-ch",
+    "ch_name": "ONIC KOKORO Ch. こころ",
+    "status": "live",
+    "generated_at": "2026-12-16 20:05 WIB"
   }
 }
