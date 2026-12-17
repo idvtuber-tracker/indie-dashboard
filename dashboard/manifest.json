@@ -11092,13 +11092,20 @@
     "ch_slug": "ellyra-yoora-ch",
     "ch_name": "Ellyra Yoora ch.",
     "status": "live",
-    "generated_at": "2026-12-17 12:43 WIB"
+    "generated_at": "2026-12-17 12:59 WIB"
   },
   "Fv-cBhmEn0I": {
     "org_slug": "indies",
     "ch_slug": "jelly-si-curut-bodas-ch",
     "ch_name": "Jelly si Curut Bodas Ch.",
     "status": "live",
-    "generated_at": "2026-12-17 12:43 WIB"
+    "generated_at": "2026-12-17 12:59 WIB"
+  },
+  "pkeILf1d6mQ": {
+    "org_slug": "indies",
+    "ch_slug": "phinia-ch",
+    "ch_name": "Phinia ch.",
+    "status": "live",
+    "generated_at": "2026-12-17 12:59 WIB"
   }
 }
