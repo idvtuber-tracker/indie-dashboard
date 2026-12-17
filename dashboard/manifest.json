@@ -11084,14 +11084,21 @@
     "org_slug": "indies",
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
-    "status": "live",
-    "generated_at": "2026-12-17 12:27 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-17 12:43 WIB"
   },
   "OaDwY90zOXg": {
     "org_slug": "indies",
     "ch_slug": "ellyra-yoora-ch",
     "ch_name": "Ellyra Yoora ch.",
     "status": "live",
-    "generated_at": "2026-12-17 12:27 WIB"
+    "generated_at": "2026-12-17 12:43 WIB"
+  },
+  "Fv-cBhmEn0I": {
+    "org_slug": "indies",
+    "ch_slug": "jelly-si-curut-bodas-ch",
+    "ch_name": "Jelly si Curut Bodas Ch.",
+    "status": "live",
+    "generated_at": "2026-12-17 12:43 WIB"
   }
 }
