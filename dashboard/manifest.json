@@ -11155,14 +11155,14 @@
     "ch_slug": "dombaemon-ch",
     "ch_name": "Dombaemon Ch.",
     "status": "live",
-    "generated_at": "2026-12-18 00:04 WIB"
+    "generated_at": "2026-12-18 00:20 WIB"
   },
   "NXyc_YNa70g": {
     "org_slug": "indies",
     "ch_slug": "mishika-aya",
     "ch_name": "Mishika Aya",
-    "status": "live",
-    "generated_at": "2026-12-18 00:04 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-18 00:20 WIB"
   },
   "wqcJW21S2ik": {
     "org_slug": "indies",
@@ -11183,7 +11183,7 @@
     "ch_slug": "myrcella-enamourada-ch",
     "ch_name": "Myrcella Enamourada Ch.",
     "status": "live",
-    "generated_at": "2026-12-18 00:04 WIB"
+    "generated_at": "2026-12-18 00:20 WIB"
   },
   "nuqSoLtM6PI": {
     "org_slug": "indies",
@@ -11253,13 +11253,20 @@
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-18 00:04 WIB"
+    "generated_at": "2026-12-18 00:20 WIB"
   },
   "Vwu2jGFtHBo": {
     "org_slug": "indies",
     "ch_slug": "kumis-aster-nihil-action",
     "ch_name": "Kumis Aster 〘 Nihil Action 〙",
     "status": "live",
-    "generated_at": "2026-12-18 00:04 WIB"
+    "generated_at": "2026-12-18 00:20 WIB"
+  },
+  "oFrRCbgBXpE": {
+    "org_slug": "indies",
+    "ch_slug": "kurohiko",
+    "ch_name": "Kurohiko",
+    "status": "live",
+    "generated_at": "2026-12-18 00:20 WIB"
   }
 }
