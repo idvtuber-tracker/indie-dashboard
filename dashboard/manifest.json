@@ -11323,7 +11323,7 @@
     "ch_slug": "bianca-hantu",
     "ch_name": "Bianca Hantu",
     "status": "live",
-    "generated_at": "2026-12-18 18:35 WIB"
+    "generated_at": "2026-12-18 18:50 WIB"
   },
   "xis1eUlqobo": {
     "org_slug": "indies",
@@ -11337,20 +11337,34 @@
     "ch_slug": "caroline-phoenixa-ch",
     "ch_name": "Caroline Phoenixa Ch.",
     "status": "live",
-    "generated_at": "2026-12-18 18:35 WIB"
+    "generated_at": "2026-12-18 18:50 WIB"
   },
   "oTfO-8bfW-s": {
     "org_slug": "indies",
     "ch_slug": "onic-kokoro-ch",
     "ch_name": "ONIC KOKORO Ch. こころ",
     "status": "live",
-    "generated_at": "2026-12-18 18:35 WIB"
+    "generated_at": "2026-12-18 18:50 WIB"
   },
   "SlN3n6aa8kE": {
     "org_slug": "indies",
     "ch_slug": "adelaide-ch",
     "ch_name": "Adelaide Ch.",
     "status": "live",
-    "generated_at": "2026-12-18 18:35 WIB"
+    "generated_at": "2026-12-18 18:50 WIB"
+  },
+  "_nikabNwcEQ": {
+    "org_slug": "indies",
+    "ch_slug": "vanta-arissa-ch",
+    "ch_name": "Vanta Arissa Ch.",
+    "status": "live",
+    "generated_at": "2026-12-18 18:50 WIB"
+  },
+  "7OeQqgt_QFw": {
+    "org_slug": "indies",
+    "ch_slug": "yukita-yokku-mabaru",
+    "ch_name": "Yukita Yokku Mabaru",
+    "status": "live",
+    "generated_at": "2026-12-18 18:50 WIB"
   }
 }
