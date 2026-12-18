@@ -11295,7 +11295,7 @@
     "ch_slug": "phinia-ch",
     "ch_name": "Phinia ch.",
     "status": "live",
-    "generated_at": "2026-12-18 16:27 WIB"
+    "generated_at": "2026-12-18 16:43 WIB"
   },
   "Ba8xm2vZLJg": {
     "org_slug": "indies",
@@ -11308,42 +11308,49 @@
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
-    "status": "live",
-    "generated_at": "2026-12-18 16:27 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-18 16:43 WIB"
   },
   "x08x5Uuh-vM": {
     "org_slug": "indies",
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-18 16:27 WIB"
+    "generated_at": "2026-12-18 16:43 WIB"
   },
   "LBXPgC5sIUU": {
     "org_slug": "indies",
     "ch_slug": "bianca-hantu",
     "ch_name": "Bianca Hantu",
     "status": "live",
-    "generated_at": "2026-12-18 16:27 WIB"
+    "generated_at": "2026-12-18 16:43 WIB"
   },
   "xis1eUlqobo": {
     "org_slug": "indies",
     "ch_slug": "momochan-ch",
     "ch_name": "Momochan Ch.",
-    "status": "live",
-    "generated_at": "2026-12-18 16:27 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-18 16:43 WIB"
   },
   "LiYksdVQmP0": {
     "org_slug": "indies",
     "ch_slug": "caroline-phoenixa-ch",
     "ch_name": "Caroline Phoenixa Ch.",
     "status": "live",
-    "generated_at": "2026-12-18 16:27 WIB"
+    "generated_at": "2026-12-18 16:43 WIB"
   },
   "oTfO-8bfW-s": {
     "org_slug": "indies",
     "ch_slug": "onic-kokoro-ch",
     "ch_name": "ONIC KOKORO Ch. こころ",
     "status": "live",
-    "generated_at": "2026-12-18 16:27 WIB"
+    "generated_at": "2026-12-18 16:43 WIB"
+  },
+  "SlN3n6aa8kE": {
+    "org_slug": "indies",
+    "ch_slug": "adelaide-ch",
+    "ch_name": "Adelaide Ch.",
+    "status": "live",
+    "generated_at": "2026-12-18 16:43 WIB"
   }
 }
