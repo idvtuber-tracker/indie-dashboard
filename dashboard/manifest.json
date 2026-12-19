@@ -11512,13 +11512,20 @@
     "ch_slug": "noemi-hestia",
     "ch_name": "Noemi Hestia",
     "status": "live",
-    "generated_at": "2026-12-19 09:33 WIB"
+    "generated_at": "2026-12-19 09:49 WIB"
   },
   "hUBD8S_-s0Q": {
     "org_slug": "indies",
     "ch_slug": "eliza-hemlock-ch",
     "ch_name": "Eliza Hemlock Ch.",
     "status": "live",
-    "generated_at": "2026-12-19 09:33 WIB"
+    "generated_at": "2026-12-19 09:49 WIB"
+  },
+  "1bkGma8lGr0": {
+    "org_slug": "indies",
+    "ch_slug": "julie-chan-ch-wesper-id",
+    "ch_name": "Julie Chan Ch. Wesper-ID",
+    "status": "live",
+    "generated_at": "2026-12-19 09:49 WIB"
   }
 }
