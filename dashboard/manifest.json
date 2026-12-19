@@ -11659,7 +11659,7 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-20 03:07 WIB"
+    "generated_at": "2026-12-20 03:22 WIB"
   },
   "d_NbBrO24Oc": {
     "org_slug": "indies",
@@ -11714,8 +11714,8 @@
     "org_slug": "indies",
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
-    "status": "live",
-    "generated_at": "2026-12-20 03:07 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-20 03:22 WIB"
   },
   "NCK8bymxxDs": {
     "org_slug": "indies",
@@ -11757,6 +11757,6 @@
     "ch_slug": "chelly-mcbunny",
     "ch_name": "Chelly McBunny",
     "status": "live",
-    "generated_at": "2026-12-20 03:07 WIB"
+    "generated_at": "2026-12-20 03:22 WIB"
   }
 }
