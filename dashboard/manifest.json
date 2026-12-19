@@ -11651,22 +11651,22 @@
     "org_slug": "indies",
     "ch_slug": "myrcella-enamourada-ch",
     "ch_name": "Myrcella Enamourada Ch.",
-    "status": "live",
-    "generated_at": "2026-12-20 01:31 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-20 01:46 WIB"
   },
   "cVA4Tr-WdR0": {
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-20 01:31 WIB"
+    "generated_at": "2026-12-20 01:46 WIB"
   },
   "d_NbBrO24Oc": {
     "org_slug": "indies",
     "ch_slug": "justmiu-ch",
     "ch_name": "JustMiU ch.",
     "status": "live",
-    "generated_at": "2026-12-20 01:31 WIB"
+    "generated_at": "2026-12-20 01:46 WIB"
   },
   "gLirqpUANAM": {
     "org_slug": "indies",
@@ -11715,7 +11715,7 @@
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-20 01:31 WIB"
+    "generated_at": "2026-12-20 01:46 WIB"
   },
   "NCK8bymxxDs": {
     "org_slug": "indies",
@@ -11736,7 +11736,7 @@
     "ch_slug": "solace-amerta",
     "ch_name": "Solace Amerta",
     "status": "live",
-    "generated_at": "2026-12-20 01:31 WIB"
+    "generated_at": "2026-12-20 01:46 WIB"
   },
   "Ma_W-2PvHUI": {
     "org_slug": "indies",
@@ -11750,6 +11750,13 @@
     "ch_slug": "senka",
     "ch_name": "Senka",
     "status": "live",
-    "generated_at": "2026-12-20 01:31 WIB"
+    "generated_at": "2026-12-20 01:46 WIB"
+  },
+  "aKvwpHgFrGI": {
+    "org_slug": "indies",
+    "ch_slug": "chelly-mcbunny",
+    "ch_name": "Chelly McBunny",
+    "status": "live",
+    "generated_at": "2026-12-20 01:46 WIB"
   }
 }
