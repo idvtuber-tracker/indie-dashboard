@@ -11519,7 +11519,7 @@
     "ch_slug": "eliza-hemlock-ch",
     "ch_name": "Eliza Hemlock Ch.",
     "status": "live",
-    "generated_at": "2026-12-19 19:19 WIB"
+    "generated_at": "2026-12-19 19:35 WIB"
   },
   "1bkGma8lGr0": {
     "org_slug": "indies",
@@ -11589,13 +11589,20 @@
     "ch_slug": "dombaemon-ch",
     "ch_name": "Dombaemon Ch.",
     "status": "live",
-    "generated_at": "2026-12-19 19:19 WIB"
+    "generated_at": "2026-12-19 19:35 WIB"
   },
   "4Dtwr2ORAOY": {
     "org_slug": "indies",
     "ch_slug": "walherich",
     "ch_name": "Walherich",
     "status": "live",
-    "generated_at": "2026-12-19 19:19 WIB"
+    "generated_at": "2026-12-19 19:35 WIB"
+  },
+  "_fuSCwjq7TY": {
+    "org_slug": "indies",
+    "ch_slug": "jelly-si-curut-bodas-ch",
+    "ch_name": "Jelly si Curut Bodas Ch.",
+    "status": "live",
+    "generated_at": "2026-12-19 19:35 WIB"
   }
 }
