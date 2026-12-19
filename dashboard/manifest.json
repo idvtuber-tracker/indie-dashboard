@@ -11506,5 +11506,19 @@
     "ch_name": "Chelly McBunny",
     "status": "vod",
     "generated_at": "2026-12-19 01:32 WIB"
+  },
+  "Mc1_1KwXiAs": {
+    "org_slug": "indies",
+    "ch_slug": "noemi-hestia",
+    "ch_name": "Noemi Hestia",
+    "status": "live",
+    "generated_at": "2026-12-19 09:02 WIB"
+  },
+  "hUBD8S_-s0Q": {
+    "org_slug": "indies",
+    "ch_slug": "eliza-hemlock-ch",
+    "ch_name": "Eliza Hemlock Ch.",
+    "status": "live",
+    "generated_at": "2026-12-19 09:02 WIB"
   }
 }
