@@ -11820,7 +11820,7 @@
     "ch_slug": "eliza-hemlock-ch",
     "ch_name": "Eliza Hemlock Ch.",
     "status": "live",
-    "generated_at": "2026-12-20 19:02 WIB"
+    "generated_at": "2026-12-20 19:18 WIB"
   },
   "ICIUF5NBHBw": {
     "org_slug": "indies",
@@ -11834,27 +11834,27 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-20 19:02 WIB"
+    "generated_at": "2026-12-20 19:18 WIB"
   },
   "zGUy8vxwIpM": {
     "org_slug": "indies",
     "ch_slug": "dombaemon-ch",
     "ch_name": "Dombaemon Ch.",
     "status": "live",
-    "generated_at": "2026-12-20 19:02 WIB"
+    "generated_at": "2026-12-20 19:18 WIB"
   },
   "XHIirbHif-o": {
     "org_slug": "indies",
     "ch_slug": "vanta-arissa-ch",
     "ch_name": "Vanta Arissa Ch.",
-    "status": "live",
-    "generated_at": "2026-12-20 19:02 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-20 19:18 WIB"
   },
   "fY_QD9ByBAk": {
     "org_slug": "indies",
     "ch_slug": "pingu-ch",
     "ch_name": "Pingu Ch.",
-    "status": "live",
-    "generated_at": "2026-12-20 19:02 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-20 19:18 WIB"
   }
 }
