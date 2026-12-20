@@ -11820,7 +11820,7 @@
     "ch_slug": "eliza-hemlock-ch",
     "ch_name": "Eliza Hemlock Ch.",
     "status": "live",
-    "generated_at": "2026-12-20 20:06 WIB"
+    "generated_at": "2026-12-20 20:22 WIB"
   },
   "ICIUF5NBHBw": {
     "org_slug": "indies",
@@ -11841,7 +11841,7 @@
     "ch_slug": "dombaemon-ch",
     "ch_name": "Dombaemon Ch.",
     "status": "live",
-    "generated_at": "2026-12-20 20:06 WIB"
+    "generated_at": "2026-12-20 20:22 WIB"
   },
   "XHIirbHif-o": {
     "org_slug": "indies",
@@ -11861,28 +11861,42 @@
     "org_slug": "indies",
     "ch_slug": "jiro-akito-ch",
     "ch_name": "Jiro Akito Ch。",
-    "status": "live",
-    "generated_at": "2026-12-20 20:06 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-20 20:22 WIB"
   },
   "Moq_B2SZY-c": {
     "org_slug": "indies",
     "ch_slug": "pingu-ch",
     "ch_name": "Pingu Ch.",
     "status": "live",
-    "generated_at": "2026-12-20 20:06 WIB"
+    "generated_at": "2026-12-20 20:22 WIB"
   },
   "Zo-6y58RU-4": {
     "org_slug": "indies",
     "ch_slug": "mishika-aya",
     "ch_name": "Mishika Aya",
     "status": "live",
-    "generated_at": "2026-12-20 20:06 WIB"
+    "generated_at": "2026-12-20 20:22 WIB"
   },
   "YZnkTKNR-lU": {
     "org_slug": "indies",
     "ch_slug": "urekanfaiz",
     "ch_name": "UrekanFaiz 〘 𝗢𝘁𝗵𝗼𝗸𝗢𝘁𝗵𝗼𝗸 〙",
     "status": "live",
-    "generated_at": "2026-12-20 20:06 WIB"
+    "generated_at": "2026-12-20 20:22 WIB"
+  },
+  "bEVNOKlmhTY": {
+    "org_slug": "indies",
+    "ch_slug": "senka",
+    "ch_name": "Senka",
+    "status": "live",
+    "generated_at": "2026-12-20 20:22 WIB"
+  },
+  "2yFwyDgzSUg": {
+    "org_slug": "indies",
+    "ch_slug": "kurohiko",
+    "ch_name": "Kurohiko",
+    "status": "live",
+    "generated_at": "2026-12-20 20:22 WIB"
   }
 }
