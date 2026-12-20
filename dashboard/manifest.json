@@ -11813,20 +11813,27 @@
     "ch_slug": "eiko-yukashi",
     "ch_name": "Eiko Yukashi",
     "status": "live",
-    "generated_at": "2026-12-20 17:42 WIB"
+    "generated_at": "2026-12-20 17:58 WIB"
   },
   "blPtD2teN4g": {
     "org_slug": "indies",
     "ch_slug": "eliza-hemlock-ch",
     "ch_name": "Eliza Hemlock Ch.",
     "status": "live",
-    "generated_at": "2026-12-20 17:42 WIB"
+    "generated_at": "2026-12-20 17:58 WIB"
   },
   "ICIUF5NBHBw": {
     "org_slug": "indies",
     "ch_slug": "tsuzuri-neventine",
     "ch_name": "Tsuzuri Neventine",
     "status": "live",
-    "generated_at": "2026-12-20 17:42 WIB"
+    "generated_at": "2026-12-20 17:58 WIB"
+  },
+  "JDNBjMgBQh8": {
+    "org_slug": "indies",
+    "ch_slug": "kurohiko",
+    "ch_name": "Kurohiko",
+    "status": "live",
+    "generated_at": "2026-12-20 17:58 WIB"
   }
 }
