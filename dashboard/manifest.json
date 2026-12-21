@@ -11966,8 +11966,8 @@
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
-    "status": "live",
-    "generated_at": "2026-12-21 18:48 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-21 19:04 WIB"
   },
   "ErD0hBArXu8": {
     "org_slug": "indies",
@@ -11981,7 +11981,7 @@
     "ch_slug": "onic-kokoro-ch",
     "ch_name": "ONIC KOKORO Ch. こころ",
     "status": "live",
-    "generated_at": "2026-12-21 18:48 WIB"
+    "generated_at": "2026-12-21 19:04 WIB"
   },
   "c3zkTsxrFQQ": {
     "org_slug": "indies",
@@ -12009,7 +12009,7 @@
     "ch_slug": "shumi-shumikea",
     "ch_name": "Shumi Shumikea",
     "status": "live",
-    "generated_at": "2026-12-21 18:48 WIB"
+    "generated_at": "2026-12-21 19:04 WIB"
   },
   "A4CufDPYd08": {
     "org_slug": "indies",
@@ -12017,5 +12017,19 @@
     "ch_name": "Caroline Phoenixa Ch.",
     "status": "vod",
     "generated_at": "2026-12-21 18:33 WIB"
+  },
+  "PNMtQ3VzqNk": {
+    "org_slug": "indies",
+    "ch_slug": "dombaemon-ch",
+    "ch_name": "Dombaemon Ch.",
+    "status": "live",
+    "generated_at": "2026-12-21 19:04 WIB"
+  },
+  "7k99OyZFeh8": {
+    "org_slug": "indies",
+    "ch_slug": "yukita-yokku-mabaru",
+    "ch_name": "Yukita Yokku Mabaru",
+    "status": "live",
+    "generated_at": "2026-12-21 19:04 WIB"
   }
 }
