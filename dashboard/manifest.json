@@ -11952,7 +11952,14 @@
     "org_slug": "indies",
     "ch_slug": "phinia-ch",
     "ch_name": "Phinia ch.",
+    "status": "vod",
+    "generated_at": "2026-12-21 09:49 WIB"
+  },
+  "J_yZnlX-nq8": {
+    "org_slug": "indies",
+    "ch_slug": "ellyra-yoora-ch",
+    "ch_name": "Ellyra Yoora ch.",
     "status": "live",
-    "generated_at": "2026-12-21 09:12 WIB"
+    "generated_at": "2026-12-21 09:49 WIB"
   }
 }
