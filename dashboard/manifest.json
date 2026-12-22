@@ -12127,8 +12127,8 @@
     "org_slug": "indies",
     "ch_slug": "lavatia-laflarld",
     "ch_name": "Lavatia Laflarld",
-    "status": "live",
-    "generated_at": "2026-12-22 15:18 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-22 16:10 WIB"
   },
   "_qYP7myMQl8": {
     "org_slug": "indies",
@@ -12136,5 +12136,12 @@
     "ch_name": "Noemi Hestia",
     "status": "vod",
     "generated_at": "2026-12-22 13:39 WIB"
+  },
+  "j71-oUka7cc": {
+    "org_slug": "indies",
+    "ch_slug": "vanta-arissa-ch",
+    "ch_name": "Vanta Arissa Ch.",
+    "status": "live",
+    "generated_at": "2026-12-22 16:10 WIB"
   }
 }
