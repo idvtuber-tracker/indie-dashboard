@@ -12191,7 +12191,7 @@
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-23 01:00 WIB"
+    "generated_at": "2026-12-23 01:16 WIB"
   },
   "GVA6BWW0iGc": {
     "org_slug": "indies",
@@ -12289,7 +12289,7 @@
     "ch_slug": "rieru-shindou-ch-davidbeatt",
     "ch_name": "Rieru Shindou Ch.〖 Davidbeatt 】",
     "status": "live",
-    "generated_at": "2026-12-23 01:00 WIB"
+    "generated_at": "2026-12-23 01:16 WIB"
   },
   "CtHTB67DcH8": {
     "org_slug": "indies",
@@ -12297,5 +12297,12 @@
     "ch_name": "Senka",
     "status": "vod",
     "generated_at": "2026-12-22 23:24 WIB"
+  },
+  "M-nG0XZ2Fzw": {
+    "org_slug": "indies",
+    "ch_slug": "lavatia-laflarld",
+    "ch_name": "Lavatia Laflarld",
+    "status": "live",
+    "generated_at": "2026-12-23 01:16 WIB"
   }
 }
