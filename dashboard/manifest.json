@@ -12107,7 +12107,7 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-22 08:03 WIB"
+    "generated_at": "2026-12-22 08:08 WIB"
   },
   "k8NmaJBY9X4": {
     "org_slug": "indies",
@@ -12115,5 +12115,12 @@
     "ch_name": "Chelly McBunny",
     "status": "vod",
     "generated_at": "2026-12-22 05:40 WIB"
+  },
+  "B59Le-u4oOs": {
+    "org_slug": "indies",
+    "ch_slug": "phinia-ch",
+    "ch_name": "Phinia ch.",
+    "status": "live",
+    "generated_at": "2026-12-22 08:08 WIB"
   }
 }
