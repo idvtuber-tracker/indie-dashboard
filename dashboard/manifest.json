@@ -12149,27 +12149,34 @@
     "ch_slug": "dombaemon-ch",
     "ch_name": "Dombaemon Ch.",
     "status": "live",
-    "generated_at": "2026-12-22 19:10 WIB"
+    "generated_at": "2026-12-22 19:26 WIB"
   },
   "9QunRqzM8ek": {
     "org_slug": "indies",
     "ch_slug": "vanta-arissa-ch",
     "ch_name": "Vanta Arissa Ch.",
     "status": "live",
-    "generated_at": "2026-12-22 19:10 WIB"
+    "generated_at": "2026-12-22 19:26 WIB"
   },
   "3h1JF_BV-io": {
     "org_slug": "indies",
     "ch_slug": "onic-kokoro-ch",
     "ch_name": "ONIC KOKORO Ch. こころ",
     "status": "live",
-    "generated_at": "2026-12-22 19:10 WIB"
+    "generated_at": "2026-12-22 19:26 WIB"
   },
   "KFa803VpzDY": {
     "org_slug": "indies",
     "ch_slug": "ellyra-yoora-ch",
     "ch_name": "Ellyra Yoora ch.",
     "status": "live",
-    "generated_at": "2026-12-22 19:10 WIB"
+    "generated_at": "2026-12-22 19:26 WIB"
+  },
+  "VHfhar7T7yg": {
+    "org_slug": "indies",
+    "ch_slug": "solace-amerta",
+    "ch_name": "Solace Amerta",
+    "status": "live",
+    "generated_at": "2026-12-22 19:26 WIB"
   }
 }
