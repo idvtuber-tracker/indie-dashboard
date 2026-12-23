@@ -12436,7 +12436,7 @@
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-23 23:48 WIB"
+    "generated_at": "2026-12-24 00:03 WIB"
   },
   "v5XBzVroG_0": {
     "org_slug": "indies",
@@ -12450,7 +12450,7 @@
     "ch_slug": "arcannej",
     "ch_name": "arcanneJ",
     "status": "live",
-    "generated_at": "2026-12-23 23:48 WIB"
+    "generated_at": "2026-12-24 00:03 WIB"
   },
   "GCa7VJAbIt0": {
     "org_slug": "indies",
@@ -12470,21 +12470,28 @@
     "org_slug": "indies",
     "ch_slug": "starla-adiratna",
     "ch_name": "Starla Adiratna",
-    "status": "live",
-    "generated_at": "2026-12-23 23:48 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-24 00:03 WIB"
   },
   "ufct01hItUw": {
     "org_slug": "indies",
     "ch_slug": "chelly-mcbunny",
     "ch_name": "Chelly McBunny",
-    "status": "live",
-    "generated_at": "2026-12-23 23:48 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-24 00:03 WIB"
   },
   "BLrnZMNnn3Q": {
     "org_slug": "indies",
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-23 23:48 WIB"
+    "generated_at": "2026-12-24 00:03 WIB"
+  },
+  "U88sccFLh1M": {
+    "org_slug": "indies",
+    "ch_slug": "chiyo-chiyori-vtuber",
+    "ch_name": "Chiyo Chiyori | VTuber",
+    "status": "live",
+    "generated_at": "2026-12-24 00:03 WIB"
   }
 }
