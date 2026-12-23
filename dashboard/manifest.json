@@ -12379,21 +12379,49 @@
     "org_slug": "indies",
     "ch_slug": "solace-amerta",
     "ch_name": "Solace Amerta",
-    "status": "live",
-    "generated_at": "2026-12-23 19:34 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-23 20:05 WIB"
   },
   "XZRRuzbE4Gg": {
     "org_slug": "indies",
     "ch_slug": "anzai-takt-ch",
     "ch_name": "Anzai Takt Ch.",
     "status": "live",
-    "generated_at": "2026-12-23 19:34 WIB"
+    "generated_at": "2026-12-23 20:05 WIB"
   },
   "wiwIQp8I18Q": {
     "org_slug": "indies",
     "ch_slug": "adelaide-ch",
     "ch_name": "Adelaide Ch.",
     "status": "live",
-    "generated_at": "2026-12-23 19:34 WIB"
+    "generated_at": "2026-12-23 20:05 WIB"
+  },
+  "8LPOhTobafY": {
+    "org_slug": "indies",
+    "ch_slug": "tapiocaalice-negi-no-tomodachi",
+    "ch_name": "tapiocaalice 【Negi no Tomodachi】",
+    "status": "live",
+    "generated_at": "2026-12-23 20:05 WIB"
+  },
+  "t3e8ao-8XGc": {
+    "org_slug": "indies",
+    "ch_slug": "momochan-ch",
+    "ch_name": "Momochan Ch.",
+    "status": "live",
+    "generated_at": "2026-12-23 20:05 WIB"
+  },
+  "1HiA3Q6bM3Q": {
+    "org_slug": "indies",
+    "ch_slug": "phinia-ch",
+    "ch_name": "Phinia ch.",
+    "status": "live",
+    "generated_at": "2026-12-23 20:05 WIB"
+  },
+  "oiFJWp_AgZU": {
+    "org_slug": "indies",
+    "ch_slug": "arpina-helios-nihil-action",
+    "ch_name": "Arpina Helios〘 Nihil Action 〙",
+    "status": "live",
+    "generated_at": "2026-12-23 20:05 WIB"
   }
 }
