@@ -12365,8 +12365,8 @@
     "org_slug": "indies",
     "ch_slug": "caroline-phoenixa-ch",
     "ch_name": "Caroline Phoenixa Ch.",
-    "status": "live",
-    "generated_at": "2026-12-23 19:18 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-23 19:34 WIB"
   },
   "iB75MRvKO9I": {
     "org_slug": "indies",
@@ -12380,6 +12380,20 @@
     "ch_slug": "solace-amerta",
     "ch_name": "Solace Amerta",
     "status": "live",
-    "generated_at": "2026-12-23 19:18 WIB"
+    "generated_at": "2026-12-23 19:34 WIB"
+  },
+  "XZRRuzbE4Gg": {
+    "org_slug": "indies",
+    "ch_slug": "anzai-takt-ch",
+    "ch_name": "Anzai Takt Ch.",
+    "status": "live",
+    "generated_at": "2026-12-23 19:34 WIB"
+  },
+  "wiwIQp8I18Q": {
+    "org_slug": "indies",
+    "ch_slug": "adelaide-ch",
+    "ch_name": "Adelaide Ch.",
+    "status": "live",
+    "generated_at": "2026-12-23 19:34 WIB"
   }
 }
