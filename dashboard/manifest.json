@@ -12323,8 +12323,8 @@
     "org_slug": "indies",
     "ch_slug": "phinia-ch",
     "ch_name": "Phinia ch.",
-    "status": "live",
-    "generated_at": "2026-12-23 12:25 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-23 12:40 WIB"
   },
   "uhL0tdVtpxs": {
     "org_slug": "indies",
@@ -12338,6 +12338,6 @@
     "ch_slug": "dombaemon-ch",
     "ch_name": "Dombaemon Ch.",
     "status": "live",
-    "generated_at": "2026-12-23 12:25 WIB"
+    "generated_at": "2026-12-23 12:40 WIB"
   }
 }
