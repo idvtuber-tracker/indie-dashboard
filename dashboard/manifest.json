@@ -12547,8 +12547,8 @@
     "org_slug": "indies",
     "ch_slug": "onic-kokoro-ch",
     "ch_name": "ONIC KOKORO Ch. こころ",
-    "status": "live",
-    "generated_at": "2026-12-24 19:20 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-24 19:35 WIB"
   },
   "IZ0NA1J4JCE": {
     "org_slug": "indies",
@@ -12562,20 +12562,34 @@
     "ch_slug": "urekanfaiz",
     "ch_name": "UrekanFaiz 〘 𝗢𝘁𝗵𝗼𝗸𝗢𝘁𝗵𝗼𝗸 〙",
     "status": "live",
-    "generated_at": "2026-12-24 19:20 WIB"
+    "generated_at": "2026-12-24 19:35 WIB"
   },
   "xDCyZck4KeQ": {
     "org_slug": "indies",
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-24 19:20 WIB"
+    "generated_at": "2026-12-24 19:35 WIB"
   },
   "bbwCuSL0u4o": {
     "org_slug": "indies",
     "ch_slug": "walherich",
     "ch_name": "Walherich",
     "status": "live",
-    "generated_at": "2026-12-24 19:20 WIB"
+    "generated_at": "2026-12-24 19:35 WIB"
+  },
+  "vDIsBP1Bd_w": {
+    "org_slug": "indies",
+    "ch_slug": "reila",
+    "ch_name": "Reila",
+    "status": "live",
+    "generated_at": "2026-12-24 19:35 WIB"
+  },
+  "nnb-fOIDSew": {
+    "org_slug": "indies",
+    "ch_slug": "arpina-helios-nihil-action",
+    "ch_name": "Arpina Helios〘 Nihil Action 〙",
+    "status": "live",
+    "generated_at": "2026-12-24 19:35 WIB"
   }
 }
