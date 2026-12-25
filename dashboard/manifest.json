@@ -12744,48 +12744,83 @@
     "ch_slug": "anzai-takt-ch",
     "ch_name": "Anzai Takt Ch.",
     "status": "live",
-    "generated_at": "2026-12-25 20:53 WIB"
+    "generated_at": "2026-12-25 21:09 WIB"
   },
   "Hy_K2dvf73s": {
     "org_slug": "indies",
     "ch_slug": "deidey",
     "ch_name": "Deidey",
-    "status": "live",
-    "generated_at": "2026-12-25 20:53 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-25 21:09 WIB"
   },
   "EByzlQHBuUs": {
     "org_slug": "indies",
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-25 20:53 WIB"
+    "generated_at": "2026-12-25 21:09 WIB"
   },
   "lMt66n8JEs8": {
     "org_slug": "indies",
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-25 20:53 WIB"
+    "generated_at": "2026-12-25 21:09 WIB"
   },
   "JO411sQd7QM": {
     "org_slug": "indies",
     "ch_slug": "mishika-aya",
     "ch_name": "Mishika Aya",
     "status": "live",
-    "generated_at": "2026-12-25 20:53 WIB"
+    "generated_at": "2026-12-25 21:09 WIB"
   },
   "uEx9K8v_EOU": {
     "org_slug": "indies",
     "ch_slug": "eliza-hemlock-ch",
     "ch_name": "Eliza Hemlock Ch.",
     "status": "live",
-    "generated_at": "2026-12-25 20:53 WIB"
+    "generated_at": "2026-12-25 21:09 WIB"
   },
   "u0oN32B9lgo": {
     "org_slug": "indies",
     "ch_slug": "jiro-akito-ch",
     "ch_name": "Jiro Akito Ch。",
     "status": "live",
-    "generated_at": "2026-12-25 20:53 WIB"
+    "generated_at": "2026-12-25 21:09 WIB"
+  },
+  "B4uJaGxncBY": {
+    "org_slug": "indies",
+    "ch_slug": "cappie-bara-ch",
+    "ch_name": "Cappie Bara Ch.",
+    "status": "live",
+    "generated_at": "2026-12-25 21:09 WIB"
+  },
+  "lmkOxDxmml0": {
+    "org_slug": "indies",
+    "ch_slug": "urekanfaiz",
+    "ch_name": "UrekanFaiz 〘 𝗢𝘁𝗵𝗼𝗸𝗢𝘁𝗵𝗼𝗸 〙",
+    "status": "live",
+    "generated_at": "2026-12-25 21:09 WIB"
+  },
+  "8eV-ch_oZHg": {
+    "org_slug": "indies",
+    "ch_slug": "phinia-ch",
+    "ch_name": "Phinia ch.",
+    "status": "live",
+    "generated_at": "2026-12-25 21:09 WIB"
+  },
+  "NpV4bGzMlnc": {
+    "org_slug": "indies",
+    "ch_slug": "kanta-miyamoto-ch",
+    "ch_name": "Kanta Miyamoto Ch.",
+    "status": "live",
+    "generated_at": "2026-12-25 21:09 WIB"
+  },
+  "c5E7TH4lmps": {
+    "org_slug": "indies",
+    "ch_slug": "pingu-ch",
+    "ch_name": "Pingu Ch.",
+    "status": "live",
+    "generated_at": "2026-12-25 21:09 WIB"
   }
 }
