@@ -12688,13 +12688,20 @@
     "ch_slug": "phinia-ch",
     "ch_name": "Phinia ch.",
     "status": "live",
-    "generated_at": "2026-12-25 12:39 WIB"
+    "generated_at": "2026-12-25 12:55 WIB"
   },
   "KgZfpZdwNVM": {
     "org_slug": "indies",
     "ch_slug": "jelly-si-curut-bodas-ch",
     "ch_name": "Jelly si Curut Bodas Ch.",
     "status": "live",
-    "generated_at": "2026-12-25 12:39 WIB"
+    "generated_at": "2026-12-25 12:55 WIB"
+  },
+  "LOL-ZD2YdOo": {
+    "org_slug": "indies",
+    "ch_slug": "lavatia-laflarld",
+    "ch_name": "Lavatia Laflarld",
+    "status": "live",
+    "generated_at": "2026-12-25 12:55 WIB"
   }
 }
