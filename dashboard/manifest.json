@@ -12715,15 +12715,15 @@
     "org_slug": "indies",
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
-    "status": "live",
-    "generated_at": "2026-12-25 17:57 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-25 18:28 WIB"
   },
   "TqRgG2K-AP0": {
     "org_slug": "indies",
     "ch_slug": "adelaide-ch",
     "ch_name": "Adelaide Ch.",
     "status": "live",
-    "generated_at": "2026-12-25 17:57 WIB"
+    "generated_at": "2026-12-25 18:28 WIB"
   },
   "ldF73JXNao4": {
     "org_slug": "indies",
@@ -12731,5 +12731,12 @@
     "ch_name": "Vanta Arissa Ch.",
     "status": "vod",
     "generated_at": "2026-12-25 17:26 WIB"
+  },
+  "wqM655_7i84": {
+    "org_slug": "indies",
+    "ch_slug": "rupi-nephore",
+    "ch_name": "Rupi Nephore",
+    "status": "live",
+    "generated_at": "2026-12-25 18:28 WIB"
   }
 }
