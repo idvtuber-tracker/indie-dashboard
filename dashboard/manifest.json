@@ -12723,7 +12723,7 @@
     "ch_slug": "adelaide-ch",
     "ch_name": "Adelaide Ch.",
     "status": "live",
-    "generated_at": "2026-12-25 20:06 WIB"
+    "generated_at": "2026-12-25 20:22 WIB"
   },
   "ldF73JXNao4": {
     "org_slug": "indies",
@@ -12744,34 +12744,41 @@
     "ch_slug": "anzai-takt-ch",
     "ch_name": "Anzai Takt Ch.",
     "status": "live",
-    "generated_at": "2026-12-25 20:06 WIB"
+    "generated_at": "2026-12-25 20:22 WIB"
   },
   "Hy_K2dvf73s": {
     "org_slug": "indies",
     "ch_slug": "deidey",
     "ch_name": "Deidey",
     "status": "live",
-    "generated_at": "2026-12-25 20:06 WIB"
+    "generated_at": "2026-12-25 20:22 WIB"
   },
   "EByzlQHBuUs": {
     "org_slug": "indies",
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-25 20:06 WIB"
+    "generated_at": "2026-12-25 20:22 WIB"
   },
   "lMt66n8JEs8": {
     "org_slug": "indies",
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-25 20:06 WIB"
+    "generated_at": "2026-12-25 20:22 WIB"
   },
   "JO411sQd7QM": {
     "org_slug": "indies",
     "ch_slug": "mishika-aya",
     "ch_name": "Mishika Aya",
     "status": "live",
-    "generated_at": "2026-12-25 20:06 WIB"
+    "generated_at": "2026-12-25 20:22 WIB"
+  },
+  "uEx9K8v_EOU": {
+    "org_slug": "indies",
+    "ch_slug": "eliza-hemlock-ch",
+    "ch_name": "Eliza Hemlock Ch.",
+    "status": "live",
+    "generated_at": "2026-12-25 20:22 WIB"
   }
 }
