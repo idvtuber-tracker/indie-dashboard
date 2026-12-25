@@ -12682,5 +12682,12 @@
     "ch_name": "Solace Amerta",
     "status": "vod",
     "generated_at": "2026-12-25 00:38 WIB"
+  },
+  "Dw9smbWBfuQ": {
+    "org_slug": "indies",
+    "ch_slug": "phinia-ch",
+    "ch_name": "Phinia ch.",
+    "status": "live",
+    "generated_at": "2026-12-25 11:00 WIB"
   }
 }
