@@ -12765,7 +12765,7 @@
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-26 01:23 WIB"
+    "generated_at": "2026-12-26 01:38 WIB"
   },
   "JO411sQd7QM": {
     "org_slug": "indies",
@@ -12841,8 +12841,8 @@
     "org_slug": "indies",
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
-    "status": "live",
-    "generated_at": "2026-12-26 01:23 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-26 01:38 WIB"
   },
   "VJcS3EcHmYk": {
     "org_slug": "indies",
@@ -12850,5 +12850,12 @@
     "ch_name": "Kumis Aster 〘 Nihil Action 〙",
     "status": "vod",
     "generated_at": "2026-12-26 00:52 WIB"
+  },
+  "yx0vw2ygiLs": {
+    "org_slug": "indies",
+    "ch_slug": "chelly-mcbunny",
+    "ch_name": "Chelly McBunny",
+    "status": "live",
+    "generated_at": "2026-12-26 01:38 WIB"
   }
 }
