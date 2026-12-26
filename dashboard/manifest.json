@@ -12904,14 +12904,21 @@
     "org_slug": "indies",
     "ch_slug": "arpina-helios-nihil-action",
     "ch_name": "Arpina Helios〘 Nihil Action 〙",
-    "status": "live",
-    "generated_at": "2026-12-26 15:25 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-26 15:41 WIB"
   },
   "sQYT5u1OISY": {
     "org_slug": "indies",
     "ch_slug": "onic-kokoro-ch",
     "ch_name": "ONIC KOKORO Ch. こころ",
+    "status": "vod",
+    "generated_at": "2026-12-26 15:41 WIB"
+  },
+  "-jcyExczVjo": {
+    "org_slug": "indies",
+    "ch_slug": "julie-chan-ch-wesper-id",
+    "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-26 15:25 WIB"
+    "generated_at": "2026-12-26 15:41 WIB"
   }
 }
