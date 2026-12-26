@@ -12863,7 +12863,7 @@
     "ch_slug": "noemi-hestia",
     "ch_name": "Noemi Hestia",
     "status": "live",
-    "generated_at": "2026-12-26 12:48 WIB"
+    "generated_at": "2026-12-26 13:03 WIB"
   },
   "c1DJ-lBz_tI": {
     "org_slug": "indies",
@@ -12876,15 +12876,15 @@
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
-    "status": "live",
-    "generated_at": "2026-12-26 12:48 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-26 13:03 WIB"
   },
   "Ac3BVw7kAgg": {
     "org_slug": "indies",
     "ch_slug": "hon-nana-ch",
     "ch_name": "Hon Nana Ch.",
     "status": "live",
-    "generated_at": "2026-12-26 12:48 WIB"
+    "generated_at": "2026-12-26 13:03 WIB"
   },
   "xiKmsamVl5w": {
     "org_slug": "indies",
@@ -12898,6 +12898,13 @@
     "ch_slug": "rupi-nephore",
     "ch_name": "Rupi Nephore",
     "status": "live",
-    "generated_at": "2026-12-26 12:48 WIB"
+    "generated_at": "2026-12-26 13:03 WIB"
+  },
+  "c3e96neYyuw": {
+    "org_slug": "indies",
+    "ch_slug": "arpina-helios-nihil-action",
+    "ch_name": "Arpina Helios〘 Nihil Action 〙",
+    "status": "live",
+    "generated_at": "2026-12-26 13:03 WIB"
   }
 }
