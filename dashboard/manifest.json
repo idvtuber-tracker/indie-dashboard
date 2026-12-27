@@ -13171,14 +13171,14 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-27 20:52 WIB"
+    "generated_at": "2026-12-27 21:08 WIB"
   },
   "3xpH42jm0qc": {
     "org_slug": "indies",
     "ch_slug": "anzai-takt-ch",
     "ch_name": "Anzai Takt Ch.",
     "status": "live",
-    "generated_at": "2026-12-27 20:52 WIB"
+    "generated_at": "2026-12-27 21:08 WIB"
   },
   "vfT9JkvixaA": {
     "org_slug": "indies",
@@ -13192,13 +13192,27 @@
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-27 20:52 WIB"
+    "generated_at": "2026-12-27 21:08 WIB"
   },
   "HBiGy4iBSRY": {
     "org_slug": "indies",
     "ch_slug": "solace-amerta",
     "ch_name": "Solace Amerta",
     "status": "live",
-    "generated_at": "2026-12-27 20:52 WIB"
+    "generated_at": "2026-12-27 21:08 WIB"
+  },
+  "5o61Vf0-FiE": {
+    "org_slug": "indies",
+    "ch_slug": "onic-kokoro-ch",
+    "ch_name": "ONIC KOKORO Ch. こころ",
+    "status": "live",
+    "generated_at": "2026-12-27 21:08 WIB"
+  },
+  "pw1PelwbRKA": {
+    "org_slug": "indies",
+    "ch_slug": "justmiu-ch",
+    "ch_name": "JustMiU ch.",
+    "status": "live",
+    "generated_at": "2026-12-27 21:08 WIB"
   }
 }
