@@ -13157,7 +13157,7 @@
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-27 17:56 WIB"
+    "generated_at": "2026-12-27 18:30 WIB"
   },
   "yOri3N4CuZ0": {
     "org_slug": "indies",
@@ -13165,5 +13165,12 @@
     "ch_name": "Reila",
     "status": "vod",
     "generated_at": "2026-12-27 17:09 WIB"
+  },
+  "ryG_yqj46fU": {
+    "org_slug": "indies",
+    "ch_slug": "kurohiko",
+    "ch_name": "Kurohiko",
+    "status": "live",
+    "generated_at": "2026-12-27 18:30 WIB"
   }
 }
