@@ -13157,7 +13157,7 @@
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-27 19:18 WIB"
+    "generated_at": "2026-12-27 19:34 WIB"
   },
   "yOri3N4CuZ0": {
     "org_slug": "indies",
@@ -13171,13 +13171,20 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-27 19:18 WIB"
+    "generated_at": "2026-12-27 19:34 WIB"
   },
   "3xpH42jm0qc": {
     "org_slug": "indies",
     "ch_slug": "anzai-takt-ch",
     "ch_name": "Anzai Takt Ch.",
     "status": "live",
-    "generated_at": "2026-12-27 19:18 WIB"
+    "generated_at": "2026-12-27 19:34 WIB"
+  },
+  "vfT9JkvixaA": {
+    "org_slug": "indies",
+    "ch_slug": "lavatia-laflarld",
+    "ch_name": "Lavatia Laflarld",
+    "status": "live",
+    "generated_at": "2026-12-27 19:34 WIB"
   }
 }
