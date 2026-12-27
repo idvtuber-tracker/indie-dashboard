@@ -13171,14 +13171,14 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-27 20:36 WIB"
+    "generated_at": "2026-12-27 20:52 WIB"
   },
   "3xpH42jm0qc": {
     "org_slug": "indies",
     "ch_slug": "anzai-takt-ch",
     "ch_name": "Anzai Takt Ch.",
     "status": "live",
-    "generated_at": "2026-12-27 20:36 WIB"
+    "generated_at": "2026-12-27 20:52 WIB"
   },
   "vfT9JkvixaA": {
     "org_slug": "indies",
@@ -13192,6 +13192,13 @@
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-27 20:36 WIB"
+    "generated_at": "2026-12-27 20:52 WIB"
+  },
+  "HBiGy4iBSRY": {
+    "org_slug": "indies",
+    "ch_slug": "solace-amerta",
+    "ch_name": "Solace Amerta",
+    "status": "live",
+    "generated_at": "2026-12-27 20:52 WIB"
   }
 }
