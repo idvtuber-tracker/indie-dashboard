@@ -13226,8 +13226,8 @@
     "org_slug": "indies",
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
-    "status": "live",
-    "generated_at": "2026-12-28 03:05 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-28 03:36 WIB"
   },
   "k6j427VWFe0": {
     "org_slug": "indies",
@@ -13249,5 +13249,12 @@
     "ch_name": "Dombaemon Ch.",
     "status": "vod",
     "generated_at": "2026-12-28 02:49 WIB"
+  },
+  "EHn2uWRws7c": {
+    "org_slug": "indies",
+    "ch_slug": "chelly-mcbunny",
+    "ch_name": "Chelly McBunny",
+    "status": "live",
+    "generated_at": "2026-12-28 03:36 WIB"
   }
 }
