@@ -13206,14 +13206,14 @@
     "ch_slug": "onic-kokoro-ch",
     "ch_name": "ONIC KOKORO Ch. こころ",
     "status": "live",
-    "generated_at": "2026-12-27 22:28 WIB"
+    "generated_at": "2026-12-27 22:44 WIB"
   },
   "pw1PelwbRKA": {
     "org_slug": "indies",
     "ch_slug": "justmiu-ch",
     "ch_name": "JustMiU ch.",
     "status": "live",
-    "generated_at": "2026-12-27 22:28 WIB"
+    "generated_at": "2026-12-27 22:44 WIB"
   },
   "4phHOkncEDY": {
     "org_slug": "indies",
@@ -13221,5 +13221,12 @@
     "ch_name": "Starla Adiratna",
     "status": "vod",
     "generated_at": "2026-12-27 21:57 WIB"
+  },
+  "fqXpklLc-HE": {
+    "org_slug": "indies",
+    "ch_slug": "key-oriesa-ch",
+    "ch_name": "Key Oriesa Ch.",
+    "status": "live",
+    "generated_at": "2026-12-27 22:44 WIB"
   }
 }
