@@ -13422,8 +13422,8 @@
     "org_slug": "indies",
     "ch_slug": "zeyayaya",
     "ch_name": "Zeyayaya",
-    "status": "live",
-    "generated_at": "2026-12-29 00:03 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-29 01:32 WIB"
   },
   "dckpYSXzgis": {
     "org_slug": "indies",
@@ -13436,14 +13436,21 @@
     "org_slug": "indies",
     "ch_slug": "lavatia-laflarld",
     "ch_name": "Lavatia Laflarld",
-    "status": "live",
-    "generated_at": "2026-12-29 00:03 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-29 01:32 WIB"
   },
   "N9xwTNGY5Sg": {
     "org_slug": "indies",
     "ch_slug": "solace-amerta",
     "ch_name": "Solace Amerta",
+    "status": "vod",
+    "generated_at": "2026-12-29 01:32 WIB"
+  },
+  "Es3Z1XYmggA": {
+    "org_slug": "indies",
+    "ch_slug": "senka",
+    "ch_name": "Senka",
     "status": "live",
-    "generated_at": "2026-12-29 00:03 WIB"
+    "generated_at": "2026-12-29 01:32 WIB"
   }
 }
