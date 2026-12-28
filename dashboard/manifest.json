@@ -13367,7 +13367,7 @@
     "ch_slug": "eiko-yukashi",
     "ch_name": "Eiko Yukashi",
     "status": "live",
-    "generated_at": "2026-12-28 23:16 WIB"
+    "generated_at": "2026-12-28 23:32 WIB"
   },
   "cTcYJlHzF5A": {
     "org_slug": "indies",
@@ -13388,14 +13388,14 @@
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-28 23:16 WIB"
+    "generated_at": "2026-12-28 23:32 WIB"
   },
   "somaDeHBN1M": {
     "org_slug": "indies",
     "ch_slug": "justmiu-ch",
     "ch_name": "JustMiU ch.",
-    "status": "live",
-    "generated_at": "2026-12-28 23:16 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-28 23:32 WIB"
   },
   "wElsI3IPMP8": {
     "org_slug": "indies",
@@ -13408,22 +13408,22 @@
     "org_slug": "indies",
     "ch_slug": "arcannej",
     "ch_name": "arcanneJ",
-    "status": "live",
-    "generated_at": "2026-12-28 23:16 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-28 23:32 WIB"
   },
   "IiUFpZrlh04": {
     "org_slug": "indies",
     "ch_slug": "tapiocaalice-negi-no-tomodachi",
     "ch_name": "tapiocaalice 【Negi no Tomodachi】",
-    "status": "live",
-    "generated_at": "2026-12-28 23:16 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-28 23:32 WIB"
   },
   "dWQm4oyhbhw": {
     "org_slug": "indies",
     "ch_slug": "zeyayaya",
     "ch_name": "Zeyayaya",
     "status": "live",
-    "generated_at": "2026-12-28 23:16 WIB"
+    "generated_at": "2026-12-28 23:32 WIB"
   },
   "dckpYSXzgis": {
     "org_slug": "indies",
@@ -13437,13 +13437,13 @@
     "ch_slug": "lavatia-laflarld",
     "ch_name": "Lavatia Laflarld",
     "status": "live",
-    "generated_at": "2026-12-28 23:16 WIB"
+    "generated_at": "2026-12-28 23:32 WIB"
   },
   "N9xwTNGY5Sg": {
     "org_slug": "indies",
     "ch_slug": "solace-amerta",
     "ch_name": "Solace Amerta",
     "status": "live",
-    "generated_at": "2026-12-28 23:16 WIB"
+    "generated_at": "2026-12-28 23:32 WIB"
   }
 }
