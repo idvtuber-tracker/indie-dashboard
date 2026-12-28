@@ -13346,13 +13346,34 @@
     "ch_slug": "kanta-miyamoto-ch",
     "ch_name": "Kanta Miyamoto Ch.",
     "status": "live",
-    "generated_at": "2026-12-28 19:17 WIB"
+    "generated_at": "2026-12-28 19:33 WIB"
   },
   "suGA1PH3bBM": {
     "org_slug": "indies",
     "ch_slug": "onic-kokoro-ch",
     "ch_name": "ONIC KOKORO Ch. こころ",
     "status": "live",
-    "generated_at": "2026-12-28 19:17 WIB"
+    "generated_at": "2026-12-28 19:33 WIB"
+  },
+  "Z9jO9n4-EXw": {
+    "org_slug": "indies",
+    "ch_slug": "eliza-hemlock-ch",
+    "ch_name": "Eliza Hemlock Ch.",
+    "status": "live",
+    "generated_at": "2026-12-28 19:33 WIB"
+  },
+  "8CsdKckrnOk": {
+    "org_slug": "indies",
+    "ch_slug": "eiko-yukashi",
+    "ch_name": "Eiko Yukashi",
+    "status": "live",
+    "generated_at": "2026-12-28 19:33 WIB"
+  },
+  "cTcYJlHzF5A": {
+    "org_slug": "indies",
+    "ch_slug": "jelly-si-curut-bodas-ch",
+    "ch_name": "Jelly si Curut Bodas Ch.",
+    "status": "live",
+    "generated_at": "2026-12-28 19:33 WIB"
   }
 }
