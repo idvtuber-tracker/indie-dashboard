@@ -13254,7 +13254,14 @@
     "org_slug": "indies",
     "ch_slug": "chelly-mcbunny",
     "ch_name": "Chelly McBunny",
+    "status": "vod",
+    "generated_at": "2026-12-28 08:29 WIB"
+  },
+  "TKdBRXrTC_E": {
+    "org_slug": "indies",
+    "ch_slug": "dombaemon-ch",
+    "ch_name": "Dombaemon Ch.",
     "status": "live",
-    "generated_at": "2026-12-28 06:00 WIB"
+    "generated_at": "2026-12-28 08:29 WIB"
   }
 }
