@@ -13549,48 +13549,55 @@
     "ch_slug": "walherich",
     "ch_name": "Walherich",
     "status": "live",
-    "generated_at": "2026-12-29 20:05 WIB"
+    "generated_at": "2026-12-29 20:21 WIB"
   },
   "Vh6-sb2Uh0Q": {
     "org_slug": "indies",
     "ch_slug": "urekanfaiz",
     "ch_name": "UrekanFaiz 〘 𝗢𝘁𝗵𝗼𝗸𝗢𝘁𝗵𝗼𝗸 〙",
     "status": "live",
-    "generated_at": "2026-12-29 20:05 WIB"
+    "generated_at": "2026-12-29 20:21 WIB"
   },
   "8TTdGi1hrn4": {
     "org_slug": "indies",
     "ch_slug": "ellyra-yoora-ch",
     "ch_name": "Ellyra Yoora ch.",
     "status": "live",
-    "generated_at": "2026-12-29 20:05 WIB"
+    "generated_at": "2026-12-29 20:21 WIB"
   },
   "2F9MQmFJSAw": {
     "org_slug": "indies",
     "ch_slug": "eiko-yukashi",
     "ch_name": "Eiko Yukashi",
     "status": "live",
-    "generated_at": "2026-12-29 20:05 WIB"
+    "generated_at": "2026-12-29 20:21 WIB"
   },
   "9Y5A8IvqoK8": {
     "org_slug": "indies",
     "ch_slug": "eliza-hemlock-ch",
     "ch_name": "Eliza Hemlock Ch.",
     "status": "live",
-    "generated_at": "2026-12-29 20:05 WIB"
+    "generated_at": "2026-12-29 20:21 WIB"
   },
   "Nc49ovEoTIY": {
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-29 20:05 WIB"
+    "generated_at": "2026-12-29 20:21 WIB"
   },
   "BNEHi_WrSmI": {
     "org_slug": "indies",
     "ch_slug": "deidey",
     "ch_name": "Deidey",
+    "status": "vod",
+    "generated_at": "2026-12-29 20:21 WIB"
+  },
+  "_OSHuhKLGd8": {
+    "org_slug": "indies",
+    "ch_slug": "amelia-nicoletta",
+    "ch_name": "Amelia Nicoletta",
     "status": "live",
-    "generated_at": "2026-12-29 20:05 WIB"
+    "generated_at": "2026-12-29 20:21 WIB"
   }
 }
