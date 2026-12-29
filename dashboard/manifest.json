@@ -13485,15 +13485,15 @@
     "org_slug": "indies",
     "ch_slug": "risa-kanae-ch",
     "ch_name": "Risa Kanae Ch.",
-    "status": "live",
-    "generated_at": "2026-12-29 16:54 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-29 17:10 WIB"
   },
   "tMPkRf-oEq0": {
     "org_slug": "indies",
     "ch_slug": "phinia-ch",
     "ch_name": "Phinia ch.",
     "status": "live",
-    "generated_at": "2026-12-29 16:54 WIB"
+    "generated_at": "2026-12-29 17:10 WIB"
   },
   "owiPFI7HbeU": {
     "org_slug": "indies",
@@ -13521,20 +13521,27 @@
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-29 16:54 WIB"
+    "generated_at": "2026-12-29 17:10 WIB"
   },
   "xHpEh2TM4cY": {
     "org_slug": "indies",
     "ch_slug": "hoshizaru-yolanda",
     "ch_name": "Hoshizaru Yolanda",
     "status": "live",
-    "generated_at": "2026-12-29 16:54 WIB"
+    "generated_at": "2026-12-29 17:10 WIB"
   },
   "Kdf7f7SQ_oo": {
     "org_slug": "indies",
     "ch_slug": "deidey",
     "ch_name": "Deidey",
     "status": "live",
-    "generated_at": "2026-12-29 16:54 WIB"
+    "generated_at": "2026-12-29 17:10 WIB"
+  },
+  "d04l_dOS97c": {
+    "org_slug": "indies",
+    "ch_slug": "lavatia-laflarld",
+    "ch_name": "Lavatia Laflarld",
+    "status": "live",
+    "generated_at": "2026-12-29 17:10 WIB"
   }
 }
