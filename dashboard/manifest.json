@@ -13486,14 +13486,14 @@
     "ch_slug": "risa-kanae-ch",
     "ch_name": "Risa Kanae Ch.",
     "status": "live",
-    "generated_at": "2026-12-29 15:50 WIB"
+    "generated_at": "2026-12-29 16:06 WIB"
   },
   "tMPkRf-oEq0": {
     "org_slug": "indies",
     "ch_slug": "phinia-ch",
     "ch_name": "Phinia ch.",
     "status": "live",
-    "generated_at": "2026-12-29 15:50 WIB"
+    "generated_at": "2026-12-29 16:06 WIB"
   },
   "owiPFI7HbeU": {
     "org_slug": "indies",
@@ -13507,20 +13507,27 @@
     "ch_slug": "freiyan-ch",
     "ch_name": "freiyan ch. フレイヤン",
     "status": "live",
-    "generated_at": "2026-12-29 15:50 WIB"
+    "generated_at": "2026-12-29 16:06 WIB"
   },
   "PCjRksdAV_U": {
     "org_slug": "indies",
     "ch_slug": "kumis-aster-nihil-action",
     "ch_name": "Kumis Aster 〘 Nihil Action 〙",
     "status": "live",
-    "generated_at": "2026-12-29 15:50 WIB"
+    "generated_at": "2026-12-29 16:06 WIB"
   },
   "x8hUnfwT-6s": {
     "org_slug": "indies",
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-29 15:50 WIB"
+    "generated_at": "2026-12-29 16:06 WIB"
+  },
+  "xHpEh2TM4cY": {
+    "org_slug": "indies",
+    "ch_slug": "hoshizaru-yolanda",
+    "ch_name": "Hoshizaru Yolanda",
+    "status": "live",
+    "generated_at": "2026-12-29 16:06 WIB"
   }
 }
