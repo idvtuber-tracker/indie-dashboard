@@ -13724,7 +13724,7 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-30 20:28 WIB"
+    "generated_at": "2026-12-30 20:44 WIB"
   },
   "SEe02WIe4w0": {
     "org_slug": "indies",
@@ -13752,7 +13752,7 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-30 20:28 WIB"
+    "generated_at": "2026-12-30 20:44 WIB"
   },
   "VzudK3UIxfY": {
     "org_slug": "indies",
@@ -13766,34 +13766,48 @@
     "ch_slug": "dombaemon-ch",
     "ch_name": "Dombaemon Ch.",
     "status": "live",
-    "generated_at": "2026-12-30 20:28 WIB"
+    "generated_at": "2026-12-30 20:44 WIB"
   },
   "TmCKBcs0OM8": {
     "org_slug": "indies",
     "ch_slug": "urekanfaiz",
     "ch_name": "UrekanFaiz 〘 𝗢𝘁𝗵𝗼𝗸𝗢𝘁𝗵𝗼𝗸 〙",
     "status": "live",
-    "generated_at": "2026-12-30 20:28 WIB"
+    "generated_at": "2026-12-30 20:44 WIB"
   },
   "vU8qwa8yU_8": {
     "org_slug": "indies",
     "ch_slug": "lavatia-laflarld",
     "ch_name": "Lavatia Laflarld",
     "status": "live",
-    "generated_at": "2026-12-30 20:28 WIB"
+    "generated_at": "2026-12-30 20:44 WIB"
   },
   "grYo4FEV0QQ": {
     "org_slug": "indies",
     "ch_slug": "deidey",
     "ch_name": "Deidey",
-    "status": "live",
-    "generated_at": "2026-12-30 20:28 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-30 20:44 WIB"
   },
   "akZHBGf_rrc": {
     "org_slug": "indies",
     "ch_slug": "zeyayaya",
     "ch_name": "Zeyayaya",
     "status": "live",
-    "generated_at": "2026-12-30 20:28 WIB"
+    "generated_at": "2026-12-30 20:44 WIB"
+  },
+  "oH2G2YeQaGc": {
+    "org_slug": "indies",
+    "ch_slug": "arcannej",
+    "ch_name": "arcanneJ",
+    "status": "live",
+    "generated_at": "2026-12-30 20:44 WIB"
+  },
+  "u5Y2RI8U2wo": {
+    "org_slug": "indies",
+    "ch_slug": "phinia-ch",
+    "ch_name": "Phinia ch.",
+    "status": "live",
+    "generated_at": "2026-12-30 20:44 WIB"
   }
 }
