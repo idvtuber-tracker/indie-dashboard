@@ -13724,7 +13724,7 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-30 18:53 WIB"
+    "generated_at": "2026-12-30 19:09 WIB"
   },
   "SEe02WIe4w0": {
     "org_slug": "indies",
@@ -13738,27 +13738,34 @@
     "ch_slug": "vanta-arissa-ch",
     "ch_name": "Vanta Arissa Ch.",
     "status": "live",
-    "generated_at": "2026-12-30 18:53 WIB"
+    "generated_at": "2026-12-30 19:09 WIB"
   },
   "rmpiNni72vM": {
     "org_slug": "indies",
     "ch_slug": "caroline-phoenixa-ch",
     "ch_name": "Caroline Phoenixa Ch.",
-    "status": "live",
-    "generated_at": "2026-12-30 18:53 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-30 19:09 WIB"
   },
   "6SGNE0Gt-9Y": {
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-30 18:53 WIB"
+    "generated_at": "2026-12-30 19:09 WIB"
   },
   "VzudK3UIxfY": {
     "org_slug": "indies",
     "ch_slug": "rupi-nephore",
     "ch_name": "Rupi Nephore",
     "status": "live",
-    "generated_at": "2026-12-30 18:53 WIB"
+    "generated_at": "2026-12-30 19:09 WIB"
+  },
+  "mFUOVwcithY": {
+    "org_slug": "indies",
+    "ch_slug": "dombaemon-ch",
+    "ch_name": "Dombaemon Ch.",
+    "status": "live",
+    "generated_at": "2026-12-30 19:09 WIB"
   }
 }
