@@ -13724,7 +13724,7 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-30 19:09 WIB"
+    "generated_at": "2026-12-30 19:24 WIB"
   },
   "SEe02WIe4w0": {
     "org_slug": "indies",
@@ -13737,8 +13737,8 @@
     "org_slug": "indies",
     "ch_slug": "vanta-arissa-ch",
     "ch_name": "Vanta Arissa Ch.",
-    "status": "live",
-    "generated_at": "2026-12-30 19:09 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-30 19:24 WIB"
   },
   "rmpiNni72vM": {
     "org_slug": "indies",
@@ -13752,20 +13752,27 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-30 19:09 WIB"
+    "generated_at": "2026-12-30 19:24 WIB"
   },
   "VzudK3UIxfY": {
     "org_slug": "indies",
     "ch_slug": "rupi-nephore",
     "ch_name": "Rupi Nephore",
     "status": "live",
-    "generated_at": "2026-12-30 19:09 WIB"
+    "generated_at": "2026-12-30 19:24 WIB"
   },
   "mFUOVwcithY": {
     "org_slug": "indies",
     "ch_slug": "dombaemon-ch",
     "ch_name": "Dombaemon Ch.",
     "status": "live",
-    "generated_at": "2026-12-30 19:09 WIB"
+    "generated_at": "2026-12-30 19:24 WIB"
+  },
+  "TmCKBcs0OM8": {
+    "org_slug": "indies",
+    "ch_slug": "urekanfaiz",
+    "ch_name": "UrekanFaiz 〘 𝗢𝘁𝗵𝗼𝗸𝗢𝘁𝗵𝗼𝗸 〙",
+    "status": "live",
+    "generated_at": "2026-12-30 19:24 WIB"
   }
 }
