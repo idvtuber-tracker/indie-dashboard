@@ -13913,7 +13913,7 @@
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-31 23:08 WIB"
+    "generated_at": "2026-12-31 23:24 WIB"
   },
   "_9J7l2tCZKU": {
     "org_slug": "indies",
@@ -13927,7 +13927,7 @@
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2026-12-31 23:08 WIB"
+    "generated_at": "2026-12-31 23:24 WIB"
   },
   "GcA5i9emknk": {
     "org_slug": "indies",
@@ -13948,7 +13948,7 @@
     "ch_slug": "adelaide-ch",
     "ch_name": "Adelaide Ch.",
     "status": "live",
-    "generated_at": "2026-12-31 23:08 WIB"
+    "generated_at": "2026-12-31 23:24 WIB"
   },
   "IFzUxjjknS4": {
     "org_slug": "indies",
@@ -13983,48 +13983,55 @@
     "ch_slug": "phinia-ch",
     "ch_name": "Phinia ch.",
     "status": "live",
-    "generated_at": "2026-12-31 23:08 WIB"
+    "generated_at": "2026-12-31 23:24 WIB"
   },
   "FqDOg6hPnko": {
     "org_slug": "indies",
     "ch_slug": "eiko-yukashi",
     "ch_name": "Eiko Yukashi",
     "status": "live",
-    "generated_at": "2026-12-31 23:08 WIB"
+    "generated_at": "2026-12-31 23:24 WIB"
   },
   "OjuHCtn4EyM": {
     "org_slug": "indies",
     "ch_slug": "mishika-aya",
     "ch_name": "Mishika Aya",
     "status": "live",
-    "generated_at": "2026-12-31 23:08 WIB"
+    "generated_at": "2026-12-31 23:24 WIB"
   },
   "BkNbjb-zWy0": {
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2026-12-31 23:08 WIB"
+    "generated_at": "2026-12-31 23:24 WIB"
   },
   "TogSshukrHo": {
     "org_slug": "indies",
     "ch_slug": "vanta-arissa-ch",
     "ch_name": "Vanta Arissa Ch.",
     "status": "live",
-    "generated_at": "2026-12-31 23:08 WIB"
+    "generated_at": "2026-12-31 23:24 WIB"
   },
   "BG-XOCsea4M": {
     "org_slug": "indies",
     "ch_slug": "bianca-hantu",
     "ch_name": "Bianca Hantu",
     "status": "live",
-    "generated_at": "2026-12-31 23:08 WIB"
+    "generated_at": "2026-12-31 23:24 WIB"
   },
   "v23RZJHzwL4": {
     "org_slug": "indies",
     "ch_slug": "chelly-mcbunny",
     "ch_name": "Chelly McBunny",
     "status": "live",
-    "generated_at": "2026-12-31 23:08 WIB"
+    "generated_at": "2026-12-31 23:24 WIB"
+  },
+  "CcBGQgl9IY8": {
+    "org_slug": "indies",
+    "ch_slug": "arikyami",
+    "ch_name": "arikyami",
+    "status": "live",
+    "generated_at": "2026-12-31 23:24 WIB"
   }
 }
