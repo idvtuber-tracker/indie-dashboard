@@ -13905,7 +13905,14 @@
     "org_slug": "indies",
     "ch_slug": "reila",
     "ch_name": "Reila",
+    "status": "vod",
+    "generated_at": "2026-12-31 19:16 WIB"
+  },
+  "nw_ZaH4QKV4": {
+    "org_slug": "indies",
+    "ch_slug": "key-oriesa-ch",
+    "ch_name": "Key Oriesa Ch.",
     "status": "live",
-    "generated_at": "2026-12-31 19:01 WIB"
+    "generated_at": "2026-12-31 19:16 WIB"
   }
 }
