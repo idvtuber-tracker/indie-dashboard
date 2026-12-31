@@ -13912,8 +13912,8 @@
     "org_slug": "indies",
     "ch_slug": "key-oriesa-ch",
     "ch_name": "Key Oriesa Ch.",
-    "status": "live",
-    "generated_at": "2027-01-01 03:39 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-01 06:59 WIB"
   },
   "_9J7l2tCZKU": {
     "org_slug": "indies",
@@ -14017,8 +14017,8 @@
     "org_slug": "indies",
     "ch_slug": "bianca-hantu",
     "ch_name": "Bianca Hantu",
-    "status": "live",
-    "generated_at": "2027-01-01 03:39 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-01 06:59 WIB"
   },
   "v23RZJHzwL4": {
     "org_slug": "indies",
@@ -14047,5 +14047,12 @@
     "ch_name": "Solace Amerta",
     "status": "vod",
     "generated_at": "2027-01-01 01:30 WIB"
+  },
+  "DpEkMWtTAa8": {
+    "org_slug": "indies",
+    "ch_slug": "jiro-akito-ch",
+    "ch_name": "Jiro Akito Ch。",
+    "status": "live",
+    "generated_at": "2027-01-01 06:59 WIB"
   }
 }
