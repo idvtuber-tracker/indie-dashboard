@@ -14108,28 +14108,35 @@
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
-    "status": "live",
-    "generated_at": "2027-01-01 21:42 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-01 21:57 WIB"
   },
   "DiwvDgovmC8": {
     "org_slug": "indies",
     "ch_slug": "justmiu-ch",
     "ch_name": "JustMiU ch.",
     "status": "live",
-    "generated_at": "2027-01-01 21:42 WIB"
+    "generated_at": "2027-01-01 21:57 WIB"
   },
   "79ihHblGi70": {
     "org_slug": "indies",
     "ch_slug": "starla-adiratna",
     "ch_name": "Starla Adiratna",
     "status": "live",
-    "generated_at": "2027-01-01 21:42 WIB"
+    "generated_at": "2027-01-01 21:57 WIB"
   },
   "IY-KVUQ8iUI": {
     "org_slug": "indies",
     "ch_slug": "phinia-ch",
     "ch_name": "Phinia ch.",
     "status": "live",
-    "generated_at": "2027-01-01 21:42 WIB"
+    "generated_at": "2027-01-01 21:57 WIB"
+  },
+  "FEZnqre6JzE": {
+    "org_slug": "indies",
+    "ch_slug": "adelaide-ch",
+    "ch_name": "Adelaide Ch.",
+    "status": "live",
+    "generated_at": "2027-01-01 21:57 WIB"
   }
 }
