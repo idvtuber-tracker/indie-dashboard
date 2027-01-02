@@ -14207,7 +14207,7 @@
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2027-01-02 15:49 WIB"
+    "generated_at": "2027-01-02 16:05 WIB"
   },
   "qzoCJKk_I88": {
     "org_slug": "indies",
@@ -14221,13 +14221,20 @@
     "ch_slug": "phinia-ch",
     "ch_name": "Phinia ch.",
     "status": "live",
-    "generated_at": "2027-01-02 15:49 WIB"
+    "generated_at": "2027-01-02 16:05 WIB"
   },
   "b-613csKAbU": {
     "org_slug": "indies",
     "ch_slug": "julie-chan-ch-wesper-id",
     "ch_name": "Julie Chan Ch. Wesper-ID",
     "status": "live",
-    "generated_at": "2027-01-02 15:49 WIB"
+    "generated_at": "2027-01-02 16:05 WIB"
+  },
+  "Dw9BkprT1LE": {
+    "org_slug": "indies",
+    "ch_slug": "vanta-arissa-ch",
+    "ch_name": "Vanta Arissa Ch.",
+    "status": "live",
+    "generated_at": "2027-01-02 16:05 WIB"
   }
 }
