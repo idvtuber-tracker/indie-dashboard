@@ -14166,5 +14166,12 @@
     "ch_name": "Senka",
     "status": "vod",
     "generated_at": "2027-01-02 06:04 WIB"
+  },
+  "egpLwrLFHxI": {
+    "org_slug": "indies",
+    "ch_slug": "chelly-mcbunny",
+    "ch_name": "Chelly McBunny",
+    "status": "live",
+    "generated_at": "2027-01-02 08:19 WIB"
   }
 }
