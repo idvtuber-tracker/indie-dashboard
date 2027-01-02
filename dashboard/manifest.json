@@ -14200,20 +14200,27 @@
     "ch_slug": "jelly-si-curut-bodas-ch",
     "ch_name": "Jelly si Curut Bodas Ch.",
     "status": "live",
-    "generated_at": "2027-01-02 13:43 WIB"
+    "generated_at": "2027-01-02 13:59 WIB"
   },
   "p_ox047Cuf0": {
     "org_slug": "indies",
     "ch_slug": "kurohiko",
     "ch_name": "Kurohiko",
     "status": "live",
-    "generated_at": "2027-01-02 13:43 WIB"
+    "generated_at": "2027-01-02 13:59 WIB"
   },
   "qzoCJKk_I88": {
     "org_slug": "indies",
     "ch_slug": "onic-kokoro-ch",
     "ch_name": "ONIC KOKORO Ch. こころ",
     "status": "live",
-    "generated_at": "2027-01-02 13:43 WIB"
+    "generated_at": "2027-01-02 13:59 WIB"
+  },
+  "3O6lGmgg3BI": {
+    "org_slug": "indies",
+    "ch_slug": "phinia-ch",
+    "ch_name": "Phinia ch.",
+    "status": "live",
+    "generated_at": "2027-01-02 13:59 WIB"
   }
 }
